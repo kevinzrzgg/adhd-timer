@@ -5,25 +5,9 @@
   "heroText": "The [timer itself](/) is free and stays free. Pro is for people who use it every day and want their saved lengths and focus history on both their phone and their computer. It is sold by [an independent site](/about/), not by an app store.",
   "ctas": [
     {
-      "label": "Start Pro for $1",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "pro",
-      "provider": "stripe"
-    },
-    {
-      "label": "Get Pro yearly ($24)",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro-annual",
-      "provider": "stripe"
-    },
-    {
       "label": "Use the free timer",
       "href": "/",
-      "primary": false
+      "primary": true
     }
   ],
   "sections": [
