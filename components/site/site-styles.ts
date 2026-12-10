@@ -1,10 +1,10 @@
 // The site's own look beyond the recipe: the chrome, reading sections, the home's first screen.
 // PageRenderer links recipeStyles in every page's head, so this string joins it there.
 export const siteStyles: string = `
-:root{--measure:72ch;--gap:96px;--pad:24px;--max:1120px}
+:root{--measure:72ch;--gap:96px;--pad:24px;--max:1200px}
 a{color:var(--accent)}
-.skip{--accent-text:#0b2447;position:absolute;left:-999px;top:8px;z-index:50;background:var(--secondary);color:var(--accent-text);padding:12px 18px;border-radius:var(--radius-sm)}
-.skip:focus{left:8px}
+.skip{--accent-text:#0b2447;position:fixed;inset-inline-start:16px;top:-80px;z-index:100;min-height:44px;display:inline-flex;align-items:center;padding:12px 16px;background:var(--secondary);color:var(--accent-text);border-radius:var(--radius-control);font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
 main{display:block}
 h1{font-size:clamp(30px,4.4vw,54px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px}
 h2{font-size:clamp(23px,2.4vw,32px);line-height:1.2;margin:0 0 12px}
@@ -65,7 +65,7 @@ h3{font-size:19px;line-height:1.3;margin:0 0 6px}
 .tbl-wrap{overflow-x:auto;margin:8px 0 16px}
 .tbl{border-collapse:collapse;width:100%;min-width:520px;font-size:16px;font-variant-numeric:tabular-nums}
 .tbl caption{text-align:left;color:var(--muted);padding:0 0 10px}
-.tbl th,.tbl td{text-align:left;padding:14px 16px 14px 0;border-bottom:1px solid rgba(255,255,255,.12);vertical-align:top}
+.tbl th,.tbl td{text-align:left;padding:14px 18px;border-bottom:1px solid rgba(255,255,255,.12);vertical-align:top}
 .tbl th{font-family:var(--font);font-weight:600;color:var(--secondary);font-size:15px}
 .fig{margin:24px 0}
 .fig img{display:block;width:100%;height:auto;border-radius:var(--radius);max-width:880px}
