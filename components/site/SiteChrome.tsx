@@ -1,11 +1,13 @@
+"use client";
+
 import type { SiteConfig } from "@/lib/site-config";
 import type { Route } from "@/lib/content";
 import type { ReactNode } from "react";
+import { usePathname } from "next/navigation";
 import { Container, Footer, Header } from "@/components/Layout";
 import { chromeStrings, uiStringsFor } from "@/lib/ui-strings";
-import { AccountArea } from "@/components/AccountArea";
 
-export type ChromeProps = { config: SiteConfig; route?: Route; language?: string };
+export type ChromeProps = { config: SiteConfig; route?: Route; language?: string; currentPath?: string };
 
 type Link = { label: string; href: string };
 
@@ -27,16 +29,21 @@ function BrandMark() {
   );
 }
 
-export function SiteHeader({ config, route, language }: ChromeProps) {
+export function SiteHeader({ config, route, language, currentPath }: ChromeProps) {
+  const pathname = usePathname();
   const t = chromeStrings(language);
   const brand = config.brandName;
   const all: Link[] = [...(config.nav ?? []), ...(config.navMore ?? [])];
   return (
     <Header
-      brand={<a href="/" className="brand" aria-label={brand}><BrandMark />{brand}</a>}
-      links={<NavLinks links={all} current={route?.path} />}
+      brand={
+        <a href="/" className="brand" aria-label={brand}>
+          {config.brandLogo ? <img src={config.brandLogo} alt="" className="brand-logo" /> : <BrandMark />}
+          {brand}
+        </a>
+      }
+      links={<NavLinks links={all} current={currentPath ?? pathname} />}
       group={undefined}
-      actions={<AccountArea />}
       menuLabel={t.menu}
     />
   );

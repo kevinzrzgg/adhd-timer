@@ -81,14 +81,7 @@ export default function PricingPage({ content, config, route }: NativeRouteProps
                 {p.id === "free" ? (
                   <a href="/" className="btn btn-ghost">Use the free timer</a>
                 ) : (
-                  <a
-                    className="btn btn-primary"
-                    href={`/api/pay/checkout?plan=${p.id}`}
-                    data-shipsite-checkout
-                    data-product={p.id}
-                  >
-                    {p.id === "pro" ? "Start Pro for $1" : "Get Pro yearly ($24)"}
-                  </a>
+                  <span className="btn btn-primary plan-soon" aria-disabled="true">Coming soon</span>
                 )}
               </div>
             ))}
