@@ -167,14 +167,14 @@
   .plain-steps > li::before { content: counter(step); font-weight: 600; color: var(--primary); }
   .plain-steps > li > strong { grid-column: 2; font-size: var(--type-heading, 1.3rem); }
   .plain-steps > li > div { grid-column: 2; }
-  .faq-plain { max-width: 80ch; margin-inline: auto; display: flex; flex-direction: column; gap: var(--space-related); padding-block: var(--space-section); }
+  .faq-plain { max-width: 80ch; display: flex; flex-direction: column; gap: var(--space-related); padding-block: var(--space-section); }
   .faq-q { font-size: 1.0625rem; font-weight: 700; margin: var(--space-related) 0 0; font-family: var(--font-sans, inherit); }
   .faq-a { color: var(--text-muted); }
   .legal-head { padding-block-end: var(--space-group); }
   .tbl-wrap { overflow-x: auto; }
   .tbl { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
   .tbl caption { text-align: left; color: var(--text-muted); padding-bottom: 8px; }
-  .tbl th, .tbl td { text-align: left; padding: 10px 14px 10px 0; border-bottom: 1px solid var(--line, #d5deea); vertical-align: top; }
+  .tbl th, .tbl td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line, #d5deea); vertical-align: top; }
   .tbl th { font-weight: 700; }
   .tbl-date { margin: 8px 0 0; }
   .fig img { width: 100%; height: auto; border-radius: var(--radius, 16px); display: block; }
