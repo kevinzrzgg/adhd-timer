@@ -1,0 +1,105 @@
+{
+  "title": "Refunds and Cancellation – Adhd Timer",
+  "description": "How to cancel Adhd Timer Pro, what happens to your presets and history after you cancel, and when a charge is refunded.",
+  "h1": "Refunds and cancellation",
+  "heroText": "You can cancel Pro at any time and keep it until the end of the period you paid for. Charges made by mistake are refunded.",
+  "ctas": [
+    {
+      "label": "Contact about a charge",
+      "href": "/contact/",
+      "primary": true
+    },
+    {
+      "label": "Pro plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "cancelling",
+      "title": "Cancelling",
+      "body": "Cancelling takes effect at the end of the paid period and stops the next charge. Your saved presets and history stay available until then.",
+      "items": [
+        {
+          "title": "Monthly plan",
+          "body": "Ask for it by message, and Pro runs to the end of the month already paid for."
+        },
+        {
+          "title": "Yearly plan",
+          "body": "The same applies to a year: it stays active until the paid year is over."
+        },
+        {
+          "title": "After it ends",
+          "body": "The free timer keeps working with no account. To have presets, history and your email removed as well, ask for deletion as described on the [privacy page](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "refunds",
+      "title": "Refunds",
+      "body": "Ask for a refund through the [contact form](/contact/) with the account email and the charge date. Each request is reviewed and answered by the owner.",
+      "items": [
+        {
+          "title": "Always refunded",
+          "body": "A duplicate charge, a charge after you cancelled, or a first payment for an account where Pro never worked."
+        },
+        {
+          "title": "Reviewed case by case",
+          "body": "A plan you stopped using. Say how long it was active and what went wrong."
+        },
+        {
+          "title": "How it is returned",
+          "body": "Refunds go back to the same card and usually show up within a few business days, depending on your bank."
+        }
+      ]
+    },
+    {
+      "id": "intro-offer-and-statutory-rights",
+      "title": "Intro price and your rights",
+      "body": "The [intro price](/pricing/) for new customers changes what a first month costs, not what a refund covers: the amount actually charged is the amount returned. Nothing on this page limits rights the law of your country gives you.",
+      "items": [
+        {
+          "title": "Disputing a charge",
+          "body": "You may also contact your card issuer, though writing to us first is usually faster."
+        },
+        {
+          "title": "Proof",
+          "body": "A receipt email or the charge line on your statement is enough to locate a payment."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "name": "Adhd Timer",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "url": "https://site.example/",
+        "name": "Adhd Timer",
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://site.example/refund/#webpage",
+        "url": "https://site.example/refund/",
+        "name": "Refunds and Cancellation – Adhd Timer",
+        "isPartOf": {
+          "@id": "https://site.example/#website"
+        },
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      }
+    ]
+  }
+}

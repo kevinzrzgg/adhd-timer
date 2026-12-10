@@ -1,0 +1,150 @@
+{
+  "title": "Privacy Policy – Adhd Timer",
+  "description": "What Adhd Timer stores: nothing from a plain countdown, an email plus saved presets and history for a Pro account, and payment details kept by Stripe.",
+  "h1": "Privacy Policy",
+  "heroText": "A plain countdown on [the timer](/) does not send anything to us. Data is stored only when you create a Pro account or pay, and this page says exactly which.",
+  "ctas": [
+    {
+      "label": "Cookies",
+      "href": "/cookies/",
+      "primary": false
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-we-store",
+      "title": "What is stored",
+      "body": "The list is short because the tool runs in your browser. The countdown itself never leaves your device.",
+      "table": {
+        "caption": "Data stored by Adhd Timer",
+        "columns": [
+          "Data",
+          "When",
+          "Why"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Email address",
+              "You sign up for Pro",
+              "To identify your account"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "Saved presets",
+              "You save a preset on Pro",
+              "To show them on your devices"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "Session history",
+              "You finish a session on Pro",
+              "To show what you completed"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "Messages",
+              "You use the contact form",
+              "To answer you"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "Payment record",
+              "You buy Pro",
+              "To confirm your plan"
+            ],
+            "status": "working"
+          }
+        ]
+      }
+    },
+    {
+      "id": "who-processes-data",
+      "title": "Who else sees it",
+      "body": "Your data is handled by the hosting that runs this site and the payment provider that takes your card; neither gets permission to use it for their own purposes. Card numbers go straight to the payment provider and never reach this site.",
+      "items": [
+        {
+          "title": "Hosting",
+          "body": "Account data and messages are stored on the hosting this site runs on, in data centres that provider operates."
+        },
+        {
+          "title": "Payment",
+          "body": "Charges for [Pro](/pricing/) are processed by Stripe. We receive your email, the plan and the payment status."
+        },
+        {
+          "title": "Nobody else",
+          "body": "Data is not sold, shared for advertising or used to train models."
+        }
+      ]
+    },
+    {
+      "id": "your-rights",
+      "title": "Keeping and deleting data",
+      "body": "You can ask at any time to see, export or delete what is held under your email, and deletion is carried out without delay. Cookies are covered on the [cookies page](/cookies/) and account rules in the [terms](/terms/).",
+      "items": [
+        {
+          "title": "How to ask",
+          "body": "Write through the [contact form](/contact/) with the account email and what you want removed."
+        },
+        {
+          "title": "After deletion",
+          "body": "Deleted presets and history cannot be recovered. Messages may remain in the mailbox until that is cleared."
+        },
+        {
+          "title": "Legal basis",
+          "body": "Account data is processed to perform the contract with you, and messages to answer a request you made."
+        }
+      ]
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "name": "Adhd Timer",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "url": "https://site.example/",
+        "name": "Adhd Timer",
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://site.example/privacy/#webpage",
+        "url": "https://site.example/privacy/",
+        "name": "Privacy Policy – Adhd Timer",
+        "isPartOf": {
+          "@id": "https://site.example/#website"
+        },
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      }
+    ]
+  }
+}

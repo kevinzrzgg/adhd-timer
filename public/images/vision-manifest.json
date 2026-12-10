@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-10T13:55:30.204Z",
+  "assets": {
+    "/images/disc-timer.jpg": {
+      "path": "/images/disc-timer.jpg",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#573b23",
+        "#573218",
+        "#bba38a",
+        "#4a2a15",
+        "#7a5439"
+      ],
+      "contentDescription": "A silver mechanical dial timer sits on a wooden desk beside a potted pothos plant, with a monitor and bookshelf blurred in the background.",
+      "subjectTags": [
+        "timer",
+        "dial",
+        "plant",
+        "desk",
+        "bookshelf",
+        "office"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "hero-subject"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-10T13:55:30.204Z",
+      "sourceEtag": "9843631088b1d98ac9ce81b3b6fac191"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-10T13:55:30.204Z"
+  }
+}

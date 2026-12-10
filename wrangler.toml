@@ -1,0 +1,81 @@
+name = "adhd-timer"
+main = "worker.mjs"
+compatibility_date = "2026-07-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+# An address the site does not have gets the built 404.html with status 404,
+# not an empty body (Mashup Maker's blank 404, 2026-11-24).
+not_found_handling = "404-page"
+
+[observability]
+enabled = true
+
+[version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[vars]
+NEXT_PUBLIC_SITE_URL = "https://prj-d46073ec-068-adhd-timer.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "production"
+
+[env.preview]
+name = "adhd-timer-preview"
+workers_dev = true
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "adhd-timer-db-preview"
+database_id = "cd5636b0-86af-4fc9-97ef-95298277cdc3"
+
+[env.preview.assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "404-page"
+
+[env.preview.observability]
+enabled = true
+
+[env.preview.version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[env.preview.vars]
+NEXT_PUBLIC_SITE_URL = "https://prj-d46073ec-068-adhd-timer.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "preview"
+SHIPSITE_PROJECT_ID = "prj_d46073ec-068"
+PRICE_PRO_MONTHLY = "price_1Ul9RKRw4ltPabwsMnwiJUBF"
+PRICE_PRO_ANNUAL = "price_1Ul9RKRw4ltPabwsNAn7tryN"
+COUPON_PRO_INTRO = "adht_intro_1st"
+
+[env.production]
+name = "adhd-timer"
+workers_dev = true
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "adhd-timer-db-production"
+database_id = "6b3f390b-d593-44e1-8c34-fc37592be17f"
+
+[env.production.assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "404-page"
+
+[env.production.observability]
+enabled = true
+
+[env.production.version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[env.production.vars]
+NEXT_PUBLIC_SITE_URL = "https://adhd-timer.kevinzrzgg.workers.dev"
+SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_d46073ec-068"
+PRICE_PRO_MONTHLY = "price_1Ul9RLRw4ltPabws2LQIa0rE"
+PRICE_PRO_ANNUAL = "price_1Ul9RLRw4ltPabwsISL7EiCx"
+COUPON_PRO_INTRO = "adht_intro_1st"
