@@ -51,6 +51,7 @@ h3{font-size:19px;line-height:1.3;margin:0 0 6px}
 .prose li{margin-bottom:6px}
 .stack{width:min(100% - 2*var(--pad),var(--max));margin:0 auto;padding:calc(var(--gap)/2) 0}
 .stack h2{max-width:24ch}
+.faq-plain{margin-inline:0}
 .two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:calc(var(--gap)/2);width:min(100% - 2*var(--pad),var(--max));margin:0 auto}
 .two-col .stack{width:auto;padding:calc(var(--gap)/2) 0}
 .para-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin:8px 0 16px}
@@ -65,7 +66,7 @@ h3{font-size:19px;line-height:1.3;margin:0 0 6px}
 .tbl-wrap{overflow-x:auto;margin:8px 0 16px}
 .tbl{border-collapse:collapse;width:100%;min-width:520px;font-size:16px;font-variant-numeric:tabular-nums}
 .tbl caption{text-align:left;color:var(--muted);padding:0 0 10px}
-.tbl th,.tbl td{text-align:left;padding:14px 18px;border-bottom:1px solid rgba(255,255,255,.12);vertical-align:top}
+.tbl th,.tbl td{text-align:left;padding:14px 18px 14px 0;border-bottom:1px solid rgba(255,255,255,.12);vertical-align:top}
 .tbl th{font-family:var(--font);font-weight:600;color:var(--secondary);font-size:15px}
 .fig{margin:24px 0}
 .fig img{display:block;width:100%;height:auto;border-radius:var(--radius);max-width:880px}
