@@ -85,6 +85,22 @@ h3{font-size:19px;line-height:1.3;margin:0 0 6px}
 .ss-closing .ss-head{margin-inline:auto}
 .ss-closing .ss-head h2{margin-inline:auto}
 .ss-closing-action{display:flex;justify-content:center;flex-wrap:wrap;gap:24px;align-items:center}
+.plans-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:24px 0 8px}
+.plan-card{display:flex;flex-direction:column;gap:10px;background:var(--surface);border-radius:var(--radius);padding:26px 24px 24px}
+.plan-primary{border:2px solid var(--accent)}
+.plan-name{font-family:var(--heading);font-weight:600;font-size:18px}
+.plan-price{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px}
+.plan-amount{font-size:40px;line-height:1.1;font-weight:700;letter-spacing:-.01em}
+.plan-unit{color:var(--muted);font-size:15px}
+.plan-note{margin:0;color:var(--muted);font-size:14px}
+.plan-list{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px}
+.plan-list li{font-size:15px;line-height:1.5}
+.plan-card .btn{margin-top:auto;width:100%}
+.btn-ghost{background:transparent;color:var(--text);border-color:var(--muted)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.plan-soon{cursor:default}
+.brand-logo{width:28px;height:28px;border-radius:8px;flex:none;object-fit:cover}
+@media (max-width:720px){.plans-grid{grid-template-columns:minmax(0,1fr)}.plan-amount{font-size:34px}.plan-card .btn{width:100%}}
 .legal-head h1{max-width:22ch}
 .legal-head .prose{font-size:19px;color:var(--muted)}
 html{scroll-behavior:smooth}
