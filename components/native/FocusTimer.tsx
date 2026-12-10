@@ -343,7 +343,7 @@ export function FocusTimer({ strings: t, defaultMinutes = 25, siteTitle }: Props
   const tickNow = useCallback(() => {
     if (stateRef.current !== "running") return;
     const now = Date.now();
-    const secs = Math.max(0, Math.ceil((endAt - now) / 1000));
+    const secs = Math.max(0, Math.ceil((endAtRef.current - now) / 1000));
     if (secs !== lastSecond.current) {
       const s = settingsRef.current;
       if (s.tick && secs > 0 && s.volume > 0) audio.current?.tick(s.volume);
@@ -360,6 +360,8 @@ export function FocusTimer({ strings: t, defaultMinutes = 25, siteTitle }: Props
   modeRef.current = mode;
   const totalRef = useRef(total);
   totalRef.current = total;
+  const endAtRef = useRef(endAt);
+  endAtRef.current = endAt;
 
   useEffect(() => {
     if (state !== "running") return;
@@ -524,7 +526,7 @@ export function FocusTimer({ strings: t, defaultMinutes = 25, siteTitle }: Props
         ? `${t.modeFocus === modeLabel ? "" : `${modeLabel} · `}${t.pausedWord}`
         : `${onBreak ? modeLabel : `${t.minutesLeft.replace("{n}", String(today.length + 1))} · ${modeLabel}`}`.trim();
   const ariaNow = Math.round(remainingShare * 100);
-  const barWidth = 100 / 7;
+  const barWidth = 700 / 7;
   const nextIsLong = cycleDone >= settings.rounds;
   const fieldStyle = { "--ft-accent": onBreak ? "var(--secondary)" : "var(--accent)" } as CSSProperties;
 
