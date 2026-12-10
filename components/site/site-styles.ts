@@ -41,7 +41,7 @@ h3{font-size:19px;line-height:1.3;margin:0 0 6px}
 .ss-head{margin-bottom:32px}
 .ss-head h1,.ss-head h2{max-width:22ch}
 .ss-flow{display:flex;flex-direction:column;gap:24px;min-width:0}
-.ss-body{max-width:var(--max);margin:0 auto}
+.ss-body{max-width:var(--max);margin-inline:0}
 .ss-body[data-aside]{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:64px}
 .prose{max-width:var(--measure);font-size:17px}
 .prose p{margin:0 0 16px}
