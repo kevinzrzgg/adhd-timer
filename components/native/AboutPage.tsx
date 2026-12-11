@@ -1,4 +1,5 @@
 import type { NativeRouteProps } from "./registry";
+import { PageView } from "./PageView";
 import { SiteFooter, SiteHeader, SkipLink } from "@/components/site/SiteChrome";
 import { chromeStrings, uiStringsFor } from "@/lib/ui-strings";
 import { PageSections, Paragraphs } from "@/components/site/Prose";
@@ -12,6 +13,7 @@ export default function AboutPage({ content, config, route }: NativeRouteProps) 
   const chrome = chromeStrings(language);
   return (
     <>
+      <PageView path={route?.path} />
       <SkipLink language={language} />
       <SiteHeader config={config} language={language} route={route} />
       <main id="main">

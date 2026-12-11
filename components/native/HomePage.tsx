@@ -1,4 +1,6 @@
 import { FocusTimer } from "./FocusTimer";
+import { PageView } from "./PageView";
+import { WeekResults } from "./WeekResults";
 import type { NativeRouteProps } from "./registry";
 import type { PageContent } from "@/lib/content";
 import { SiteFooter, SiteHeader, SkipLink } from "@/components/site/SiteChrome";
@@ -17,6 +19,7 @@ export default function HomePage({ content, config, route }: NativeRouteProps) {
   const lede = content.heroText;
   return (
     <>
+      <PageView path={route?.path} />
       <SkipLink language={language} />
       <SiteHeader config={config} language={language} route={route} />
       <main id="main">
@@ -26,6 +29,8 @@ export default function HomePage({ content, config, route }: NativeRouteProps) {
         </Section>
         <Section id="tool" className="home-tool">
           <FocusTimer strings={uiStringsFor(language)} siteTitle={content.title ?? config.title} />
+          <p className="offer-line">Free on this device. Paid plans are <a href="/pricing/">coming soon</a>. Cancel anytime; a mistaken charge is refunded. <a href="/refund/">Refunds and cancellation</a></p>
+          <WeekResults />
         </Section>
         <Container>
           <div className="prose home-intro"><Md text={lede} /></div>

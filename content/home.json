@@ -1,8 +1,8 @@
 {
   "title": "Adhd Timer – Free Visual ADHD Timer Online, No Sign-Up",
-  "description": "Set 5, 15, 25 or 45 minutes, watch a shrinking disc run down, and get an alarm when time is up. Free ADHD timer, no account, runs in your browser.",
+  "description": "An ADHD timer pomodoro that keeps one disc on this page. Set the minutes, turn the per-second tick off, and use a quiet interval reminder. Free ADHD timer app, no account.",
   "h1": "Free ADHD timer you can watch run out",
-  "heroText": "Pick 5, 15, 25 or 45 minutes, or type your own minutes, and start. A disc shrinks as the time passes, a mm:ss countdown runs beside it, and at zero the page plays an alarm and flashes. The timer is free, needs no sign-in, and runs in your browser. If you want your presets and history on more than one device, the [Pro plan](/pricing/) adds that.",
+  "heroText": "This ADHD timer pomodoro keeps one disc on the page. Pick 5, 15, 25 or 45 minutes, or type your own, and start. The disc shrinks as time passes, a mm:ss countdown runs beside it, and at zero the page plays an alarm and flashes. Turn the per-second tick off and use a quiet interval reminder instead. The timer is a free ADHD timer app, including an ADHD timer for kids, needs no sign-in, and runs in your browser. If you want your presets and history on more than one device, the [Pro plan](/pricing/) adds that.",
   "ctas": [
     {
       "label": "Start a 25 minute timer",
@@ -16,6 +16,36 @@
     }
   ],
   "sections": [
+    {
+      "id": "why-pomodoro-vanishes",
+      "title": "Why a Pomodoro timer disappears in front of you",
+      "body": "A typical ADHD timer app opens the clock, then a message, another tab or the home screen covers it. The minutes keep passing while the disc is gone, which is the time-blindness problem a Pomodoro timer is meant to solve. Kids hit the same wall: a classroom timer or a kitchen timer on a phone is one swipe from vanishing. This ADHD timer for kids and adults is the page itself, so the round you started is still the thing on screen."
+    },
+    {
+      "id": "disc-stays",
+      "title": "The disc stays on this page",
+      "body": "The disc is drawn on this page and stays in this tab. Switching to another app or tab covers the page the way any browser tab is covered; the disc is not a floating window that follows you. The countdown is an end time stored in this browser, not a loop that only runs while the tab is in front. Come back to this tab and the disc shows the time that is really left. A reload of this page picks the same round up from that end time. The tab title counts down too, and the page flashes when the round hits zero."
+    },
+    {
+      "id": "arrange-rounds",
+      "title": "How to arrange focus, a short break and a long break",
+      "body": "Pick Focus, Short break or Long break before you start, or keep the defaults: 25 minutes of focus, 5 minutes short, 15 minutes long, with a long break after four focus rounds. Settings lets you change each length (1 to 180 minutes) and how many focus rounds run before the long break. You can start the next round yourself, or turn on Start the next round by itself so a finished focus round opens the break."
+    },
+    {
+      "id": "quiet-interval",
+      "title": "Turn the per-second tick off and use a quiet interval reminder",
+      "body": "Tick each second is a setting you can turn off. With it off, the disc still shrinks and no click plays every second. Chime during a round is the quiet interval reminder: Off, every 1 minute, or every 5 minutes. The end-of-round bell and the page flash still fire at zero, and you can send a system notification then if the browser allows it."
+    },
+    {
+      "id": "round-stored",
+      "title": "A finished round is stored in this browser",
+      "body": "When a focus round reaches zero, this browser writes one line: the length and the time it ended. Today's count, a seven-day bar of minutes, and the streak are read from that list. Nothing is sent to an account. Free keeps up to five presets and seven days of that history on this device; older lines stay in the browser but drop out of the seven-day view."
+    },
+    {
+      "id": "start-a-round",
+      "title": "Start a round",
+      "body": "Pick Focus, Short break or Long break, choose 5, 15, 25 or 45 minutes or type your own, then press Start. The disc begins to shrink on this page and the mm:ss countdown runs beside it. At zero the page rings and flashes, and a finished focus round is written into this browser. An ADHD timer for kids uses the same start: a short length, the disc left on this page, and the per-second tick turned off if the clicks get in the way."
+    },
     {
       "id": "what-it-is",
       "title": "What a visual timer is",

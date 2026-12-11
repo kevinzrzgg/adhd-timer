@@ -9,6 +9,7 @@
 
 import { useCallback, useEffect, useId, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import type { UiStrings } from "../../lib/ui-strings";
+import { recordEvent } from "../../lib/record-event";
 
 type Mode = "focus" | "short" | "long";
 type State = "idle" | "running" | "paused" | "done";
@@ -309,6 +310,11 @@ export function FocusTimer({ strings: t, defaultMinutes = 25, siteTitle }: Props
         const next: Mode = wasFocus ? (nextCycle === 0 ? "long" : "short") : "focus";
         window.setTimeout(() => begin(next, s.lengths[next]), 3500);
       }
+      recordEvent("tool_result", {
+        reason: wasFocus ? "focus_round_finished" : "break_finished",
+        mode: doneMode,
+        minutes: doneMinutes,
+      });
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [t.breakDone, t.roundDone, siteTitle],
@@ -333,6 +339,7 @@ export function FocusTimer({ strings: t, defaultMinutes = 25, siteTitle }: Props
       setState("running");
       lastSecond.current = secs;
       lastChime.current = secs;
+      recordEvent("tool_use", { reason: "round_started", mode: nextMode, minutes: mins });
       if ("Notification" in window && Notification.permission === "default" && !settingsRef.current.notify) {
         void Notification.requestPermission().then((p) => setPermission(p));
       }

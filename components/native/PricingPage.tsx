@@ -1,4 +1,6 @@
 import type { NativeRouteProps } from "./registry";
+import { PageView } from "./PageView";
+import { WeekResults } from "./WeekResults";
 import { SiteFooter, SiteHeader, SkipLink } from "@/components/site/SiteChrome";
 import { chromeStrings } from "@/lib/ui-strings";
 import { Faq, PageSections, Paragraphs } from "@/components/site/Prose";
@@ -57,6 +59,7 @@ export default function PricingPage({ content, config, route }: NativeRouteProps
   const [plansSection, comparison, ...rest] = content.sections;
   return (
     <>
+      <PageView path={route?.path} />
       <SkipLink language={language} />
       <SiteHeader config={config} language={language} route={route} />
       <main id="main">
@@ -66,6 +69,7 @@ export default function PricingPage({ content, config, route }: NativeRouteProps
         </Section>
         <Section id={plansSection.id} title={plansSection.title}>
           <p className="prose-lede">{plansSection.body}</p>
+          <WeekResults />
           <div className="plans-grid">
             {PLANS.map((p) => (
               <div className={`plan-card${p.primary ? " plan-primary" : ""}`} key={p.id}>
@@ -75,6 +79,9 @@ export default function PricingPage({ content, config, route }: NativeRouteProps
                   <span className="plan-unit">{p.unit}</span>
                 </div>
                 <p className="plan-note">{p.note}</p>
+                {p.id !== "free" ? (
+                  <p className="plan-cancel">Cancel anytime before the next charge. A mistaken charge is refunded. <a href="/refund/">Refunds and cancellation</a></p>
+                ) : null}
                 <ul className="plan-list">
                   {p.features.map((f) => (<li key={f}>{f}</li>))}
                 </ul>

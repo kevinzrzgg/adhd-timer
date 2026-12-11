@@ -172,7 +172,7 @@ export default {
         if (pathname.startsWith("/api/auth/")) apiResponse = await handleAuth(request, env);
         else if (pathname.startsWith("/api/pay/")) apiResponse = await handlePay(request, env);
         else if (pathname.startsWith("/api/sync/")) apiResponse = await handleSync(request, env);
-        else if (pathname === "/api/_site/events") apiResponse = await handleEvents(request);
+        else if (pathname === "/api/_site/events" || pathname === "/api/_site/events/week") apiResponse = await handleEvents(request, env);
         else if (pathname === "/api/_site/contact") apiResponse = await handleContact(request, env);
         else apiResponse = new Response(JSON.stringify({ error: "not_found" }), { status: 404, headers: { "Content-Type": "application/json; charset=utf-8" } });
       } catch (error) {
