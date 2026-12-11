@@ -7,7 +7,7 @@ export function WeekResults() {
   const [count, setCount] = useState<number | null>(null);
   useEffect(() => {
     let gone = false;
-    void fetch("/api/_site/events/week", { cache: "no-store" })
+    void fetch("/api/_site/events?summary=week", { cache: "no-store" })
       .then((res) => (res.ok ? res.json() : null))
       .then((body: { results?: number } | null) => {
         if (!gone && body && typeof body.results === "number") setCount(body.results);

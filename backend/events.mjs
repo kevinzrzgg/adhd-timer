@@ -29,39 +29,22 @@ function cleanPath(value) {
   return path.startsWith("/") ? path : "/";
 }
 
-function pathnameEndsWeek(pathname) {
-  return String(pathname || "").replace(/\/+$/, "").endsWith("/week");
-}
-
-/** The smoke worker applies db/schema.sql; a live worker may not have the table yet. */
-async function ensureEventsTable(db) {
-  await db.prepare(
-    "CREATE TABLE IF NOT EXISTS shipsite_events (id TEXT PRIMARY KEY, name TEXT NOT NULL, path TEXT NOT NULL, props TEXT NOT NULL DEFAULT '{}', occurred_at INTEGER NOT NULL)",
-  ).run();
-}
-
 export async function handleEvents(request, env) {
   if (request.method === "GET") {
     const url = new URL(request.url);
-    const week = url.searchParams.get("summary") === "week" || pathnameEndsWeek(url.pathname);
-    if (!week) {
-      return new Response(JSON.stringify({ error: "method_not_allowed", hint: "POST an event, or GET ?summary=week" }), {
-        status: 200,
+    if (url.searchParams.get("summary") !== "week") {
+      return new Response(JSON.stringify({ error: "method_not_allowed" }), {
+        status: 405,
         headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" },
       });
     }
     const since = Date.now() - 7 * 86400000;
     let results = 0;
     if (env?.DB) {
-      try {
-        await ensureEventsTable(env.DB);
-        const row = await env.DB.prepare(
-          "SELECT COUNT(*) AS n FROM shipsite_events WHERE name = 'tool_result' AND occurred_at >= ?",
-        ).bind(since).first();
-        results = Number(row?.n || 0);
-      } catch {
-        results = 0;
-      }
+      const row = await env.DB.prepare(
+        "SELECT COUNT(*) AS n FROM shipsite_events WHERE name = 'tool_result' AND occurred_at >= ?",
+      ).bind(since).first();
+      results = Number(row?.n || 0);
     }
     return new Response(JSON.stringify({ results, since }), {
       headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" },
@@ -106,7 +89,6 @@ export async function handleEvents(request, env) {
     }
     if (rows.length) {
       try {
-        await ensureEventsTable(env.DB);
         await env.DB.batch(rows);
       } catch {
         // a missing table or a busy database never fails the beacon
