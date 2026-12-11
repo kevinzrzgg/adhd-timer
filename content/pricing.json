@@ -1,0 +1,126 @@
+{
+  "title": "Adhd Timer Pro Pricing: Saved Presets and History",
+  "description": "Adhd Timer is free with no sign-up. Pro keeps your presets and history on every device: $1 for your first month, then $2.99 a month, or $24 a year.",
+  "h1": "Adhd Timer Pro pricing",
+  "heroText": "The [timer itself](/) is free and stays free. Pro is for people who use it every day and want their saved lengths and focus history on both their phone and their computer. It is sold by [an independent site](/about/), not by an app store.",
+  "ctas": [
+    {
+      "label": "Use the free timer",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Three ways to use Adhd Timer. Secure checkout through Stripe; cancel anytime.",
+      "items": [
+        {
+          "title": "Pro",
+          "body": "$1 for your first month, for new customers only. Then $2.99 a month. Cancel anytime. Your saved lengths and focus history follow you between phone and computer."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What differs between the plans",
+      "body": "The timer is identical on every plan; the table lists the rest."
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "What you pay, how you stop, and what happens if something goes wrong."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What am I charged today?",
+      "answer": "New monthly customers pay $1 today. The plan then renews at $2.99 a month until you cancel. The yearly plan charges $24 once and renews a year later. Any tax is shown on the checkout page before you pay."
+    },
+    {
+      "question": "How do I cancel?",
+      "answer": "Open the billing page from your account and cancel the subscription. It stays active until the end of the period you paid for and does not renew after that. The free timer keeps working with or without a plan."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "Yes, under the terms on the [refund policy page](/refund/). If Pro did not sync your presets or history, or you were charged after cancelling, [write to us](/contact/) with the email you paid with and the date of the charge."
+    },
+    {
+      "question": "Which payment methods do you take?",
+      "answer": "Card, Apple Pay, Google Pay and Link, all handled by Stripe. This site never sees your card number. Payment details are kept by the payment provider, as the [privacy policy](/privacy/) explains."
+    },
+    {
+      "question": "What happens if I stop paying?",
+      "answer": "Your account drops to the Free plan. The timer carries on, with the presets and history that Free keeps on one device. The [terms of use](/terms/) cover ending a subscription in full."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Adhd Timer",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://site.example/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/pricing/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What am I charged today?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New monthly customers pay $1 today. The plan then renews at $2.99 a month until you cancel. The yearly plan charges $24 once and renews a year later."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I cancel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Open the billing page from your account and cancel the subscription. It stays active until the end of the period you paid for and does not renew after that."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get a refund?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, under the terms on the refund policy page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which payment methods do you take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Card, Apple Pay, Google Pay and Link, all handled by Stripe."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if I stop paying?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your account drops to the Free plan. The timer carries on, with the presets and history that Free keeps on one device."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

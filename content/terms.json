@@ -1,0 +1,101 @@
+{
+  "title": "Terms of Use – Adhd Timer",
+  "description": "The rules for using Adhd Timer: a free countdown provided as is, a Pro subscription that cancels anytime, and what the site is not responsible for.",
+  "h1": "Terms of Use",
+  "heroText": "These terms govern your use of Adhd Timer, the free timer and the Pro plan. By using [the site](/) you accept them.",
+  "ctas": [
+    {
+      "label": "Refunds and cancellations",
+      "href": "/refund/",
+      "primary": false
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "using-the-site",
+      "title": "Using the site",
+      "body": "The countdown is free and needs no account. You may use it for work, study, a focus session in a classroom or with a child, and you may not resell access to it as your own service.",
+      "items": [
+        {
+          "title": "One account per person",
+          "body": "Keep your sign-in to yourself. Pro works on your own signed-in devices, as listed on [the pricing page](/pricing/)."
+        },
+        {
+          "title": "Fair use",
+          "body": "Do not attempt to overload, scrape or break the service, or to get Pro without paying for it."
+        }
+      ]
+    },
+    {
+      "id": "the-pro-plan",
+      "title": "The Pro plan",
+      "body": "Pro is a subscription that renews until you cancel. Cancel by writing through the [contact form](/contact/); it ends at the close of the period you paid for, as set out on the [refund page](/refund/).",
+      "items": [
+        {
+          "title": "Price and renewal",
+          "body": "The current prices and what each plan includes are shown only on [the pricing page](/pricing/). Prices may change for new periods with notice by email."
+        },
+        {
+          "title": "Stopping payment",
+          "body": "Cancelling stops the next charge. Access to saved presets and history continues until the paid period ends."
+        }
+      ]
+    },
+    {
+      "id": "as-is-and-liability",
+      "title": "As is and limits",
+      "body": "The service is provided as is, without a promise that it will be uninterrupted or fit a particular purpose. It is a timing aid and not a medical device or advice. To the extent the law allows, the owner is not liable for losses arising from its use, such as a missed deadline when a tab was closed, and liability is capped at what you paid in the previous twelve months.",
+      "items": [
+        {
+          "title": "Third-party services",
+          "body": "Sign-in and payment run through providers we do not control. Their own terms apply to those steps."
+        },
+        {
+          "title": "Independent site",
+          "body": "Adhd Timer is independent and not affiliated with the makers of any other timer or productivity app."
+        },
+        {
+          "title": "Changes",
+          "body": "Updated terms are posted on this page. Continuing to use the site after an update means you accept it."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "name": "Adhd Timer",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "url": "https://site.example/",
+        "name": "Adhd Timer",
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://site.example/terms/#webpage",
+        "url": "https://site.example/terms/",
+        "name": "Terms of Use – Adhd Timer",
+        "isPartOf": {
+          "@id": "https://site.example/#website"
+        },
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      }
+    ]
+  }
+}

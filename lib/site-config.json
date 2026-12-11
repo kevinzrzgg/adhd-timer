@@ -1,0 +1,1240 @@
+{
+  "title": "Adhd Timer – Free Visual ADHD Timer Online, No Sign-Up",
+  "description": "Adhd Timer is a free visual timer for ADHD: set your minutes, watch the colour shrink as time runs out, and get a sound and flash when it ends. No sign-up.",
+  "brandName": "Adhd Timer",
+  "domain": "adhd-timer.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Adhd Timer – Free Visual ADHD Timer Online, No Sign-Up",
+      "description": "Set 5, 15, 25 or 45 minutes, watch a shrinking disc run down, and get an alarm when time is up. Free ADHD timer, no account, runs in your browser.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Timer",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "eb82413b23fdae47724df2461df4bc289c663e6b165963890b69ff72aa522d4b",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:7f80f8c404b62759963ae2c4a819e6b377bd25986b4e87dad8e90d67a7dd91c0",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Adhd Timer Pro Pricing: Saved Presets and History",
+      "description": "Adhd Timer is free with no sign-up. Pro keeps your presets and history on every device: $1 for your first month, then $2.99 a month, or $24 a year.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "ade0388b33055bee8d3124dc38408a43861dbae5dddc61a8a519e53589320a51",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:5d8e7204ca1c0c2fde29c05d5233c64dec38f12bda2f6963a427ad1e87b05abc",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "About Adhd Timer – Who Runs It and How It Works",
+      "description": "Who is behind Adhd Timer, how the shrinking-disc countdown runs on your device, what it leaves out on purpose, and how to reach the owner.",
+      "index": false,
+      "canonical": "/about/",
+      "navLabel": "About",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "8b3e18f2a341f2db13f530053d33beef27ea9a4ec94b478d692ba9b896f7cb8a",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:d8b8ca65ea928998639f988b4976f4b17ca3430a1c35e0da13c32d15041d1336",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Adhd Timer – Write to the Owner",
+      "description": "Tell Adhd Timer about a countdown or alarm that behaved oddly, a missing feature, a Pro billing question, or a privacy or deletion request, and what to include.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "34b7cae4edb209f6de020ca0f08cb61cdf6089d695be606c51fefd8118a030da",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:72f6c356579d948834e8d1017dcbbd489de34e1802d6b2f039b93c05b58c24e6",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy – Adhd Timer",
+      "description": "What Adhd Timer stores: nothing from a plain countdown, an email plus saved presets and history for a Pro account, and payment details kept by Stripe.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:7e8aa8c26b56b910c4948966cb456988cf4bcae598bd89bfaf85a30f942d1f52",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use – Adhd Timer",
+      "description": "The rules for using Adhd Timer: a free countdown provided as is, a Pro subscription that cancels anytime, and what the site is not responsible for.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:9a50796834330230364c1127283f153d09019593e985a8054c28bfcc3c368a3e",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookies – Adhd Timer",
+      "description": "Which cookies Adhd Timer sets: a sign-in cookie for Pro accounts, ones the payment provider uses during checkout, and no advertising cookies.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookies – Adhd Timer",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:b41674b9cd3af2707091e7fdd4d447a316f978ab7569bc2b7df6cad083ac0eab",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Refunds and Cancellation – Adhd Timer",
+      "description": "How to cancel Adhd Timer Pro, what happens to your presets and history after you cancel, and when a charge is refunded.",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "Refunds and Cancellation – Adhd Timer",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:596ecfce3709665e40404c75a9f29250509d19518d5ebe4aef94e5f7bf94e9a0",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Timer",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+    "background": "#10335e",
+    "surface": "#17427a",
+    "text": "#f4f7fb",
+    "accent": "#8fd3ff",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "One wide container on the water field; the tool spans it on",
+    "navigationModel": "Mark left, Timer and Pricing grouped after it, About and Con",
+    "heroComposition": "Headline and one sentence only, then the tool",
+    "radiusFamily": "16px on cards and the tool, 10px on buttons, chips and field",
+    "buttonGeometry": "48px tall, 10px radius, one flat fill; primary is the water",
+    "surfaceTreatment": "Cards are one tone step above the field, no borders or shado",
+    "backgroundTexture": "None: a flat field whose lightness is the remaining time",
+    "dataDisplay": "Digits tabular, set at display size inside the disc; tables",
+    "iconLanguage": "No icon tiles; the missing-quarter disc from the mark is the",
+    "sectionSequence": [
+      "headline-one-sentence",
+      "the-tool",
+      "what-it-is-how-to-start",
+      "choose-a-length",
+      "pomodoro-why-seeing-time-helps",
+      "save-and-sync-limitations",
+      "questions",
+      "back-to-the-tool"
+    ],
+    "density": "comfortable",
+    "motion": "responsive",
+    "motionMotifs": [
+      "the disc drains by area and the page brightens in step",
+      "three sand flashes at zero; digits and disc enter over 200ms",
+      "buttons answer at once on hover and press"
+    ],
+    "typeScale": 1.35,
+    "headingWeight": 400,
+    "headingCase": "none",
+    "contentMeasure": 82,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#10335e",
+      "surface": "#17427a",
+      "text": "#f4f7fb",
+      "accent": "#8fd3ff",
+      "secondary": "#f4c86a",
+      "gradient": {
+        "angle": 165,
+        "from": "#1f4671",
+        "to": "#36638e"
+      },
+      "font": "'Lexend',system-ui,sans-serif",
+      "headingFont": "'Young Serif',Georgia,serif"
+    },
+    "variantDefaults": {
+      "tool": "one bounded darkest card: disc left with digits inside, pres",
+      "hero": "headline of at most two lines and one sentence; nothing else",
+      "faq": "question in body-bold, answer in reading text, no boxes",
+      "cards": "plain titled paragraphs on the surface tone, no icons"
+    },
+    "aestheticDirection": "dawn drain",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.1,
+        "section": 1.2
+      },
+      "displayFloorBoost": 1.05,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 1,
+        "distance": 0.6,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
+      }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Free ADHD timer you can watch run out",
+      "lede": "Pick 5, 15, 25 or 45 minutes, or type your own"
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "headline of at most two lines and one sentence, left on the",
+          "source": "what-it-is",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "one bounded card spanning the container: the disc left at fu",
+          "source": "how-to-start",
+          "capability": "focus-countdown"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "four plain titled paragraphs on the surface tone, no icons",
+                  "source": "what-it-is"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "steps",
+                  "variant": "plain numbers at text size",
+                  "source": "how-to-start"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "variant": "two columns: a length and what it suits, tabular figures, mo",
+          "source": "choose-a-length"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "pomodoro-technique"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "why-seeing-time-helps"
+                },
+                {
+                  "type": "media",
+                  "variant": "one framed photograph with a one-line caption",
+                  "source": "why-seeing-time-helps"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "save-and-sync"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "alert",
+                  "variant": "info",
+                  "source": "limitations"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "variant": "question in body-bold, answer in reading text, no boxes"
+        },
+        {
+          "type": "actions",
+          "variant": "one filled button saying the tool's own verb, Start a timer,",
+          "source": "start-now"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "headline and one sentence, no prices",
+            "emphasis": "lead"
+          },
+          {
+            "type": "cards",
+            "variant": "three plan cards side by side, the Pro monthly card in the a",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "variant": "four columns: an empty label column, Free, Pro monthly, Pro",
+            "source": "comparison"
+          },
+          {
+            "type": "faq",
+            "variant": "collapsed questions, answer in reading text",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/about/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "headline and one sentence",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "how-it-works"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "tool",
+                    "variant": "the same card, preset 15, so the page shows what it explains",
+                    "source": "how-it-works",
+                    "capability": "focus-countdown"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "variant": "plain titled paragraphs, no icons",
+            "source": "what-it-leaves-out"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "who-runs-it"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "actions",
+                    "variant": "one filled button to the contact page, Write to the owner",
+                    "source": "who-runs-it"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "headline and one sentence",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "alert",
+                    "variant": "info",
+                    "label": "The form did not send. Check the highlighted fields and try again."
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "four plain titled paragraphs, no icons",
+                    "source": "what-to-write"
+                  },
+                  {
+                    "type": "steps",
+                    "variant": "plain numbered lines",
+                    "source": "what-to-expect"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "headline of at most two lines and one sentence, left on the",
+            "source": "what-it-is",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "one bounded card spanning the container: the disc left at fu",
+            "source": "how-to-start",
+            "capability": "focus-countdown"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "four plain titled paragraphs on the surface tone, no icons",
+                    "source": "what-it-is"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "plain numbers at text size",
+                    "source": "how-to-start"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "variant": "two columns: a length and what it suits, tabular figures, mo",
+            "source": "choose-a-length"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "pomodoro-technique"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "why-seeing-time-helps"
+                  },
+                  {
+                    "type": "media",
+                    "variant": "one framed photograph with a one-line caption",
+                    "source": "why-seeing-time-helps"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "save-and-sync"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "alert",
+                    "variant": "info",
+                    "source": "limitations"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "variant": "question in body-bold, answer in reading text, no boxes"
+          },
+          {
+            "type": "actions",
+            "variant": "one filled button saying the tool's own verb, Start a timer,",
+            "source": "start-now"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "focus-countdown",
+      "title": "Visual focus timer",
+      "jtbd": "Given a chosen duration (presets of 5, 15, 25 or 45 minutes, or custom minutes), the home tool shows a shrinking disc and an mm:ss countdown that reaches zero within 2 seconds of the set time, then plays an alarm and flashes.",
+      "inputs": [
+        {
+          "id": "minutes",
+          "kind": "number",
+          "label": "Minutes",
+          "placeholder": "25",
+          "required": true
+        }
+      ],
+      "output": {
+        "label": "Countdown",
+        "description": "The tool root is #timer with data-state idle|running|paused|done|error. Four preset buttons [data-preset] 5, 15, 25, 45 sit beside the minutes field and write their value into it; 25 is filled on load"
+      },
+      "acceptance": [
+        {
+          "id": "default-25",
+          "given": {
+            "minutes": "25"
+          },
+          "expect": [
+            {
+              "kind": "equals",
+              "value": "idle"
+            },
+            {
+              "kind": "contains",
+              "value": "25:00"
+            },
+            {
+              "kind": "equals",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "id": "start-pause",
+          "given": {
+            "minutes": "5"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait",
+              "ms": 2500
+            },
+            {
+              "do": "assert-attr",
+              "target": "#timer",
+              "attr": "data-state",
+              "equals": ""
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "4:5"
+            },
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "assert-attr",
+              "target": "#timer",
+              "attr": "data-state",
+              "equals": ""
+            }
+          ]
+        },
+        {
+          "id": "reaches-zero",
+          "given": {
+            "minutes": "1"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait",
+              "ms": 10000
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "0:00"
+            },
+            {
+              "do": "assert-attr",
+              "target": "#timer",
+              "attr": "data-state",
+              "equals": ""
+            },
+            {
+              "do": "assert-attr",
+              "target": "[role=progressbar]",
+              "attr": "aria-valuenow",
+              "equals": ""
+            }
+          ]
+        },
+        {
+          "id": "minutes-out-of-range",
+          "given": {
+            "minutes": "0"
+          },
+          "expect": [
+            {
+              "kind": "equals",
+              "value": "error"
+            },
+            {
+              "kind": "contains",
+              "value": "1 and 180"
+            }
+          ]
+        },
+        {
+          "id": "error-recovers",
+          "given": {
+            "minutes": "0"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "type",
+              "target": "#minutes",
+              "text": "15"
+            },
+            {
+              "do": "assert-attr",
+              "target": "#timer",
+              "attr": "data-state",
+              "equals": ""
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The countdown runs in the visitor's browser with its own clock; no session data leaves the device."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Given a chosen duration (presets of 5, 15, 25 or 45 minutes, or custom minutes), the home tool shows a shrinking disc and an mm:ss countdown that reaches zero within 2 seconds of the set time, then plays an alarm and flashes."
+    ],
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "7d7fc9ad86fe154b5ed2c4c73a459c9f948acad318c1800022fe0dc970710547",
+  "assetPlan": [
+    {
+      "path": "/images/disc-timer.jpg",
+      "subject": "A physical classroom disc timer with its coloured dial partly gone",
+      "purpose": "",
+      "alt": "A round disc timer on a desk with a red wedge of its dial showing time remaining",
+      "source": "https://images.pexels.com/photos/38549094/pexels-photo-38549094.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/cozy-bookshelf-with-plant-and-timer-in-study-38549094/",
+      "license": "pexels-license",
+      "attribution": "Ninh Van Son via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "why-seeing-time-helps",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set to the aside's width in the site's 16px radius frame, no border, with a one-line caption in the muted text colour; nothing above it or around it",
+      "caption": "A classroom disc timer: the coloured area shrinks as the minutes pass."
+    },
+    {
+      "path": "/images/entities/len-5.svg",
+      "subject": "5 minutes",
+      "purpose": "",
+      "alt": "5 minutes",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "len-5",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/len-15.svg",
+      "subject": "15 minutes",
+      "purpose": "",
+      "alt": "15 minutes",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "len-15",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/len-45.svg",
+      "subject": "45 minutes",
+      "purpose": "",
+      "alt": "45 minutes",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "len-45",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/len-custom.svg",
+      "subject": "Custom minutes",
+      "purpose": "",
+      "alt": "Custom minutes",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "len-custom",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/email-address.svg",
+      "subject": "Email address",
+      "purpose": "",
+      "alt": "Email address",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Email address",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/saved-presets.svg",
+      "subject": "Saved presets",
+      "purpose": "",
+      "alt": "Saved presets",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Saved presets",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/session-history.svg",
+      "subject": "Session history",
+      "purpose": "",
+      "alt": "Session history",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Session history",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/messages.svg",
+      "subject": "Messages",
+      "purpose": "",
+      "alt": "Messages",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Messages",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/payment-record.svg",
+      "subject": "Payment record",
+      "purpose": "",
+      "alt": "Payment record",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Payment record",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/sign-in-session.svg",
+      "subject": "Sign-in session",
+      "purpose": "",
+      "alt": "Sign-in session",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Sign-in session",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/checkout.svg",
+      "subject": "Checkout",
+      "purpose": "",
+      "alt": "Checkout",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Checkout",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/security.svg",
+      "subject": "Security",
+      "purpose": "",
+      "alt": "Security",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Security",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/advertising.svg",
+      "subject": "Advertising",
+      "purpose": "",
+      "alt": "Advertising",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Advertising",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{--background:#10335e;--surface:#17427a;--surface-2:#0b2447;--text:#f4f7fb;--muted:#b9cbe6;--accent:#8fd3ff;--accent-text:#0b2447;--secondary:#f4c86a;--font:'Lexend',system-ui,sans-serif;--heading:'Young Serif',Georgia,serif;--radius:16px;--radius-sm:10px}\nhtml{background:var(--background);color:var(--text);font-family:var(--font);font-size:17px;line-height:1.6}\nbody{margin:0}\nhtml[data-state=running]{background:#1b4a86}\n#timer .flash{animation:flash 1.2s steps(1,end) 3}\n#timer[data-state=done] .flash{animation:flash 1.2s steps(1,end) 3}\n@keyframes flash{0%{background:var(--secondary);color:var(--accent-text)}50%{background:var(--background);color:var(--text)}100%{background:var(--background)}}\nh1,h2,h3{font-family:var(--heading);font-weight:400;text-wrap:balance}\np,li,figcaption{text-wrap:pretty}\n.digits,[data-tool-output]{font-variant-numeric:tabular-nums lining-nums}\nbutton{font:inherit;min-height:48px;border-radius:var(--radius-sm);cursor:pointer;transition:background-color .2s ease,color .2s ease}\n.btn-primary{background:var(--accent);color:var(--accent-text);border:2px solid var(--accent)}\n.btn-primary:hover{background:#a9ddff;border-color:#a9ddff}\n.btn-primary:active{background:#5fb8f0;border-color:#5fb8f0}\n.btn-primary[aria-disabled=true]{background:transparent;color:var(--accent);opacity:.7}\n.btn-primary:focus-visible,.chip:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--secondary);outline-offset:2px}\n.chip{background:transparent;color:var(--text);border:2px solid var(--muted);min-width:64px}\n.chip:hover{border-color:var(--text);background:rgba(255,255,255,.08)}\n.chip:active{background:rgba(255,255,255,.16)}\n.chip[aria-pressed=true]{background:var(--secondary);color:var(--accent-text);border-color:var(--secondary)}\ninput,select,textarea{background:var(--surface-2);color:var(--text);border:2px solid var(--muted);border-radius:var(--radius-sm);padding:0 12px}\nselect{appearance:none}\ninput:hover,select:hover,textarea:hover{border-color:var(--text)}\ninput:focus,select:focus,textarea:focus{border-color:var(--accent)}\ninput[aria-invalid=true]{border-color:var(--secondary)}\n@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "focus-countdown"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Lexend:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Young+Serif:wght@400;700&display=swap"
+  ],
+  "ogImage": "/images/disc-timer.jpg",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "Timer",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        }
+      ]
+    },
+    {
+      "title": "Site",
+      "links": [
+        {
+          "label": "About",
+          "href": "/about/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        },
+        {
+          "label": "Refunds",
+          "href": "/refund/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Adhd Timer is an independent site run by its owner and is not affiliated with any other timer app. It is a tool for making time visible, not medical advice.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in"
+    ]
+  }
+}

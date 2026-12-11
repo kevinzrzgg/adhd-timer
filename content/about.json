@@ -1,0 +1,113 @@
+{
+  "title": "About Adhd Timer – Who Runs It and How It Works",
+  "description": "Who is behind Adhd Timer, how the shrinking-disc countdown runs on your device, what it leaves out on purpose, and how to reach the owner.",
+  "h1": "About Adhd Timer",
+  "heroText": "Adhd Timer is a free countdown you can watch shrink, built for people whose sense of time slips while they work. If time blindness or a long hyperfocus stretch regularly runs over a focus session, one glance at the disc tells you what is left.",
+  "ctas": [
+    {
+      "label": "Start a timer",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See what Pro adds",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How the timer works",
+      "body": "You pick one of the 4 presets or enter your own minutes, and the countdown with its shrinking disc runs on your device. Nothing about the session is sent anywhere while it counts, and it reaches zero within 2 seconds of the set time before the alarm sound and flash go off.",
+      "items": [
+        {
+          "title": "Plan the executive function part",
+          "body": "Deciding how long a task gets is the load a timer takes off executive function. A 15 minute disc makes an open-ended job finite, so starting is easier."
+        },
+        {
+          "title": "Full screen for distance",
+          "body": "Open the timer in full screen on a spare display and the disc stays readable from across a room or desk without reading digits."
+        },
+        {
+          "title": "Sound needs an open tab",
+          "body": "The alarm plays from the tab you started. If the tab is closed or the device is muted, the disc still empties but you will not hear it."
+        },
+        {
+          "title": "Stopping hyperfocus",
+          "body": "Because the end is a sound and a flash, not a number you must check, a session can pull you out of hyperfocus at the minute you chose."
+        }
+      ]
+    },
+    {
+      "id": "what-it-leaves-out",
+      "title": "What it leaves out",
+      "body": "The tool does one job, so several things common in this category are here on purpose left out. Saving presets and keeping a history beyond the browser is the one thing added, and [the Pro plan](/pricing/) lists it.",
+      "items": [
+        {
+          "title": "No task list or planner",
+          "body": "It does not schedule your day or hold a to-do list. Bring one task, start one session."
+        },
+        {
+          "title": "No streaks or scores",
+          "body": "There is nothing to keep alive and no reward to chase. Missing a day costs nothing."
+        },
+        {
+          "title": "No medical guidance",
+          "body": "It does not suggest anything about care or give advice about attention issues. Ask a qualified professional for that."
+        },
+        {
+          "title": "Kids mode is how you use it",
+          "body": "A parent or teacher running homework with a child gets a simple kids mode by starting a 15 minute session in full screen. Nothing else changes."
+        }
+      ]
+    },
+    {
+      "id": "who-runs-it",
+      "title": "Who runs it",
+      "body": "Adhd Timer is an independent site run by its owner, who builds and maintains it alone. There is no company, team or clinic behind it, and it is not affiliated with any other timer app.",
+      "items": [
+        {
+          "title": "How to reach the owner",
+          "body": "Write through the form on the [contact page](/contact/) about a result that looks wrong, a missing feature or a billing question."
+        },
+        {
+          "title": "Why it is free to try",
+          "body": "The countdown costs nothing to run, so it is open to everyone. Pro exists for people who want their [presets and history kept](/pricing/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "name": "Adhd Timer",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "url": "https://site.example/",
+        "name": "Adhd Timer",
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://site.example/about/#webpage",
+        "url": "https://site.example/about/",
+        "name": "About Adhd Timer",
+        "isPartOf": {
+          "@id": "https://site.example/#website"
+        },
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      }
+    ]
+  }
+}

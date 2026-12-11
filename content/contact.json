@@ -1,0 +1,94 @@
+{
+  "title": "Contact Adhd Timer – Write to the Owner",
+  "description": "Tell Adhd Timer about a countdown or alarm that behaved oddly, a missing feature, a Pro billing question, or a privacy or deletion request, and what to include.",
+  "h1": "Contact Adhd Timer",
+  "heroText": "Use the form on this page to write to Adhd Timer. Messages go straight to the owner, who reads and answers each one personally at the address you give.",
+  "ctas": [
+    {
+      "label": "Back to the timer",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Billing questions",
+      "href": "/refund/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Most messages fall into four kinds. Include the details named under each, so the owner can act on it without a round of questions.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Tell us the minutes you set, what the timer did (ran long, stopped early, no alarm sound or flash) and which browser and device you used."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Say what you wanted to do, such as a kids mode or a way to run a break after a focus session, and what you did instead."
+        },
+        {
+          "title": "Pro and billing",
+          "body": "Give the email on the account, the date of the charge and what you expected. Cancellations and refunds are explained on the [refund page](/refund/)."
+        },
+        {
+          "title": "Privacy or deletion",
+          "body": "Name the account email and whether you want presets and history deleted or the whole account. The [privacy policy](/privacy/) says what is stored."
+        }
+      ]
+    },
+    {
+      "id": "what-to-expect",
+      "title": "What to expect",
+      "body": "Every message gets a reply from the owner, not an automated response. Questions about [how the tool works](/about/) are answered from this site; billing changes are checked against the payment record first, so they can take a little longer.",
+      "items": [
+        {
+          "title": "Help with another app",
+          "body": "We cannot fix or explain other timer apps. Their own support can."
+        },
+        {
+          "title": "Medical questions",
+          "body": "We cannot advise on attention difficulties or care. A qualified professional can."
+        },
+        {
+          "title": "Custom setups",
+          "body": "We do not build personal versions of the timer, but feature requests are read and shape what comes next."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "name": "Adhd Timer",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "url": "https://site.example/",
+        "name": "Adhd Timer",
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      },
+      {
+        "@type": "ContactPage",
+        "@id": "https://site.example/contact/#webpage",
+        "url": "https://site.example/contact/",
+        "name": "Contact Adhd Timer",
+        "isPartOf": {
+          "@id": "https://site.example/#website"
+        },
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      }
+    ]
+  }
+}
