@@ -1,5 +1,3 @@
-"use client";
-
 import { FocusTimer } from "./FocusTimer";
 import type { NativeRouteProps } from "./registry";
 import type { PageContent } from "@/lib/content";

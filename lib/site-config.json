@@ -903,13 +903,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in"
-    ]
-  },
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -1236,5 +1229,12 @@
       ]
     }
   ],
-  "footerNote": "Adhd Timer is an independent site run by its owner and is not affiliated with any other timer app. It is a tool for making time visible, not medical advice."
+  "footerNote": "Adhd Timer is an independent site run by its owner and is not affiliated with any other timer app. It is a tool for making time visible, not medical advice.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in"
+    ]
+  }
 }
