@@ -93,6 +93,9 @@ h3{font-size:19px;line-height:1.3;margin:0 0 6px}
 .plan-amount{font-size:40px;line-height:1.1;font-weight:700;letter-spacing:-.01em}
 .plan-unit{color:var(--muted);font-size:15px}
 .plan-note{margin:0;color:var(--muted);font-size:14px}
+.plan-proof{display:flex;flex-direction:column;gap:6px}
+.plan-terms,.plan-results{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+.plan-terms a{color:var(--accent)}
 .plan-list{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px}
 .plan-list li{font-size:15px;line-height:1.5}
 .plan-card .btn{margin-top:auto;width:100%}
@@ -102,7 +105,7 @@ h3{font-size:19px;line-height:1.3;margin:0 0 6px}
 .brand-logo{width:28px;height:28px;border-radius:8px;flex:none;object-fit:cover}
 @media (max-width:720px){.plans-grid{grid-template-columns:minmax(0,1fr)}.plan-amount{font-size:34px}.plan-card .btn{width:100%}}
 .legal-head h1{max-width:22ch}
-.legal-head .prose{font-size:19px;color:var(--muted)}
+.legal-head .prose,.home-sections .prose,.contact-form,.legal-page .prose{font-size:19px;color:var(--muted);max-width:65ch;width:100%}
 html{scroll-behavior:smooth}
 @media (max-width:960px){:root{--gap:64px}.ss-body[data-aside],.two-col{grid-template-columns:1fr}}
 @media (max-width:720px){
