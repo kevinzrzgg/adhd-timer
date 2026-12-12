@@ -186,6 +186,7 @@ export function FocusTimer({ strings: t, defaultMinutes = 25, siteTitle }: Props
   const [deleted, setDeleted] = useState(false);
   const [installEvt, setInstallEvt] = useState<{ prompt: () => Promise<void> } | null>(null);
   const [rangeError, setRangeError] = useState(false);
+  const [mounted, setMounted] = useState(false);
   const audio = useRef<ReturnType<typeof createAudio> | null>(null);
   const lastSecond = useRef(-1);
   const lastChime = useRef(-1);
@@ -208,6 +209,8 @@ export function FocusTimer({ strings: t, defaultMinutes = 25, siteTitle }: Props
 
   // ---- loading what the device keeps -------------------------------------------------------------
   useEffect(() => {
+    setMounted(true);
+    document.querySelectorAll("[data-capability='focus-countdown']:not([data-ft-live])").forEach((node) => node.setAttribute("hidden", ""));
     setSettings(loadSettings(localStorage, defaultMinutes));
     setRounds(loadRounds(localStorage));
     const cycle = readJson<{ count: number; lastDoneAt: number }>(localStorage, KEYS.cycle);
@@ -533,7 +536,7 @@ export function FocusTimer({ strings: t, defaultMinutes = 25, siteTitle }: Props
   const TOGGLE = "ft-toggle";
 
   return (
-    <div className="ft" id="timer" data-state={rangeError ? "error" : state} data-capability="focus-countdown" data-operation="focus-countdown" data-tool="focus-countdown" aria-labelledby={`${baseId}-label`} style={fieldStyle}>
+    <div className="ft" id="timer" data-ft-live="" data-state={rangeError ? "error" : state} data-capability="focus-countdown" data-operation="focus-countdown" data-tool="focus-countdown" aria-labelledby={`${baseId}-label`} style={fieldStyle}>
       <style href="focus-timer" precedence="default">{FT_CSS}</style>
       <p id={`${baseId}-label`} className="ft-name">{t.timerLabel}</p>
       <div className="ft-main">

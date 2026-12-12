@@ -105,7 +105,7 @@ h3{font-size:19px;line-height:1.3;margin:0 0 6px}
 .brand-logo{width:28px;height:28px;border-radius:8px;flex:none;object-fit:cover}
 @media (max-width:720px){.plans-grid{grid-template-columns:minmax(0,1fr)}.plan-amount{font-size:34px}.plan-card .btn{width:100%}}
 .legal-head h1{max-width:22ch}
-.legal-head .prose{font-size:19px;color:var(--muted)}
+.legal-head .prose,.home-sections .prose,.contact-form,.legal-page .prose{font-size:19px;color:var(--muted);max-width:65ch;width:100%}
 html{scroll-behavior:smooth}
 @media (max-width:960px){:root{--gap:64px}.ss-body[data-aside],.two-col{grid-template-columns:1fr}}
 @media (max-width:720px){

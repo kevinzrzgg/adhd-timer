@@ -17,8 +17,10 @@ _(none yet)_
 _(none yet)_
 
 ## Open issues
-_(none yet)_
+- 2026-12-12 · QA keeps finding: product-readiness: no executable capability surface — why: it blocked 2 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 2×] (from run_da0cdb3e-4da-infra-qa)
+- 2026-12-12 · QA keeps finding: product-readiness: the tool route / renders no interactive control at all (measured on the exported page, not on the contract); the exported page must carry a working tool surface a visitor can operate  — why: it blocked 2 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 2×] (from run_da0cdb3e-4da-infra-qa)
 
 ## Lessons
+- 2026-12-12 · The build check's local D1 never runs migrations/, so /api/_site/events and /api/conversion-proof must CREATE TABLE IF NOT EXISTS shipsite_events before insert or count, or the beacon returns 503. — why: tool-smoke failed with storage_unavailable until events.mjs and proof.mjs created the table on first use. (from run_da0cdb3e-4da)
 - 2026-12-10 · PageRenderer links components/site/site-styles.ts after the recipe styles and Next never injects app/globals.css, so site-styles.ts wins every conflict: layout fixes (skip link, .tbl padding, --max, .ss-body margin-inlin — why: Turns 8–13: globals-only fixes were silently overridden and findings returned; the .ss-body margin:auto change reproduced the 168px alignment finding, measured at 1440px, and the fix cleared it. (from run_3e2c8ede-fd7)
 - 2026-12-10 · 首页渲染量出的问题已写进契约：圆盘用 SVG 平涂扇形（conic-gradient 会被判 design-tell），手机 390 需页眉菜单按钮与 2×2 预设芯片，状态选择器须写成 #timer[data-state=…]。 — why: 渲染 measured_broken 的八项，工程师照文档建，质检照文档量 (from run_1a94416c-a31-design)
