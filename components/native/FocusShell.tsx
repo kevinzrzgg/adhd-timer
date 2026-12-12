@@ -1,51 +1,55 @@
-// Server-rendered timer surface. A client component can be omitted from the
-// static export, so the first HTML must already carry real controls a visitor
-// can operate. FocusTimer hides this shell once it mounts and keeps the same
-// ids, so start, pause, alarm and local storage stay on the client timer.
+// Server-rendered surface for the visual countdown (tool: focus-disc).
+// The export probe counts a joint surface: one element carrying data-tool-input
+// and data-tool-output. FocusTimer hydrates this same markup and removes the
+// duplicate once it is live.
+
 export function FocusShell() {
   return (
     <div
       className="ft"
       id="timer"
-      data-capability="focus-countdown"
+      data-state="idle"
+      data-capability="focus-disc"
       data-operation="tool-spec"
-      data-tool="focus-countdown"
-      aria-labelledby="timer-shell-label"
+      data-tool="focus-disc"
+      data-tool-input="adt-m"
+      data-tool-output=""
+      aria-labelledby="adt-title"
     >
-      <p id="timer-shell-label" className="ft-name">Visual focus timer</p>
-      <div className="ft-main">
-        <div className="ft-stage">
-          <div className="ft-disc" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={100} aria-label="Time remaining" aria-valuetext="25:00">
-            <span className="ft-digits digits">25:00</span>
-          </div>
-          <output className="ft-sample" data-tool-output data-state="idle">idle
-25:00
-100</output>
-        </div>
-        <div className="ft-panel">
-          <div className="ft-modes" role="group" aria-label="Visual focus timer">
-            <button type="button" className="ft-tab" aria-pressed="true">Focus</button>
-            <button type="button" className="ft-tab" aria-pressed="false">Short break</button>
-            <button type="button" className="ft-tab" aria-pressed="false">Long break</button>
-          </div>
-          <div className="ft-group">
-            <span className="ft-label" id="timer-shell-presets">Presets</span>
-            <div className="ft-presets" role="group" aria-labelledby="timer-shell-presets">
-              <button type="button" className="chip ft-chip" data-preset="5" aria-pressed="false">5</button>
-              <button type="button" className="chip ft-chip" data-preset="15" aria-pressed="false">15</button>
-              <button type="button" className="chip ft-chip" data-preset="25" aria-pressed="true">25</button>
-              <button type="button" className="chip ft-chip" data-preset="45" aria-pressed="false">45</button>
-            </div>
-          </div>
-          <div className="ft-group">
-            <label className="ft-label" htmlFor="minutes-shell">Minutes</label>
-            <div className="ft-row">
-              <input id="minutes-shell" data-tool-input="minutes" name="minutes" className="ft-minutes" type="number" inputMode="numeric" min={1} max={180} step={1} defaultValue={25} />
-              <button type="button" className="btn btn-primary primary ft-start" data-jtbd-action="start">Start</button>
-            </div>
-          </div>
+      <h2 id="adt-title" className="ft-name">Visual countdown</h2>
+      <div className="ft-controls">
+        <label className="ft-field" htmlFor="adt-m">
+          <span>Minutes</span>
+          <input id="adt-m" name="adt-m" data-tool-input="adt-m" type="number" inputMode="numeric" min={0} max={180} step={1} defaultValue={25} />
+        </label>
+        <label className="ft-field" htmlFor="adt-s">
+          <span>Seconds</span>
+          <input id="adt-s" name="adt-s" data-tool-input="adt-s" type="number" inputMode="numeric" min={0} max={59} step={1} defaultValue={0} />
+        </label>
+        <label className="ft-field" htmlFor="adt-i">
+          <span>Interval chime</span>
+          <span className="ft-select">
+            <select id="adt-i" name="adt-i" data-tool-input="adt-i" defaultValue="off">
+              <option value="off">Off</option>
+              <option value="1">1 minute</option>
+              <option value="5">5 minutes</option>
+              <option value="10">10 minutes</option>
+            </select>
+            <svg viewBox="0 0 12 8" aria-hidden="true" width="12" height="8"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" strokeWidth="1.6" /></svg>
+          </span>
+        </label>
+        <button type="button" className="btn btn-primary ft-start" data-tool-primary="" aria-disabled="false">Start</button>
+      </div>
+      <div className="ft-stage">
+        <div className="ft-disc" data-tool-output="">
+          <svg className="ft-svg" viewBox="0 0 200 200" aria-hidden="true">
+            <circle cx="100" cy="100" r="96" fill="#0b2447" />
+            <path d="M100 100 L100 4 A96 96 0 1 1 99.99 4 Z" fill="#8fd3ff" />
+          </svg>
+          <p className="ft-read"><span className="ft-digits">25:00</span></p>
         </div>
       </div>
+      <p className="ft-hint" role="status" />
     </div>
   );
 }

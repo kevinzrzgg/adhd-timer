@@ -31,6 +31,11 @@
       ]
     },
     {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (success or failure, and how long it took). A countdown's length, remaining time and interval stay in this browser tab."
+    },
+    {
       "id": "payments",
       "title": "Card payments",
       "body": "You type card details on Stripe's checkout, not into an Adhd Timer form. This site does not store a full card number.",

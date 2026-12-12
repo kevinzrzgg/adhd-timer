@@ -21,14 +21,13 @@ export default function HomePage({ content, config, route }: NativeRouteProps) {
       <SkipLink language={language} />
       <SiteHeader config={config} language={language} route={route} />
       <main id="main">
-        <Section id="top" className="home-hero" level={1}>
-          <h1>{content.h1}</h1>
-          <p className="lead">{content.description || lede}</p>
-        </Section>
-        <Section id="tool" className="home-tool">
+        <section id="tool" className="home-tool" aria-labelledby="page-title">
+          <div className="home-title">
+            <h1 id="page-title">{content.h1}</h1>
+          </div>
           <FocusShell />
           <FocusTimer strings={uiStringsFor(language)} siteTitle={content.title ?? config.title} />
-        </Section>
+        </section>
         <Container>
           <div className="prose home-intro"><Md text={lede} /></div>
         </Container>

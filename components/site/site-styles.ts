@@ -72,12 +72,10 @@ h3{font-size:19px;line-height:1.3;margin:0 0 6px}
 .fig img{display:block;width:100%;height:auto;border-radius:var(--radius);max-width:880px}
 .fig figcaption{color:var(--muted);font-size:14px;margin-top:10px;max-width:var(--measure)}
 .tbl-date{margin:0}
-.home-hero{padding:28px 0 4px;text-align:center}
-.home-hero h1,.home-hero .lead{margin-inline:auto}
-.home-hero h1{max-width:20ch}
-.home-hero .lead{max-width:52ch}
-.home-tool{padding:8px 0 48px}
-.home-intro{margin:24px auto 0}
+.home-tool{padding:12px 0 32px;width:min(100% - 32px,760px);margin-inline:auto}
+	.home-title{margin:0 0 8px}
+	.home-title h1{font-size:clamp(22px,2.4vw,28px);line-height:1.15;margin:0;max-width:28ch}
+	.home-intro{margin:8px auto 0}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 26px;font-weight:600;font-size:17px;text-decoration:none;border:2px solid transparent}
 .btn-quiet{display:inline-flex;align-items:center;min-height:24px;color:var(--accent);text-decoration:underline;text-underline-offset:4px;font-size:17px}
 .btn-quiet:hover{color:var(--secondary)}
