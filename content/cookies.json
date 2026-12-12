@@ -1,84 +1,51 @@
 {
-  "title": "Cookies – Adhd Timer",
-  "description": "Which cookies Adhd Timer sets: a sign-in cookie for Pro accounts, ones the payment provider uses during checkout, and no advertising cookies.",
-  "h1": "Cookies on Adhd Timer",
-  "heroText": "Adhd Timer sets no advertising or cross-site tracking cookies. The few that exist keep you signed in and make checkout work, and this page lists them.",
+  "title": "Adhd Timer cookies",
+  "description": "What Adhd Timer does not store in the browser, and what changes if you block site storage.",
+  "h1": "Cookies",
+  "heroText": "This page says what Adhd Timer does not store in the browser, and what blocking that storage changes.",
   "ctas": [
     {
-      "label": "Privacy Policy",
-      "href": "/privacy/",
-      "primary": false
-    },
-    {
-      "label": "Contact",
-      "href": "/contact/",
+      "label": "Start a countdown",
+      "href": "/",
       "primary": true
     }
   ],
   "sections": [
     {
-      "id": "which-cookies",
-      "title": "Which cookies are set",
-      "body": "Running [the timer](/) sets no cookie that identifies you. The table shows every cookie a signed-in visitor or a buyer can get.",
-      "table": {
-        "caption": "Cookies used",
-        "columns": [
-          "Cookie",
-          "Set when",
-          "Purpose"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Sign-in session",
-              "You sign in to Pro",
-              "Keeps you signed in on that browser"
-            ],
-            "status": "working"
-          },
-          {
-            "cells": [
-              "Checkout",
-              "You open the payment form",
-              "Lets the payment provider identify the purchase"
-            ],
-            "status": "working"
-          },
-          {
-            "cells": [
-              "Security",
-              "Any page load",
-              "Set by the hosting to filter abusive traffic"
-            ],
-            "status": "working"
-          },
-          {
-            "cells": [
-              "Advertising",
-              "Never",
-              "None are set"
-            ],
-            "status": "working"
-          }
-        ]
-      }
-    },
-    {
-      "id": "controlling-cookies",
-      "title": "Controlling them",
-      "body": "Blocking cookies in your browser leaves the free timer fully working. You will then be signed out of Pro each time you close the browser, since the sign-in cookie cannot be kept.",
+      "id": "what-is-set",
+      "title": "What gets set",
+      "body": "Adhd Timer does not set advertising cookies.",
       "items": [
         {
-          "title": "Browser settings",
-          "body": "Every browser lets you block or delete cookies per site. Checkouts can fail if the payment provider's cookie is blocked."
+          "title": "Paid sign-in",
+          "body": "If the browser shows a cookie from this site after you sign in, it is there to keep that sign-in."
         },
         {
-          "title": "No consent banner needed",
-          "body": "Because nothing is set for statistics or advertising, the only cookies are ones the service needs to run."
+          "title": "Free countdown",
+          "body": "A countdown with no account does not ask you to accept a cookie."
         },
         {
-          "title": "What changes",
-          "body": "If a statistics or error-reporting service is ever added, it will be listed here first and the [privacy policy](/privacy/) updated."
+          "title": "Stripe checkout",
+          "body": "Checkout runs on Stripe, which may set cookies on Stripe pages for payment and fraud checks."
+        }
+      ]
+    },
+    {
+      "id": "your-choice",
+      "title": "Refusing cookies",
+      "body": "You can clear site data or block cookies in the browser. A paid sign-in will not persist if that storage is blocked.",
+      "items": [
+        {
+          "title": "Countdown on screen",
+          "body": "Blocking that storage does not stop a countdown that is already on the screen."
+        },
+        {
+          "title": "Other data",
+          "body": "Other data the site keeps is described in the [privacy policy](/privacy/). Questions go through the [contact page](/contact/)."
+        },
+        {
+          "title": "Run one",
+          "body": "The countdown is the [free visual ADHD timer](/)."
         }
       ]
     }
@@ -95,8 +62,8 @@
       {
         "@type": "WebSite",
         "@id": "https://site.example/#website",
-        "url": "https://site.example/",
         "name": "Adhd Timer",
+        "url": "https://site.example/",
         "publisher": {
           "@id": "https://site.example/#organization"
         }
@@ -105,7 +72,7 @@
         "@type": "WebPage",
         "@id": "https://site.example/cookies/#webpage",
         "url": "https://site.example/cookies/",
-        "name": "Cookies – Adhd Timer",
+        "name": "Cookies",
         "isPartOf": {
           "@id": "https://site.example/#website"
         },

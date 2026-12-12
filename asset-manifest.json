@@ -2,19 +2,10 @@
   "available": [
     "/images/disc-timer.jpg",
     "/images/vision-manifest.json",
-    "/images/entities/len-5.svg",
-    "/images/entities/len-15.svg",
-    "/images/entities/len-45.svg",
-    "/images/entities/len-custom.svg",
-    "/images/entities/email-address.svg",
-    "/images/entities/saved-presets.svg",
-    "/images/entities/session-history.svg",
-    "/images/entities/messages.svg",
-    "/images/entities/payment-record.svg",
-    "/images/entities/sign-in-session.svg",
-    "/images/entities/checkout.svg",
-    "/images/entities/security.svg",
-    "/images/entities/advertising.svg"
+    "/images/entities/saved-setups.svg",
+    "/images/entities/devices.svg",
+    "/images/entities/report-weeks.svg",
+    "/images/entities/ads.svg"
   ],
   "missing": []
 }

@@ -1,255 +1,172 @@
 {
-  "title": "Adhd Timer – Free Visual ADHD Timer Online, No Sign-Up",
-  "description": "Set 5, 15, 25 or 45 minutes, watch a shrinking disc run down, and get an alarm when time is up. Free ADHD timer, no account, runs in your browser.",
-  "h1": "Free ADHD timer you can watch run out",
-  "heroText": "Pick 5, 15, 25 or 45 minutes, or type your own minutes, and start. A disc shrinks as the time passes, a mm:ss countdown runs beside it, and at zero the page plays an alarm and flashes. The timer is free, needs no sign-in, and runs in your browser. If you want your presets and history on more than one device, the [Pro plan](/pricing/) adds that.",
+  "title": "Adhd Timer - free visual countdown, no sign-up",
+  "description": "Pick a length on this ADHD timer and watch the disc shrink. Free to start, on the page you already opened.",
+  "h1": "Free visual ADHD timer",
+  "heroText": "Pick a length on this ADHD timer and the disc starts shrinking. It is free, and you do not sign up. At zero there is an alarm and a flash. Nothing you set is uploaded. Details are in the [privacy policy](/privacy/).",
   "ctas": [
     {
-      "label": "Start a 25 minute timer",
+      "label": "Start the countdown",
       "href": "/",
       "primary": true
-    },
-    {
-      "label": "See what Pro adds",
-      "href": "/pricing/",
-      "primary": false
     }
   ],
   "sections": [
     {
       "id": "what-it-is",
-      "title": "What a visual timer is",
-      "body": "A visual timer shows time as space. Instead of reading a number, you watch how much is left the way you watch a glass empty. Adhd Timer keeps that picture large and puts the exact minutes and seconds next to it.",
+      "title": "What this ADHD timer is",
+      "body": "If minutes vanish until you are already late, that gap is often called time agnosia. A visual timer turns that wait into a shape you can glance at, instead of a figure you have to hold in your head.",
       "items": [
         {
-          "title": "A shrinking disc",
-          "body": "The disc starts full and loses area at an even rate, so a half-empty disc means half your time is gone."
+          "title": "Custom minutes",
+          "body": "Custom minutes means any number of minutes you need, including a length that is not 25."
         },
         {
-          "title": "A mm:ss countdown",
-          "body": "The digits count down beside the disc and reach zero within 2 seconds of the length you set."
+          "title": "A chime on the way",
+          "body": "A short chime can sound every 1, 5 or 10 minutes, or you can keep the session quiet until it finishes."
         },
         {
-          "title": "An alarm and a flash",
-          "body": "At zero the page plays a sound and flashes until you come back, so you notice the end even with your eyes elsewhere."
-        },
-        {
-          "title": "Four lengths or your own",
-          "body": "Start from a 5, 15, 25 or 45 minute preset, or enter any number of minutes you choose."
+          "title": "Glance, don't calculate",
+          "body": "Seeing the wait is the job. You should not have to do math to know how much time is left."
         }
       ]
     },
     {
-      "id": "how-to-start",
-      "title": "How to start a timer",
-      "body": "Nothing to install and no account to create. The whole sequence takes one screen.",
+      "id": "pomodoro-and-breaks",
+      "title": "Pomodoro technique and breaks",
+      "body": "The pomodoro technique splits work into intervals, typically 25 minutes, then a short break of 5 minutes, and a longer break of 15–30 minutes after four work intervals, as the [Pomodoro Technique](https://en.wikipedia.org/wiki/Pomodoro_Technique) page describes. You can follow that pattern, or time only the break.",
       "steps": [
         {
-          "title": "Choose a length",
-          "body": "Tap one of the four presets or enter your own minutes. The disc resizes to match."
+          "title": "Work block",
+          "body": "When you want the usual pattern, use 25 minutes and stay with one task until that block ends."
         },
         {
-          "title": "Press start",
-          "body": "The disc begins to shrink and the countdown runs. Keep the tab where you can see it."
+          "title": "Break timer",
+          "body": "The break timer is the short pause after the block, 5 minutes in the usual pattern."
         },
         {
-          "title": "Switch when it rings",
-          "body": "When the alarm sounds, stop what you were doing and either take a break or move to the next task. This is the task switch the timer exists to make easier."
-        },
-        {
-          "title": "Add it to your home screen",
-          "body": "On a phone, open the browser menu and choose Add to Home Screen. In a desktop Chrome or Edge, open the site menu and choose Install page."
+          "title": "Task switching",
+          "body": "The end of that pause is your cue for task switching. The page does not choose the next task."
         }
-      ]
-    },
-    {
-      "id": "choose-a-length",
-      "title": "Choosing your minutes",
-      "body": "Short lengths work for starting; longer ones for staying in. Try one for a week before you change it.",
-      "table": {
-        "caption": "What each length suits",
-        "columns": [
-          "Length",
-          "Good for",
-          "What to do at zero"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "5 minutes",
-              "Starting a task you keep putting off, or a quick reset",
-              "Move straight into the real task"
-            ],
-            "status": "working",
-            "recordKey": "len-5",
-            "observedAt": "2026-12-10"
-          },
-          {
-            "cells": [
-              "15 minutes",
-              "One small job: an email, a sink of dishes, a first draft",
-              "Take a 5 minute break"
-            ],
-            "status": "working",
-            "recordKey": "len-15",
-            "observedAt": "2026-12-10"
-          },
-          {
-            "cells": [
-              "45 minutes",
-              "Deep work once you are already warmed up",
-              "Take a longer break of 15 minutes"
-            ],
-            "status": "working",
-            "recordKey": "len-45",
-            "observedAt": "2026-12-10"
-          },
-          {
-            "cells": [
-              "Custom minutes",
-              "A meeting, a class period, a bus ride, anything with a fixed end",
-              "Set the length to match it"
-            ],
-            "status": "working",
-            "recordKey": "len-custom",
-            "observedAt": "2026-12-10"
-          }
-        ]
+      ],
+      "image": {
+        "src": "/images/disc-timer.jpg",
+        "alt": "A small timer on a bookshelf beside a plant",
+        "credit": "Ninh Van Son via Pexels",
+        "sourceUrl": "https://images.pexels.com/photos/38549094/pexels-photo-38549094.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
       }
     },
     {
-      "id": "pomodoro-technique",
-      "title": "Running Pomodoro rounds",
-      "body": "The Pomodoro technique splits work into focus sessions separated by short breaks, as [its Wikipedia entry explains](https://en.wikipedia.org/wiki/Pomodoro_Technique). This timer plays both parts. Set 25 minutes for the focus session and, when it rings, set 5 for the break timer. After three or four rounds, take a longer one. Because the break is a fresh timer with its own shrinking disc, you see the rest running out too, which makes it easier to return than a silent pause."
-    },
-    {
-      "id": "why-seeing-time-helps",
-      "title": "Why seeing the time helps",
-      "body": "Many people with ADHD describe time blindness: the next hour does not feel different from the next five minutes, a difficulty [ADDitude covers in its guide](https://additudemag.com/time-blindness-adhd/). Clinicians sometimes call it time agnosia. A visual timer replaces that missing feeling with something you can check in one glance, which helps with planning how long a task takes. The same picture works as a classroom timer on a projector, where a whole room can see how long is left without reading digits aloud.",
+      "id": "stays-on-screen",
+      "title": "Stays on the screen",
+      "body": "The disc stays fixed in view while you scroll, so the countdown cannot slip off the screen. It is large enough to read from the other side of a desk.",
       "items": [
         {
-          "title": "Starting",
-          "body": "A shrinking disc makes the task feel finite, so beginning it costs less."
+          "title": "Add to home screen",
+          "body": "You can add to home screen from Chrome and open this page from the icon ([Use web apps](https://support.google.com/chrome/answer/9658361)). Nothing is installed from a store."
         },
         {
-          "title": "Staying on one thing",
-          "body": "With the end visible there is less need to check the clock, and fewer self-interruptions."
-        },
-        {
-          "title": "Stopping",
-          "body": "The alarm gives a clear moment to stop, which matters when focus runs past the time you meant to spend."
+          "title": "Classroom timer",
+          "body": "A classroom timer is this countdown on a shared screen. Adhd Timer does not collect student names or class lists."
         }
       ]
-    },
-    {
-      "id": "save-and-sync",
-      "title": "Keeping your lengths",
-      "body": "Without an account the timer keeps up to 5 saved presets and 7 days of history in this browser, and nothing leaves your device. [Pro](/pricing/) lifts that to 50 presets and a year of history, synced across up to 5 devices."
     },
     {
       "id": "limitations",
       "title": "What it does not do",
-      "body": "Adhd Timer is a timer and stops there. It is not a treatment and gives no medical advice. [About the site](/about/) says who runs it and how the tool works.",
+      "body": "This page is a countdown, not medical care. For what ADHD is and where to find help, see the [National Institute of Mental Health](https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd).",
       "items": [
         {
-          "title": "No app store download",
-          "body": "It is a web page. You can add it to your home screen, but there is no install from an app store."
+          "title": "No day plan",
+          "body": "It will not make a schedule, a to-do list, or a reminder tied to a named task."
         },
         {
-          "title": "No to-do list or schedule",
-          "body": "It does not hold tasks, connect to a task app, or plan your day. It only counts one length down at a time."
+          "title": "A refresh ends the run",
+          "body": "A refresh or a closed tab ends the run in progress. Keeping a setup for a later visit is on [Pricing](/pricing/)."
         },
         {
-          "title": "No sync without an account",
-          "body": "Free presets and history stay in the browser you saved them in."
-        },
-        {
-          "title": "One alarm",
-          "body": "The alarm needs your device's sound turned up; the flash is the backup when it is muted."
+          "title": "One countdown",
+          "body": "This page runs one countdown at a time. It does not put several timers on the same screen."
         }
       ]
     },
     {
-      "id": "start-now",
-      "title": "Start your timer",
-      "body": "Set a length above and press start. A question about a result or a missing feature can go through the [contact page](/contact/)."
+      "id": "who-runs",
+      "title": "Who runs it",
+      "body": "Adhd Timer is an independent site run by its owner, and it is not affiliated with any timer brand or health organization named here. See [how the timer runs](/about/)."
+    },
+    {
+      "id": "start-again",
+      "title": "Start the countdown",
+      "body": "Ready when you are: [start the countdown](/)."
     }
   ],
   "faq": [
     {
-      "question": "Does an ADHD timer treat ADHD?",
-      "answer": "No. It is a clock that shows time passing and rings when a session ends. It does not diagnose, treat or cure anything, and nothing on this site is medical advice. For questions about ADHD itself, talk to a qualified clinician."
+      "question": "What if I hear no chime and no alarm?",
+      "answer": "Start the countdown with a tap so the browser is allowed to play sound. If you still hear nothing, use the [contact form](/contact/) and name the browser you used."
     },
     {
-      "question": "Do I need to install anything?",
-      "answer": "No. The timer runs in your browser on a phone, tablet or computer. If you want an icon like an app, add the page to your home screen as described in the steps above."
+      "question": "Does paying change how a session runs?",
+      "answer": "No. Paying does not change how a session runs on this page."
     },
     {
-      "question": "Where is my saved history kept?",
-      "answer": "On the device you used. With no account, presets and history stay in that browser's storage and are not sent to a server. Details are in the [privacy policy](/privacy/)."
+      "question": "Can I use it on a phone?",
+      "answer": "Yes. It runs in the browser on a phone and on a computer."
     },
     {
-      "question": "Will the alarm sound if my phone is on silent?",
-      "answer": "Only if your device lets browser audio through. Turn the volume up before you start; if the sound is blocked, the page still flashes at zero so the end is visible."
+      "question": "What if the time I see looks wrong?",
+      "answer": "Use the [contact form](/contact/) and include the length you set and the time you expected to see."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "WebSite",
-        "@id": "https://site.example/#website",
-        "name": "Adhd Timer",
-        "url": "https://site.example/"
-      },
-      {
         "@type": "SoftwareApplication",
-        "@id": "https://site.example/#app",
         "name": "Adhd Timer",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web",
         "url": "https://site.example/",
-        "applicationCategory": "UtilityApplication",
-        "operatingSystem": "Any",
+        "isAccessibleForFree": true,
         "offers": {
           "@type": "Offer",
           "price": "0",
           "priceCurrency": "USD"
-        },
-        "description": "Free visual ADHD timer: a shrinking disc and an mm:ss countdown that plays an alarm at zero. No sign-up."
+        }
       },
       {
         "@type": "FAQPage",
-        "@id": "https://site.example/#faq",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Does an ADHD timer treat ADHD?",
+            "name": "What if I hear no chime and no alarm?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. It is a clock that shows time passing and rings when a session ends. It does not diagnose, treat or cure anything."
+              "text": "Start the countdown with a tap so the browser is allowed to play sound. If you still hear nothing, use the contact form and name the browser you used."
             }
           },
           {
             "@type": "Question",
-            "name": "Do I need to install anything?",
+            "name": "Does paying change how a session runs?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. The timer runs in your browser on a phone, tablet or computer."
+              "text": "No. Paying does not change how a session runs on this page."
             }
           },
           {
             "@type": "Question",
-            "name": "Where is my saved history kept?",
+            "name": "Can I use it on a phone?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "On the device you used. With no account, presets and history stay in that browser's storage and are not sent to a server."
+              "text": "Yes. It runs in the browser on a phone and on a computer."
             }
           },
           {
             "@type": "Question",
-            "name": "Will the alarm sound if my phone is on silent?",
+            "name": "What if the time I see looks wrong?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Only if your device lets browser audio through. Turn the volume up before you start; if the sound is blocked, the page still flashes at zero."
+              "text": "Use the contact form and include the length you set and the time you expected to see."
             }
           }
         ]

@@ -1,122 +1,185 @@
 {
-  "title": "Adhd Timer Pro Pricing: Saved Presets and History",
-  "description": "Adhd Timer is free with no sign-up. Pro keeps your presets and history on every device: $1 for your first month, then $2.99 a month, or $24 a year.",
-  "h1": "Adhd Timer Pro pricing",
-  "heroText": "The [timer itself](/) is free and stays free. Pro is for people who use it every day and want their saved lengths and focus history on both their phone and their computer. It is sold by [an independent site](/about/), not by an app store.",
+  "title": "Adhd Timer pricing: ADHD timer pro",
+  "description": "Pricing if you want an ADHD timer pro setup waiting on the next device. Monthly, yearly, or one payment and no renewal.",
+  "h1": "ADHD timer pro pricing",
+  "heroText": "These plans are for people who time here more than once. Adhd Timer is an independent site run by its owner.",
   "ctas": [
     {
-      "label": "Use the free timer",
+      "label": "Start timing free",
       "href": "/",
-      "primary": true
+      "primary": false
+    },
+    {
+      "label": "Get Plus",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "plus",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Plus yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "plus-annual",
+      "provider": "stripe"
+    },
+    {
+      "label": "Buy Keep 1 setup",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "keep-1",
+      "provider": "stripe"
     }
   ],
   "sections": [
     {
       "id": "plans",
       "title": "Plans",
-      "body": "Three ways to use Adhd Timer. Secure checkout through Stripe; cancel anytime.",
+      "body": "You will see an upgrade when you try to save a setup, continue on another device, remove the ad, or open a report past today. Billing opens on monthly.",
       "items": [
         {
-          "title": "Pro",
-          "body": "$1 for your first month, for new customers only. Then $2.99 a month. Cancel anytime. Your saved lengths and focus history follow you between phone and computer."
+          "title": "Free, to start a countdown now",
+          "body": "$0. No sign-up."
+        },
+        {
+          "title": "Plus, for a setup that follows you",
+          "body": "Recommended. $1 ~~$5~~ your first month, then $5/mo. First month for new customers only. On yearly, $4.17 a month, save 17%, billed $50 yearly. Your length and sound are waiting on the next visit."
+        },
+        {
+          "title": "Keep 1 setup, if you do not want a renewal",
+          "body": "$9 once. Nothing is charged again."
         }
       ]
     },
     {
       "id": "comparison",
-      "title": "What differs between the plans",
-      "body": "The timer is identical on every plan; the table lists the rest."
+      "title": "What differs",
+      "body": "Plus yearly uses this same Plus column, and these rows are the limits that differ.",
+      "table": {
+        "caption": "Plan limits",
+        "columns": [
+          "Limit",
+          "Free",
+          "Plus",
+          "Keep 1 setup"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Saved setups",
+              "0",
+              "3",
+              "1"
+            ],
+            "status": "working",
+            "recordKey": "saved-setups",
+            "observedAt": "2026-12-12"
+          },
+          {
+            "cells": [
+              "Devices",
+              "1",
+              "2",
+              "1"
+            ],
+            "status": "working",
+            "recordKey": "devices",
+            "observedAt": "2026-12-12"
+          },
+          {
+            "cells": [
+              "Report weeks",
+              "0",
+              "8",
+              "0"
+            ],
+            "status": "working",
+            "recordKey": "report-weeks",
+            "observedAt": "2026-12-12"
+          },
+          {
+            "cells": [
+              "Ads",
+              "Shown",
+              "Removed",
+              "Shown"
+            ],
+            "status": "working",
+            "recordKey": "ads",
+            "observedAt": "2026-12-12"
+          }
+        ],
+        "lastCheckedAt": "2026-12-12"
+      }
     },
     {
       "id": "faq",
       "title": "Billing questions",
-      "body": "What you pay, how you stop, and what happens if something goes wrong."
+      "body": "Secure checkout. Cancel anytime."
     }
   ],
   "faq": [
     {
-      "question": "What am I charged today?",
-      "answer": "New monthly customers pay $1 today. The plan then renews at $2.99 a month until you cancel. The yearly plan charges $24 once and renews a year later. Any tax is shown on the checkout page before you pay."
+      "question": "Does the card price include tax?",
+      "answer": "The hosted checkout states any tax. The figure on the card is the plan price before that tax is added."
     },
     {
-      "question": "How do I cancel?",
-      "answer": "Open the billing page from your account and cancel the subscription. It stays active until the end of the period you paid for and does not renew after that. The free timer keeps working with or without a plan."
+      "question": "Where is my card charged?",
+      "answer": "Payment happens on a hosted checkout page. Adhd Timer does not store the card number."
     },
     {
-      "question": "Can I get a refund?",
-      "answer": "Yes, under the terms on the [refund policy page](/refund/). If Pro did not sync your presets or history, or you were charged after cancelling, [write to us](/contact/) with the email you paid with and the date of the charge."
+      "question": "What if a charge looks wrong?",
+      "answer": "Use the [contact form](/contact/) and include the date, the amount, and the plan name on the charge."
     },
     {
-      "question": "Which payment methods do you take?",
-      "answer": "Card, Apple Pay, Google Pay and Link, all handled by Stripe. This site never sees your card number. Payment details are kept by the payment provider, as the [privacy policy](/privacy/) explains."
-    },
-    {
-      "question": "What happens if I stop paying?",
-      "answer": "Your account drops to the Free plan. The timer carries on, with the presets and history that Free keeps on one device. The [terms of use](/terms/) cover ending a subscription in full."
+      "question": "How do refunds work?",
+      "answer": "Who can get a refund, how to ask, and how long it takes are on the [refund page](/refund/). Follow that page for eligibility, the steps and the timing."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Adhd Timer",
-            "item": "https://site.example/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Pricing",
-            "item": "https://site.example/pricing/"
-          }
-        ]
+        "@type": "WebPage",
+        "name": "Adhd Timer pricing",
+        "url": "https://site.example/pricing/"
       },
       {
         "@type": "FAQPage",
-        "@id": "https://site.example/pricing/#faq",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What am I charged today?",
+            "name": "Does the card price include tax?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "New monthly customers pay $1 today. The plan then renews at $2.99 a month until you cancel. The yearly plan charges $24 once and renews a year later."
+              "text": "The hosted checkout states any tax. The figure on the card is the plan price before that tax is added."
             }
           },
           {
             "@type": "Question",
-            "name": "How do I cancel?",
+            "name": "Where is my card charged?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Open the billing page from your account and cancel the subscription. It stays active until the end of the period you paid for and does not renew after that."
+              "text": "Payment happens on a hosted checkout page. Adhd Timer does not store the card number."
             }
           },
           {
             "@type": "Question",
-            "name": "Can I get a refund?",
+            "name": "What if a charge looks wrong?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, under the terms on the refund policy page."
+              "text": "Use the contact form and include the date, the amount, and the plan name on the charge."
             }
           },
           {
             "@type": "Question",
-            "name": "Which payment methods do you take?",
+            "name": "How do refunds work?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Card, Apple Pay, Google Pay and Link, all handled by Stripe."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What happens if I stop paying?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Your account drops to the Free plan. The timer carries on, with the presets and history that Free keeps on one device."
+              "text": "Who can get a refund, how to ask, and how long it takes are on the refund page. Follow that page for eligibility, the steps and the timing."
             }
           }
         ]

@@ -4,8 +4,8 @@
   "description": "Adhd Timer is a free visual timer for ADHD: set your minutes, watch the colour shrink as time runs out, and get a sound and flash when it ends. No sign-up.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#10335e",
-  "theme_color": "#10335e",
+  "background_color": "#1c2328",
+  "theme_color": "#1c2328",
   "icons": [
     {
       "src": "/favicon.svg",

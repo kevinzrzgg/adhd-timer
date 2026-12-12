@@ -1,71 +1,55 @@
 {
-  "title": "Refunds and Cancellation – Adhd Timer",
-  "description": "How to cancel Adhd Timer Pro, what happens to your presets and history after you cancel, and when a charge is refunded.",
+  "title": "Adhd Timer refunds and cancellation",
+  "description": "How to cancel a renewing Adhd Timer plan, what happens to the paid period, and when a charge is refunded.",
   "h1": "Refunds and cancellation",
-  "heroText": "You can cancel Pro at any time and keep it until the end of the period you paid for. Charges made by mistake are refunded.",
+  "heroText": "This page explains how to cancel a renewing plan and when a charge is refunded.",
   "ctas": [
     {
-      "label": "Contact about a charge",
-      "href": "/contact/",
+      "label": "Start a countdown",
+      "href": "/",
       "primary": true
-    },
-    {
-      "label": "Pro plans",
-      "href": "/pricing/",
-      "primary": false
     }
   ],
   "sections": [
     {
-      "id": "cancelling",
-      "title": "Cancelling",
-      "body": "Cancelling takes effect at the end of the paid period and stops the next charge. Your saved presets and history stay available until then.",
+      "id": "how-to-cancel",
+      "title": "How to cancel",
+      "body": "To cancel, use the form on the [contact page](/contact/). Include the plan name and the address on the account, not a card number.",
       "items": [
         {
-          "title": "Monthly plan",
-          "body": "Ask for it by message, and Pro runs to the end of the month already paid for."
+          "title": "Next charge",
+          "body": "A cancel request stops the following renewal. It does not reverse a charge that already went through."
         },
         {
-          "title": "Yearly plan",
-          "body": "The same applies to a year: it stays active until the paid year is over."
+          "title": "Paid period",
+          "body": "Access to that plan continues until the end of the period already paid."
         },
         {
-          "title": "After it ends",
-          "body": "The free timer keeps working with no account. To have presets, history and your email removed as well, ask for deletion as described on the [privacy page](/privacy/)."
+          "title": "Billed once",
+          "body": "A purchase billed once has no renewal, so there is nothing to cancel."
         }
       ]
     },
     {
-      "id": "refunds",
-      "title": "Refunds",
-      "body": "Ask for a refund through the [contact form](/contact/) with the account email and the charge date. Each request is reviewed and answered by the owner.",
+      "id": "when-refunded",
+      "title": "When a charge is refunded",
+      "body": "A charge is refunded when the plan was not provided, or when the same plan was charged twice.",
       "items": [
         {
-          "title": "Always refunded",
-          "body": "A duplicate charge, a charge after you cancelled, or a first payment for an account where Pro never worked."
+          "title": "What to send",
+          "body": "Include the charge date and the plan name in the form message."
         },
         {
-          "title": "Reviewed case by case",
-          "body": "A plan you stopped using. Say how long it was active and what went wrong."
+          "title": "First month",
+          "body": "The first month of a monthly plan is for new customers only, as [Adhd Timer Pro pricing](/pricing/) states. Cancelling does not refund a month already paid."
         },
         {
-          "title": "How it is returned",
-          "body": "Refunds go back to the same card and usually show up within a few business days, depending on your bank."
-        }
-      ]
-    },
-    {
-      "id": "intro-offer-and-statutory-rights",
-      "title": "Intro price and your rights",
-      "body": "The [intro price](/pricing/) for new customers changes what a first month costs, not what a refund covers: the amount actually charged is the amount returned. Nothing on this page limits rights the law of your country gives you.",
-      "items": [
-        {
-          "title": "Disputing a charge",
-          "body": "You may also contact your card issuer, though writing to us first is usually faster."
+          "title": "How it returns",
+          "body": "An approved refund is sent by Stripe to the original payment method. This site does not pay refunds as store credit."
         },
         {
-          "title": "Proof",
-          "body": "A receipt email or the charge line on your statement is enough to locate a payment."
+          "title": "Local law",
+          "body": "Nothing on this page limits a refund right your local law already gives you. Wider purchase rules are in the [terms of use](/terms/)."
         }
       ]
     }
@@ -82,8 +66,8 @@
       {
         "@type": "WebSite",
         "@id": "https://site.example/#website",
-        "url": "https://site.example/",
         "name": "Adhd Timer",
+        "url": "https://site.example/",
         "publisher": {
           "@id": "https://site.example/#organization"
         }
@@ -92,7 +76,7 @@
         "@type": "WebPage",
         "@id": "https://site.example/refund/#webpage",
         "url": "https://site.example/refund/",
-        "name": "Refunds and Cancellation – Adhd Timer",
+        "name": "Refunds and cancellation",
         "isPartOf": {
           "@id": "https://site.example/#website"
         },
