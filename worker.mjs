@@ -44,6 +44,7 @@ const MEASUREMENT_SCRIPT_HOSTS = [
   "https://www.google-analytics.com", "https://*.google-analytics.com",
   "https://www.clarity.ms", "https://*.clarity.ms",
   "https://static.cloudflareinsights.com",
+  "https://cloudflareinsights.com",
   "https://plausible.io",
 ];
 const MEASUREMENT_CONNECT_HOSTS = [
