@@ -25,6 +25,7 @@ import { handleAuth } from "./backend/auth.mjs";
 import { handlePay } from "./backend/pay.mjs";
 import { handleSync } from "./backend/sync.mjs";
 import { handleEvents } from "./backend/events.mjs";
+import { handleProof } from "./backend/proof.mjs";
 import { handleContact } from "./backend/contact.mjs";
 
 // The site's analytics report through its own Content-Security-Policy. A
@@ -172,7 +173,8 @@ export default {
         if (pathname.startsWith("/api/auth/")) apiResponse = await handleAuth(request, env);
         else if (pathname.startsWith("/api/pay/")) apiResponse = await handlePay(request, env);
         else if (pathname.startsWith("/api/sync/")) apiResponse = await handleSync(request, env);
-        else if (pathname === "/api/_site/events") apiResponse = await handleEvents(request);
+        else if (pathname === "/api/_site/events") apiResponse = await handleEvents(request, env);
+        else if (pathname === "/api/conversion-proof") apiResponse = await handleProof(request, env);
         else if (pathname === "/api/_site/contact") apiResponse = await handleContact(request, env);
         else apiResponse = new Response(JSON.stringify({ error: "not_found" }), { status: 404, headers: { "Content-Type": "application/json; charset=utf-8" } });
       } catch (error) {

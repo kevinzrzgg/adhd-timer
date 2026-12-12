@@ -93,6 +93,9 @@ h3{font-size:19px;line-height:1.3;margin:0 0 6px}
 .plan-amount{font-size:40px;line-height:1.1;font-weight:700;letter-spacing:-.01em}
 .plan-unit{color:var(--muted);font-size:15px}
 .plan-note{margin:0;color:var(--muted);font-size:14px}
+.plan-proof{display:flex;flex-direction:column;gap:6px}
+.plan-terms,.plan-results{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+.plan-terms a{color:var(--accent)}
 .plan-list{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px}
 .plan-list li{font-size:15px;line-height:1.5}
 .plan-card .btn{margin-top:auto;width:100%}

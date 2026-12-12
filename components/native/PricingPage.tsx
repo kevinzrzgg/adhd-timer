@@ -3,6 +3,7 @@ import { SiteFooter, SiteHeader, SkipLink } from "@/components/site/SiteChrome";
 import { chromeStrings } from "@/lib/ui-strings";
 import { Faq, PageSections, Paragraphs } from "@/components/site/Prose";
 import { Container, Section } from "@/components/Layout";
+import { OfferProof } from "./OfferProof";
 
 // Pricing: three plan cards (Free, Pro monthly, Pro yearly) with the contract's numbers,
 // the comparison table, then the billing FAQ. Pro's card leads with the $1 first month.
@@ -75,6 +76,7 @@ export default function PricingPage({ content, config, route }: NativeRouteProps
                   <span className="plan-unit">{p.unit}</span>
                 </div>
                 <p className="plan-note">{p.note}</p>
+                {p.id !== "free" ? <OfferProof /> : null}
                 <ul className="plan-list">
                   {p.features.map((f) => (<li key={f}>{f}</li>))}
                 </ul>
