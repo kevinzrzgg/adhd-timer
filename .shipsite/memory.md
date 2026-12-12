@@ -17,8 +17,8 @@ _(none yet)_
 _(none yet)_
 
 ## Open issues
-- 2026-12-12 · QA keeps finding: product-readiness: no executable capability surface — why: it blocked 2 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 2×] (from run_da0cdb3e-4da-infra-qa)
-- 2026-12-12 · QA keeps finding: product-readiness: the tool route / renders no interactive control at all (measured on the exported page, not on the contract); the exported page must carry a working tool surface a visitor can operate  — why: it blocked 2 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 2×] (from run_da0cdb3e-4da-infra-qa)
+- 2026-12-12 · QA keeps finding: product-readiness: no executable capability surface — why: it blocked 3 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 3×] (from run_053396ba-641-infra-qa)
+- 2026-12-12 · QA keeps finding: product-readiness: the tool route / renders no interactive control at all (measured on the exported page, not on the contract); the exported page must carry a working tool surface a visitor can operate  — why: it blocked 3 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 3×] (from run_053396ba-641-infra-qa)
 
 ## Lessons
 - 2026-12-12 · The build check's local D1 never runs migrations/, so /api/_site/events and /api/conversion-proof must CREATE TABLE IF NOT EXISTS shipsite_events before insert or count, or the beacon returns 503. — why: tool-smoke failed with storage_unavailable until events.mjs and proof.mjs created the table on first use. (from run_da0cdb3e-4da)
