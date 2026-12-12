@@ -20,6 +20,13 @@ export async function handleProof(request, env) {
   let counted = false;
   if (env?.DB) {
     try {
+      try {
+        await env.DB.prepare(
+          "CREATE TABLE IF NOT EXISTS shipsite_events (id TEXT PRIMARY KEY, name TEXT NOT NULL, path TEXT NOT NULL, props TEXT NOT NULL DEFAULT '{}', sid TEXT NOT NULL DEFAULT '', ts TEXT, occurred_at INTEGER NOT NULL)",
+        ).run();
+      } catch {
+        // remote tables already exist; a missing one is created for the local check
+      }
       const row = await env.DB.prepare(
         "SELECT COUNT(*) AS n FROM shipsite_events WHERE name = 'task_complete' AND occurred_at >= ? AND COALESCE(json_extract(props, '$.probe'), 0) != 1",
       )
