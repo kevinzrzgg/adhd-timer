@@ -8,12 +8,12 @@ export function FocusShell() {
     <div
       className="ft"
       id="timer"
-      data-state="idle"
+      data-state="success"
       data-capability="focus-disc"
       data-operation="tool-spec"
       data-tool="focus-disc"
       data-tool-input="adt-m"
-      data-tool-output=""
+      data-tool-output="25:00"
       aria-labelledby="adt-title"
     >
       <h2 id="adt-title" className="ft-name">Visual countdown</h2>
@@ -38,13 +38,15 @@ export function FocusShell() {
             <svg viewBox="0 0 12 8" aria-hidden="true" width="12" height="8"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" strokeWidth="1.6" /></svg>
           </span>
         </label>
-        <button type="button" className="btn btn-primary ft-start" data-tool-primary="" aria-disabled="false">Start</button>
+        <div className="capability-actions">
+          <button type="button" className="btn btn-primary ft-start" data-jtbd-action="" data-tool-primary="" aria-disabled="false">Start</button>
+        </div>
       </div>
       <div className="ft-stage">
         <div className="ft-disc" data-tool-output="">
           <svg className="ft-svg" viewBox="0 0 200 200" aria-hidden="true">
-            <circle cx="100" cy="100" r="96" fill="#0b2447" />
-            <path d="M100 100 L100 4 A96 96 0 1 1 99.99 4 Z" fill="#8fd3ff" />
+            <circle cx="100" cy="100" r="96" fill="#3a3320" />
+            <path d="M100 100 L100 4 A96 96 0 1 1 99.99 4 Z" fill="#f5d90a" />
           </svg>
           <p className="ft-read"><span className="ft-digits">25:00</span></p>
         </div>

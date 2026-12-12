@@ -3,53 +3,50 @@ import { SiteFooter, SiteHeader, SkipLink } from "@/components/site/SiteChrome";
 import { chromeStrings } from "@/lib/ui-strings";
 import { Faq, PageSections, Paragraphs } from "@/components/site/Prose";
 import { Container, Section } from "@/components/Layout";
-import { OfferProof } from "./OfferProof";
 
-// Pricing: three plan cards (Free, Pro monthly, Pro yearly) with the contract's numbers,
-// the comparison table, then the billing FAQ. Pro's card leads with the $1 first month.
+// Sales are paused (publicSalesAllowed is false), so no card carries a checkout
+// link. Each paid card names its contract price and sends the visitor to the
+// free timer, which is the product they can use today.
 const PLANS = [
   {
     id: "free",
     name: "Free",
     price: "$0",
-    unit: "always",
-    note: "No account, no sign-up.",
-    features: ["Every timer, work/break cycle, sound and visual style", "Keeps up to 5 presets and 7 days of history on this device"],
+    unit: "to start now",
+    note: "No sign-up.",
+    features: ["A visual countdown on this device", "Nothing is uploaded"],
+    href: "/",
+    label: "Start timing free",
     primary: false,
   },
   {
-    id: "pro",
-    name: "Pro",
+    id: "plus",
+    name: "Plus",
     price: "$1",
-    unit: "first month, then $2.99/mo",
-    note: "For new customers only. Cancel anytime.",
-    features: [
-      "Your presets and history follow you across up to 5 devices",
-      "Keep up to 50 presets instead of 5",
-      "Look back over 12 months of focus, not 7 days",
-    ],
+    unit: "first month, then $5/mo",
+    note: "Recommended. First month for new customers only. Yearly is $50, $4.17 a month.",
+    features: ["Your length and sound wait on the next visit", "Up to 3 saved setups", "2 devices", "8 weeks of reports"],
+    href: "/",
+    label: "Start timing free",
     primary: true,
   },
   {
-    id: "pro-annual",
-    name: "Pro",
-    price: "$24",
-    unit: "a year",
-    note: "Two months free compared with paying monthly.",
-    features: [
-      "Everything in Pro monthly",
-      "$24 billed once a year ($2 a month)",
-    ],
+    id: "keep-1",
+    name: "Keep 1 setup",
+    price: "$9",
+    unit: "once",
+    note: "Nothing is charged again.",
+    features: ["1 saved setup", "1 device", "No renewal"],
+    href: "/",
+    label: "Start timing free",
     primary: false,
   },
 ] as const;
 
-const COMPARE: { label: string; free: string; pro: string }[] = [
-  { label: "Timers, cycles, sounds, styles", free: "All of them", pro: "All of them" },
-  { label: "Account required", free: "No", pro: "Yes, sign-in" },
-  { label: "Saved presets", free: "5, on this device", pro: "50, synced" },
-  { label: "Focus history", free: "7 days, on this device", pro: "12 months, synced" },
-  { label: "Devices", free: "1", pro: "5" },
+const COMPARE: { label: string; free: string; plus: string; keep: string }[] = [
+  { label: "Saved setups", free: "0", plus: "3", keep: "1" },
+  { label: "Devices", free: "1", plus: "2", keep: "1" },
+  { label: "Report weeks", free: "0", plus: "8", keep: "0" },
 ];
 
 export default function PricingPage({ content, config, route }: NativeRouteProps) {
@@ -76,27 +73,23 @@ export default function PricingPage({ content, config, route }: NativeRouteProps
                   <span className="plan-unit">{p.unit}</span>
                 </div>
                 <p className="plan-note">{p.note}</p>
-                {p.id !== "free" ? <OfferProof /> : null}
                 <ul className="plan-list">
                   {p.features.map((f) => (<li key={f}>{f}</li>))}
                 </ul>
-                {p.id === "free" ? (
-                  <a href="/" className="btn btn-ghost">Use the free timer</a>
-                ) : (
-                  <span className="btn btn-primary plan-soon" aria-disabled="true">Coming soon</span>
-                )}
+                <a href={p.href} className={p.primary ? "btn btn-primary" : "btn btn-ghost"}>{p.label}</a>
               </div>
             ))}
           </div>
         </Section>
         <Section id={comparison.id} title={comparison.title}>
           <p className="prose-lede">{comparison.body}</p>
-          <div className="tbl-wrap">
+          <div className="tbl-wrap ss-scroll">
             <table className="tbl compare-tbl">
-              <thead><tr><th scope="col">What you get</th><th scope="col">Free</th><th scope="col">Pro</th></tr></thead>
+              <caption>Plan limits</caption>
+              <thead><tr><th scope="col">Limit</th><th scope="col">Free</th><th scope="col">Plus</th><th scope="col">Keep 1 setup</th></tr></thead>
               <tbody>
                 {COMPARE.map((row) => (
-                  <tr key={row.label}><th scope="row">{row.label}</th><td>{row.free}</td><td>{row.pro}</td></tr>
+                  <tr key={row.label}><th scope="row">{row.label}</th><td>{row.free}</td><td>{row.plus}</td><td>{row.keep}</td></tr>
                 ))}
               </tbody>
             </table>

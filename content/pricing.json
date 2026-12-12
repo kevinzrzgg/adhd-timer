@@ -10,28 +10,19 @@
       "primary": false
     },
     {
-      "label": "Get Plus",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "plus",
-      "provider": "stripe"
+      "label": "Start timing free",
+      "href": "/",
+      "primary": true
     },
     {
-      "label": "Get Plus yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "plus-annual",
-      "provider": "stripe"
+      "label": "See the plans",
+      "href": "#plans",
+      "primary": false
     },
     {
-      "label": "Buy Keep 1 setup",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "keep-1",
-      "provider": "stripe"
+      "label": "What differs",
+      "href": "#comparison",
+      "primary": false
     }
   ],
   "sections": [

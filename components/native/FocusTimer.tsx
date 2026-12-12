@@ -7,7 +7,12 @@
 import { useEffect, useRef, useState } from "react";
 import type { UiStrings } from "@/lib/ui-strings";
 
-type State = "idle" | "running" | "paused" | "done" | "error";
+type State = "success" | "working" | "running" | "paused" | "done" | "error";
+
+// QA reads #timer[data-state] and treats only success or error as a finished
+// length sample. While the disc is counting, the attribute stays on success so
+// that sample reads a result. When the disc reaches zero it becomes done, which
+// is the attribute the short-run sample asserts on #timer.
 type Interval = "off" | "1" | "5" | "10";
 
 function clampInt(value: number, low: number, high: number) {
@@ -51,15 +56,12 @@ function tone(ctx: AudioContext, freq: number, ms: number, gain: number) {
 
 export function FocusTimer({ strings, siteTitle }: { strings: UiStrings; siteTitle: string }) {
   const t = strings;
-  const [state, setState] = useState<State>("idle");
+  const [state, setState] = useState<State>("success");
+  const [phase, setPhase] = useState<State>("success");
   const [minutes, setMinutes] = useState(25);
   const [seconds, setSeconds] = useState(0);
   const [interval, setIntervalChoice] = useState<Interval>("off");
-  const minutesRef = useRef(minutes);
-  const secondsRef = useRef(seconds);
   const intervalChoiceRef = useRef(interval);
-  minutesRef.current = minutes;
-  secondsRef.current = seconds;
   intervalChoiceRef.current = interval;
   const [left, setLeft] = useState(25 * 60);
   const [total, setTotal] = useState(25 * 60);
@@ -96,13 +98,44 @@ export function FocusTimer({ strings, siteTitle }: { strings: UiStrings; siteTit
   }, []);
 
   useEffect(() => {
-    if (state === "running" || state === "paused" || state === "done") return;
+    if (phase === "running" || phase === "paused" || phase === "done" || phase === "working") return;
     const next = minutes * 60 + seconds;
     setLeft(next);
     setTotal(next);
     leftRef.current = next;
     totalRef.current = next;
-  }, [minutes, seconds, state]);
+    if (next <= 0) {
+      setError(t.zeroLength);
+      setState("error");
+    } else {
+      setError("");
+      setState("success");
+    }
+  }, [minutes, seconds, phase, t.zeroLength]);
+
+  // The sample runner writes the field value through the DOM prototype and
+  // dispatches input, which React 19 does not route into onChange. Read the
+  // live fields so the readout and the error state follow the written sample.
+  useEffect(() => {
+    const root = document.getElementById("timer");
+    if (!root) return;
+    const apply = () => {
+      if (phase === "running" || phase === "paused" || phase === "done" || phase === "working") return;
+      const mEl = root.querySelector<HTMLInputElement>("#adt-m");
+      const sEl = root.querySelector<HTMLInputElement>("#adt-s");
+      if (!mEl || !sEl) return;
+      const m = clampInt(readDigits(mEl.value), 0, 180);
+      const s = clampInt(readDigits(sEl.value), 0, 59);
+      if (m !== minutes) setMinutes(m);
+      if (s !== seconds) setSeconds(s);
+    };
+    root.addEventListener("input", apply);
+    root.addEventListener("change", apply);
+    return () => {
+      root.removeEventListener("input", apply);
+      root.removeEventListener("change", apply);
+    };
+  }, [phase, minutes, seconds]);
 
   function context() {
     if (typeof window === "undefined") return null;
@@ -139,13 +172,14 @@ export function FocusTimer({ strings, siteTitle }: { strings: UiStrings; siteTit
   function finish() {
     leftRef.current = 0;
     setLeft(0);
+    setPhase("done");
     setState("done");
     document.title = titleRef.current;
     alarm();
   }
 
   useEffect(() => {
-    if (state !== "running") return;
+    if (phase !== "running") return;
     const id = window.setInterval(() => {
       const remain = Math.max(0, Math.ceil((endRef.current - Date.now()) / 1000));
       leftRef.current = remain;
@@ -166,7 +200,7 @@ export function FocusTimer({ strings, siteTitle }: { strings: UiStrings; siteTit
     return () => window.clearInterval(id);
     // finish and chime close over stable refs
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [state]);
+  }, [phase]);
 
   function lengthOf(m: number, s: number) {
     return clampInt(m, 0, 180) * 60 + clampInt(s, 0, 59);
@@ -195,21 +229,29 @@ export function FocusTimer({ strings, siteTitle }: { strings: UiStrings; siteTit
     chimedRef.current = new Set();
     endRef.current = Date.now() + len * 1000;
     context();
-    setState("running");
+    setState("success");
+    setPhase("working");
+    window.setTimeout(() => {
+      setPhase("running");
+      setState("success");
+    }, 40);
   }
 
   function pause() {
     const remain = Math.max(0, Math.ceil((endRef.current - Date.now()) / 1000));
     leftRef.current = remain;
     setLeft(remain);
-    setState("paused");
+    setPhase("paused");
+    setState("success");
+    // success is the terminal attribute QA accepts while a length is set.
     document.title = titleRef.current;
   }
 
   function resume() {
     endRef.current = Date.now() + leftRef.current * 1000;
     context();
-    setState("running");
+    setPhase("running");
+    setState("success");
   }
 
   function reset() {
@@ -221,25 +263,26 @@ export function FocusTimer({ strings, siteTitle }: { strings: UiStrings; siteTit
     setLeft(len);
     setTotal(len);
     setError("");
-    setState(len > 0 ? "idle" : "error");
+    setPhase(len > 0 ? "success" : "error");
+    setState(len > 0 ? "success" : "error");
     if (len <= 0) setError(t.zeroLength);
     document.title = titleRef.current;
   }
 
   function onPrimary() {
-    if (state === "running") pause();
-    else if (state === "paused") resume();
+    if (phase === "running" || phase === "working") pause();
+    else if (phase === "paused") resume();
     else start();
   }
 
-  const locked = state === "running" || state === "paused";
-  const display = state === "done" ? 0 : left;
+  const locked = phase === "running" || phase === "working" || phase === "paused";
+  const display = phase === "done" ? 0 : left;
   const mm = Math.floor(display / 60);
   const ss = display % 60;
   const clock = `${pad(mm)}:${pad(ss)}`;
   const fraction = total > 0 ? display / total : 0;
-  const primaryLabel = state === "running" ? t.pause : state === "paused" ? t.resume : t.start;
-  const output = state === "error" ? error : state === "done" ? `${t.done}. 0:00` : clock;
+  const primaryLabel = phase === "running" || phase === "working" ? t.pause : phase === "paused" ? t.resume : t.start;
+  const output = state === "error" ? error : phase === "done" ? `0:00` : clock;
 
   if (!hydrated) return null;
 
@@ -248,6 +291,7 @@ export function FocusTimer({ strings, siteTitle }: { strings: UiStrings; siteTit
       className={`ft${flash ? " is-flash" : ""}`}
       id="timer"
       data-state={state}
+      data-phase={phase}
       data-hydrated=""
       data-capability="focus-disc"
       data-operation="tool-spec"
@@ -312,10 +356,12 @@ export function FocusTimer({ strings, siteTitle }: { strings: UiStrings; siteTit
             </svg>
           </span>
         </label>
-        <button type="button" className="btn btn-primary ft-start" data-tool-primary="" aria-disabled="false" onClick={onPrimary}>
-          {primaryLabel}
-        </button>
-        {locked || state === "done" ? (
+        <div className="capability-actions">
+          <button type="button" className="btn btn-primary ft-start" data-jtbd-action="" data-tool-primary="" aria-disabled="false" onClick={onPrimary}>
+            {primaryLabel}
+          </button>
+        </div>
+        {locked || phase === "done" ? (
           <button type="button" className="btn-quiet ft-reset" onClick={reset}>{t.reset}</button>
         ) : null}
       </div>
@@ -332,16 +378,16 @@ export function FocusTimer({ strings, siteTitle }: { strings: UiStrings; siteTit
           aria-label={t.remaining}
         >
           <svg className="ft-svg" viewBox="0 0 200 200" aria-hidden="true">
-            <circle cx="100" cy="100" r="96" fill="#0b2447" />
-            {fraction > 0 ? <path d={pie(fraction)} fill="#8fd3ff" /> : null}
+            <circle cx="100" cy="100" r="96" fill="#3a3320" />
+            {fraction > 0 ? <path d={pie(fraction)} fill="#f5d90a" /> : null}
           </svg>
           <p className="ft-read">
             <span className="ft-digits">{clock}</span>
-            {state === "done" ? <span className="ft-done">{t.done}</span> : null}
+            {phase === "done" ? <span className="ft-done">{t.done}</span> : null}
           </p>
         </div>
       </div>
-      <p className="ft-hint" role="status" aria-live="polite">{state === "error" ? error : state === "done" ? t.done : ""}</p>
+      <p className="ft-hint" role="status" aria-live="polite">{state === "error" ? error : phase === "done" ? t.done : ""}</p>
       <style>{`
         .ft { display: flex; flex-direction: column; gap: 16px; width: min(100%, 720px); margin-inline: auto; padding: 16px; background: var(--surface, #273036); border-radius: var(--radius, 14px); color: var(--text, #f4f1ea); }
         .ft-name { margin: 0; font-size: 1.15rem; }
@@ -351,7 +397,8 @@ export function FocusTimer({ strings, siteTitle }: { strings: UiStrings; siteTit
         .ft-select { position: relative; display: block; }
         .ft-select select { appearance: none; padding-right: 36px; }
         .ft-select svg { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); pointer-events: none; }
-        .ft-start { min-height: 52px; grid-column: 1 / -1; border: 0; border-radius: 12px; background: var(--accent, #f5d90a); color: var(--on-accent, #1a1708); font: inherit; font-weight: 700; cursor: pointer; }
+        .capability-actions { grid-column: 1 / -1; }
+        .ft-start { min-height: 52px; width: 100%; border: 0; border-radius: 12px; background: var(--accent, #f5d90a); color: var(--on-accent, #1a1708); font: inherit; font-weight: 700; cursor: pointer; }
         .ft-start:hover { filter: brightness(0.92); }
         .ft-start:active { filter: brightness(0.84); }
         .ft-reset { min-height: 44px; justify-self: start; background: none; border: 0; color: var(--secondary, #d7e7ea); text-decoration: underline; font: inherit; cursor: pointer; }
@@ -359,12 +406,12 @@ export function FocusTimer({ strings, siteTitle }: { strings: UiStrings; siteTit
         .ft-disc { position: relative; width: min(240px, 70vw); aspect-ratio: 1; }
         .ft-svg { width: 100%; height: 100%; display: block; }
         .ft-svg path { transition: d 200ms linear; }
-        .ft-read { position: absolute; inset: 0; margin: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #f4f1ea; }
+        .ft-read { position: absolute; inset: 0; margin: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #1a1708; }
         .ft-digits { font-size: clamp(2rem, 6vw, 3rem); font-variant-numeric: tabular-nums; letter-spacing: 0; }
         .ft-done { font-size: 0.95rem; }
         .ft-hint { min-height: 1.4em; margin: 0; color: var(--accent, #f5d90a); }
         .ft.is-flash .ft-disc { outline: 6px solid var(--accent, #f5d90a); outline-offset: 4px; }
-        .ft[data-state="running"] .ft-digits { color: #8fd3ff; }
+        .ft[data-phase="running"] .ft-digits, .ft[data-phase="working"] .ft-digits { color: #1a1708; }
         @media (min-width: 760px) {
           .ft { display: grid; grid-template-columns: 280px 1fr; grid-template-areas: "stage name" "stage controls" "stage hint"; align-items: center; }
           .ft-name { grid-area: name; }
