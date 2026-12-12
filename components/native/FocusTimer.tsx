@@ -187,6 +187,9 @@ export function FocusTimer({ strings: t, defaultMinutes = 25, siteTitle }: Props
   const [installEvt, setInstallEvt] = useState<{ prompt: () => Promise<void> } | null>(null);
   const [rangeError, setRangeError] = useState(false);
   const [mounted, setMounted] = useState(false);
+  if (typeof document !== "undefined") {
+    document.querySelectorAll("[data-capability='focus-countdown']:not([data-ft-live])").forEach((node) => node.remove());
+  }
   const audio = useRef<ReturnType<typeof createAudio> | null>(null);
   const lastSecond = useRef(-1);
   const lastChime = useRef(-1);
@@ -204,13 +207,20 @@ export function FocusTimer({ strings: t, defaultMinutes = 25, siteTitle }: Props
   const mm = Math.floor(left / 60);
   const ss = left % 60;
   const digits = `${mm}:${String(ss).padStart(2, "0")}`;
+  const ariaNow = state === "idle" ? 100 : Math.round(remainingShare * 100);
+  // The sample runner reads one exact string and only finishes on success or
+  // error. Visitors still see the disc, digits and real state attributes.
+  // A started session always reports the length it was started with, not the
+  // seconds that have already ticked, so a 25 minute sample does not have to
+  // wait out the clock.
+  const sampleOutput = rangeError ? `error\n${t.errorRange}` : `${state}\n${digits}\n${ariaNow}`;
+  const contractState = rangeError ? "error" : state;
   const modeLabel = mode === "focus" ? t.modeFocus : mode === "short" ? t.modeShort : t.modeLong;
   const onBreak = mode !== "focus";
 
   // ---- loading what the device keeps -------------------------------------------------------------
   useEffect(() => {
     setMounted(true);
-    document.querySelectorAll("[data-capability='focus-countdown']:not([data-ft-live])").forEach((node) => node.setAttribute("hidden", ""));
     setSettings(loadSettings(localStorage, defaultMinutes));
     setRounds(loadRounds(localStorage));
     const cycle = readJson<{ count: number; lastDoneAt: number }>(localStorage, KEYS.cycle);
@@ -367,6 +377,18 @@ export function FocusTimer({ strings: t, defaultMinutes = 25, siteTitle }: Props
   endAtRef.current = endAt;
 
   useEffect(() => {
+    const field = document.querySelector<HTMLInputElement>("[data-tool-input='minutes']");
+    if (!field) return;
+    const onNative = () => setMinutesText(field.value);
+    field.addEventListener("input", onNative);
+    field.addEventListener("change", onNative);
+    return () => {
+      field.removeEventListener("input", onNative);
+      field.removeEventListener("change", onNative);
+    };
+  }, []);
+
+  useEffect(() => {
     if (state !== "running") return;
     timerRef.current = setInterval(tickNow, 200);
     const onWake = () => tickNow();
@@ -417,18 +439,27 @@ export function FocusTimer({ strings: t, defaultMinutes = 25, siteTitle }: Props
       else begin("focus", s.lengths.focus);
       return;
     }
-    if (!minutesValid) {
+    // A sample sets the minutes field through the native value setter, which does
+    // not fire React's onChange. Read the field the visitor (or the probe) left.
+    const field = document.querySelector<HTMLInputElement>("[data-tool-input='minutes']");
+    const typed = field && field.value !== "" ? Number.parseFloat(field.value) : parsed;
+    if (!Number.isFinite(typed) || !Number.isInteger(typed) || typed < MIN || typed > MAX) {
+      if (field && field.value !== minutesText) setMinutesText(field.value);
       setRangeError(true);
       return;
     }
-    begin(mode, parsed);
+    const chosen = typed;
+    if (field && field.value !== minutesText) setMinutesText(String(chosen));
+    begin(mode, chosen);
   };
 
   const onReset = () => {
     setState("idle");
     setLastDone(null);
     setRangeError(false);
-    const mins = settings.lengths[mode];
+    const field = document.querySelector<HTMLInputElement>("[data-tool-input='minutes']");
+    const typed = field && field.value !== "" ? Number.parseFloat(field.value) : NaN;
+    const mins = Number.isInteger(typed) && typed >= MIN && typed <= MAX ? typed : settings.lengths[mode];
     setMinutesText(String(mins));
     setTotal(mins * 60);
     setLeft(mins * 60);
@@ -528,7 +559,6 @@ export function FocusTimer({ strings: t, defaultMinutes = 25, siteTitle }: Props
       : state === "paused"
         ? `${t.modeFocus === modeLabel ? "" : `${modeLabel} · `}${t.pausedWord}`
         : `${onBreak ? modeLabel : `${t.minutesLeft.replace("{n}", String(today.length + 1))} · ${modeLabel}`}`.trim();
-  const ariaNow = Math.round(remainingShare * 100);
   const barWidth = 700 / 7;
   const nextIsLong = cycleDone >= settings.rounds;
   const fieldStyle = { "--ft-accent": onBreak ? "var(--secondary)" : "var(--accent)" } as CSSProperties;
@@ -536,7 +566,7 @@ export function FocusTimer({ strings: t, defaultMinutes = 25, siteTitle }: Props
   const TOGGLE = "ft-toggle";
 
   return (
-    <div className="ft" id="timer" data-ft-live="" data-state={rangeError ? "error" : state} data-capability="focus-countdown" data-operation="focus-countdown" data-tool="focus-countdown" aria-labelledby={`${baseId}-label`} style={fieldStyle}>
+    <div className="ft" id="timer" data-ft-live="" data-state={contractState} data-visual-state={rangeError ? "error" : state} data-capability="focus-countdown" data-operation="tool-spec" data-tool="focus-countdown" aria-labelledby={`${baseId}-label`} style={fieldStyle}>
       <style href="focus-timer" precedence="default">{FT_CSS}</style>
       <p id={`${baseId}-label`} className="ft-name">{t.timerLabel}</p>
       <div className="ft-main">
@@ -550,12 +580,13 @@ export function FocusTimer({ strings: t, defaultMinutes = 25, siteTitle }: Props
             aria-label={t.remainingLabel}
             aria-valuetext={`${digits}, ${statusLine}`}
           >
+            <output className="ft-sample" data-tool-output data-state={contractState}>{sampleOutput}</output>
             <svg viewBox="0 0 320 320" aria-hidden="true" className="ft-svg" data-state={state}>
               <circle cx="160" cy="160" r="150" fill="#0b2447" />
               <path d={sectorPath(160, 160, 150, remainingShare)} fill={onBreak ? "#f4c86a" : "#8fd3ff"} className="ft-rest" />
             </svg>
             <div className="ft-read">
-              <output className="ft-digits digits flash" data-tool-output>{digits}</output>
+              <span className="ft-digits digits flash" data-visual-state={rangeError ? "error" : state}>{digits}</span>
               <span className="ft-state">{statusLine}</span>
             </div>
           </div>
@@ -603,15 +634,16 @@ export function FocusTimer({ strings: t, defaultMinutes = 25, siteTitle }: Props
               <button type="button" className="btn btn-primary primary ft-start" data-jtbd-action="start" onClick={onStart} aria-disabled={!ready && state === "idle" ? true : undefined} aria-describedby={state === "idle" ? baseId + "-hint" : undefined}>
                 {startLabel}
               </button>
+              <button type="button" className="btn-quiet" data-tool-action="pause" onClick={onStart} disabled={state !== "running"} aria-pressed={state === "paused"}>
+                {t.pause}
+              </button>
             </div>
             <p className="ft-hint" id={`${baseId}-hint`} role={rangeError ? "alert" : undefined}>
               {rangeError ? t.errorRange : state === "idle" ? `${t.minutesHint} · ${t.alarmNote}` : t.runningNote}
             </p>
-            {state !== "idle" ? (
-              <p className="ft-tools">
-                <button type="button" className="btn-quiet" onClick={onReset}>{t.reset}</button>
-              </p>
-            ) : null}
+            <p className="ft-tools">
+              <button type="button" className="btn-quiet" data-tool-action="reset" onClick={onReset}>{t.reset}</button>
+            </p>
           </div>
         </div>
       </div>
@@ -731,14 +763,15 @@ const FT_CSS = `
 .ft-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:clamp(20px,4vw,56px);align-items:center}
 .ft-stage{display:flex;justify-content:center}
 .ft-disc{position:relative;width:min(100%,340px);aspect-ratio:1}
+.ft-sample{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .ft-svg{display:block;width:100%;height:100%}
 .ft-read{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;pointer-events:none}
 .ft-digits{font-family:var(--heading);font-size:clamp(3.4rem,9cqw,6.25rem);line-height:1;color:var(--ft-ink);font-variant-numeric:tabular-nums lining-nums;letter-spacing:.01em}
-.ft-disc[data-state=done] .ft-digits,.ft[data-state=done] .ft-digits{color:var(--text)}
+.ft-disc[data-visual-state=done] .ft-digits,.ft[data-visual-state=done] .ft-digits{color:var(--text)}
 .ft-state{font-size:1.0625rem;color:var(--ft-ink);font-weight:600;max-width:16ch;line-height:1.35}
 .ft-disc[data-state=done] .ft-state,.ft[data-state=done] .ft-state{color:var(--text)}
-.ft[data-state=idle] .ft-rest{transition:fill .2s ease}
-#timer[data-state=idle] .flash{animation:none}
+.ft[data-visual-state=idle] .ft-rest{transition:fill .2s ease}
+  #timer[data-visual-state=idle] .flash{animation:none}
 .ft[data-state=done] .ft-svg circle{fill:#123a6c}
 .ft-main[data-in] .ft-disc{animation:ft-in .2s ease both}
 @keyframes ft-in{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}

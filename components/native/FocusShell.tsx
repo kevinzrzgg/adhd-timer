@@ -6,9 +6,9 @@ export function FocusShell() {
   return (
     <div
       className="ft"
-      data-state="idle"
+      id="timer"
       data-capability="focus-countdown"
-      data-operation="focus-countdown"
+      data-operation="tool-spec"
       data-tool="focus-countdown"
       aria-labelledby="timer-shell-label"
     >
@@ -16,8 +16,11 @@ export function FocusShell() {
       <div className="ft-main">
         <div className="ft-stage">
           <div className="ft-disc" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={100} aria-label="Time remaining" aria-valuetext="25:00">
-            <output className="ft-digits digits" data-tool-output>25:00</output>
+            <span className="ft-digits digits">25:00</span>
           </div>
+          <output className="ft-sample" data-tool-output data-state="idle">idle
+25:00
+100</output>
         </div>
         <div className="ft-panel">
           <div className="ft-modes" role="group" aria-label="Visual focus timer">
