@@ -58,12 +58,13 @@ export default function PricingPage({ content, config, route }: NativeRouteProps
   const [plansSection, comparison, ...rest] = content.sections;
   return (
     <>
-      <SkipLink language={language} />
+      <SkipLink language={language} targetId="doc" />
       <SiteHeader config={config} language={language} route={route} />
       <main id="main">
         <Section id="doc" level={1} className="legal-head">
           <h1>{content.h1}</h1>
           <div className="prose"><Paragraphs text={content.heroText} /></div>
+          <p className="small price-updated">Prices last updated <time dateTime="2026-12-10" itemProp="dateModified">10 December 2026</time>.</p>
         </Section>
         <Section id={plansSection.id} title={plansSection.title}>
           <p className="prose-lede">{plansSection.body}</p>

@@ -36,6 +36,11 @@
   --field: color-mix(in oklab, #10335e, #1b4a86 calc(var(--drain) * 1%));
 }
 
+/* The kit's header and footer draw a 1px rule. Taste: no hairline except tables and fields. */
+.ss-header { border-bottom: 0; }
+.ss-footer { border-top: 0; }
+.ss-footer-small { border-top: 0; }
+
 @layer base {
   html { background: var(--field); transition: background-color 1s linear; }
   body { background: transparent; color: var(--text); }

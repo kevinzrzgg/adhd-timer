@@ -12,7 +12,9 @@ h3{font-size:19px;line-height:1.3;margin:0 0 6px}
 .lead{font-size:clamp(17px,1.5vw,21px);line-height:1.5;color:var(--muted);margin:0;max-width:58ch}
 .muted,.small{color:var(--muted)}
 .small{font-size:14px}
-.ss-header{background:var(--surface-2);border-bottom:1px solid rgba(255,255,255,.08)}
+.ss-header{background:var(--surface-2);border-bottom:0}
+.ss-footer{border-top:0}
+.ss-footer-small{border-top:0}
 .ss-header-row{min-height:64px;display:flex;align-items:center;gap:32px}
 .brand{display:inline-flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:600;font-size:19px;letter-spacing:.01em}
 .brand svg{width:28px;height:28px}
@@ -28,13 +30,13 @@ h3{font-size:19px;line-height:1.3;margin:0 0 6px}
 .ss-header-menu summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:center;width:48px;height:48px;border:2px solid var(--muted);border-radius:var(--radius-sm);color:var(--text)}
 .ss-header-menu summary::-webkit-details-marker{display:none}
 .ss-header-drawer{display:flex;flex-direction:column;padding:8px 20px 20px}
-.ss-header-drawer a{color:var(--text);text-decoration:none;padding:14px 0;font-size:18px;border-bottom:1px solid rgba(255,255,255,.08)}
+.ss-header-drawer a{color:var(--text);text-decoration:none;padding:14px 0;font-size:18px}
 .ss-footer{background:var(--surface-2);margin-top:var(--gap);padding:56px 0 32px}
 .ss-footer-columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px}
 .foot-title{font-family:var(--heading);font-size:19px;margin:0 0 14px}
 .foot-link{display:block;color:var(--text);text-decoration:none;padding:6px 0;font-size:16px;overflow-wrap:anywhere}
 .foot-link:hover{color:var(--accent);text-decoration:underline}
-.ss-footer-small{margin-top:44px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);color:var(--muted);font-size:14px;max-width:var(--measure)}
+.ss-footer-small{margin-top:56px;color:var(--muted);font-size:14px;max-width:var(--measure)}
 .ss-section{padding:var(--gap) 0}
 .ss-section:first-child{padding-top:56px}
 .ss-band{background:var(--surface);border-radius:var(--radius)}

@@ -12,7 +12,7 @@ export default function LegalPage({ content, config, route }: NativeRouteProps) 
   const href = content.ctas?.[0]?.href ?? "/";
   return (
     <>
-      <SkipLink language={language} />
+      <SkipLink language={language} targetId="doc" />
       <SiteHeader config={config} language={language} route={route} />
       <main id="main">
         <Section id="doc" level={1} className="legal-head">

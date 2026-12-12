@@ -12,7 +12,7 @@ export default function AboutPage({ content, config, route }: NativeRouteProps) 
   const chrome = chromeStrings(language);
   return (
     <>
-      <SkipLink language={language} />
+      <SkipLink language={language} targetId="timer" />
       <SiteHeader config={config} language={language} route={route} />
       <main id="main">
         <Section id="doc" level={1} className="legal-head">

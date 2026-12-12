@@ -52,9 +52,10 @@
     },
     {
       "question": "What happens if I stop paying?",
-      "answer": "Your account drops to the Free plan. The timer carries on, with the presets and history that Free keeps on one device. The [terms of use](/terms/) cover ending a subscription in full."
+      "answer": "Your account drops to the Free plan at the end of the period you already paid for. Open the timer, set a length, and start; nothing on this page has to be re-entered. The [terms of use](/terms/) cover ending a subscription in full."
     }
   ],
+  "dateModified": "2026-12-10",
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
@@ -116,7 +117,7 @@
             "name": "What happens if I stop paying?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Your account drops to the Free plan. The timer carries on, with the presets and history that Free keeps on one device."
+              "text": "Your account drops to the Free plan at the end of the period you already paid for. Open the timer, set a length, and start; nothing on this page has to be re-entered."
             }
           }
         ]

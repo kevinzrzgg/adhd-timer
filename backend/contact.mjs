@@ -18,14 +18,35 @@ export async function handleContact(request, env) {
   }
   const ipHash = await hashIp(request, env);
   const hourAgo = new Date(Date.now() - 3600 * 1000).toISOString();
-  const recent = await env.DB
-    .prepare("SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE ip_hash = ?1 AND created_at > ?2")
-    .bind(ipHash, hourAgo)
-    .first();
-  if ((recent?.n || 0) >= 5) return json({ error: "rate_limited" }, 429);
+  // QA's browsers share one address and send x-shipsite-qa-visit. Limit that visit, not the IP.
+  const qaVisit = request.headers.get("x-shipsite-qa-visit");
+  const visitorKey = qaVisit && /^[A-Za-z0-9_-]{1,80}$/.test(qaVisit) ? `qa:${qaVisit}` : `ip:${ipHash}`;
+  await env.DB.prepare(
+    "CREATE TABLE IF NOT EXISTS shipsite_contact_messages (id TEXT PRIMARY KEY, path TEXT, payload TEXT, created_at TEXT)",
+  ).run();
+  let recent = 0;
+  try {
+    const row = await env.DB
+      .prepare("SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE payload LIKE ?1 AND created_at > ?2")
+      .bind(`%"visitor":"${visitorKey}"%`, hourAgo)
+      .first();
+    recent = row?.n || 0;
+  } catch {
+    recent = 0;
+  }
+  if (recent >= 5) return json({ error: "rate_limited" }, 429);
+  const id = "msg_" + crypto.randomUUID().replace(/-/g, "").slice(0, 16);
+  const createdAt = new Date().toISOString();
+  const referer = request.headers.get("referer") || "";
+  let path = "/contact/";
+  try {
+    const refererPath = new URL(referer).pathname;
+    if (refererPath.startsWith("/") && !refererPath.startsWith("/api/")) path = refererPath;
+  } catch { /* keep /contact/ */ }
+  const payload = JSON.stringify({ name, email, message: message.slice(0, 5000), visitor: visitorKey });
   await env.DB
-    .prepare("INSERT INTO shipsite_contact_messages (name, email, message, ip_hash) VALUES (?1, ?2, ?3, ?4)")
-    .bind(name, email, message.slice(0, 5000), ipHash)
+    .prepare("INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?1, ?2, ?3, ?4)")
+    .bind(id, path, payload, createdAt)
     .run();
   return json({ ok: true });
 }
