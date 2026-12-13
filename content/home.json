@@ -173,6 +173,83 @@
       "id": "start-now",
       "title": "Start your timer",
       "body": "Set a length above and press start. A question about a result or a missing feature can go through the [contact page](/contact/)."
+    },
+    {
+      "id": "kids-time-blindness",
+      "title": "Why “ten more minutes” means nothing to a child with ADHD",
+      "body": "For an ADHD brain, time is invisible. There is no quiet inner clock counting down while a child plays, so “ten more minutes” is a promise made in a language the child cannot read — clinicians call it time blindness, and it is not defiance. The meltdown after “time's up!” is usually surprise: from the child's side, the end came from nowhere.\n\nA visual timer makes time something a child can see instead of feel. On the disc at the top of this page, the whole disc is the round and the coloured wedge is the minutes still left. A child who cannot feel ten minutes can still point at “the little wedge left” — the picture does the reminding, so you don't have to keep repeating yourself.",
+      "image": {
+        "src": "/images/disc-timer.jpg",
+        "alt": "A visual timer disc on a study shelf, its red wedge showing how many minutes are still left",
+        "caption": "Time as space: the wedge is the minutes still left in the round.",
+        "sourceUrl": "https://images.pexels.com/photos/38549094/pexels-photo-38549094.jpeg",
+        "credit": "Ninh Van Son via Pexels"
+      }
+    },
+    {
+      "id": "kids-first-five",
+      "title": "Start with one five-minute round",
+      "body": "Do not open with the homework block. Open with one round of one small job a child can finish: five minutes of tidying the toy shelf, five minutes of times tables, five minutes of shoes and jacket. The point of the first rounds is that they end well — the child sees a round completed, not a task failed.",
+      "steps": [
+        {
+          "title": "Pick one tiny job",
+          "body": "Name it before the round starts: “five minutes of putting the blocks back”. One job — not “clean your room”."
+        },
+        {
+          "title": "Tap the 5 chip",
+          "body": "The preset chips beside the start button are 5, 15, 25 and 45 minutes. Tap 5, or type any number from 1 to 180 into the minutes field for a custom length."
+        },
+        {
+          "title": "Let the bell finish it",
+          "body": "When the alarm sounds, the round is over no matter how it went. Round done — switch. Save “you did great, five again?” for right after the bell."
+        }
+      ]
+    },
+    {
+      "id": "kids-press-start",
+      "title": "Let your child press Start",
+      "body": "Hand the tap to the child. An ADHD child's engine runs on ownership, and whoever presses Start owns the round. Your job shrinks to naming the job and getting out of the way.\n\nIf a round is refused, shrink it rather than argue: three minutes of one thing beats fifteen minutes of a fight. The minutes field takes any number from 1 to 180 — let the child choose the number. A timer the child set themselves is far harder to fight than a timer set for them."
+    },
+    {
+      "id": "kids-one-job",
+      "title": "One round, one job — the bell means switch",
+      "body": "One round carries exactly one job, and when the bell rings the round is over — switch, even mid-sentence. Task switching is the executive-function skill ADHD taxes hardest, and the timer carries the blame for stopping, not you: “the timer says switch” lands softer than “I say stop”.\n\nA school evening can run entirely on rounds: fifteen minutes of reading, bell, a five-minute break timer, bell, next subject. Breaks are not lost minutes — the break timer is part of the routine, and coming back after a break is much easier when the next round was announced by a bell instead of a parent."
+    },
+    {
+      "id": "kids-interval-chime",
+      "title": "Turn on the interval chime so you don't have to hover",
+      "body": "Open **Settings** under the timer and set **Chime** to every 1 minute or every 5. While a round runs, a soft chime sounds at each interval: to the child it says “your round is still on” without you saying anything from the next room. A child who has drifted to the Lego bin at minute eight hears the chime and comes back on their own.\n\nKeep the end alarm loud enough to hear from wherever you actually are — the volume slider is in the same Settings panel, with a try-the-bell button next to it so you know what it sounds like before the first round."
+    },
+    {
+      "id": "kids-parent-questions",
+      "title": "Parents' small questions",
+      "items": [
+        {
+          "title": "Mine can't sit even five minutes",
+          "body": "Start at three minutes of something he already likes, and let the first rounds end in success rather than in a row. Then grow by a minute or two a week. The length is yours — the minutes field takes anything from 1 up."
+        },
+        {
+          "title": "What if the bell rings and the job isn't done?",
+          "body": "The round ends, not the task. Press Start again for another round, or finish together after the bell. A page of math that took two rounds still took two rounds of sitting — that is the win you count."
+        },
+        {
+          "title": "Should I interrupt hyperfocus?",
+          "body": "Yes, but gently. A hand on the shoulder starts a war; a chime is easier to come back from. Set the interval chime to every 5 minutes during hyperfocus so the exits stay audible."
+        },
+        {
+          "title": "Do we need an account or an app?",
+          "body": "No. The timer is free and runs in the browser; rounds and settings stay in that browser on your device. Nothing to install, nothing to sign up for."
+        },
+        {
+          "title": "Can the whole class see it?",
+          "body": "Yes — it is the classic classroom timer trick: open this page on the smartboard or a shared screen and start a round. The disc and the big digits are readable from the back rows."
+        }
+      ]
+    },
+    {
+      "id": "kids-try-it",
+      "title": "Try one five-minute round today",
+      "body": "Scroll back to [the timer](#timer) at the top of this page: tap the **5** chip, open **Settings** underneath, set **Chime** to **every 1 minute**, and press **Start**. Then say it exactly like this: “Five minutes. When the bell rings, we switch.”\n\nFive minutes, one job, one bell — that is the whole routine, and it is what this ADHD timer for kids was built for. When the round ends well, do one more."
     }
   ],
   "faq": [

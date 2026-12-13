@@ -71,7 +71,7 @@ export function SiteFooter({ config, language }: ChromeProps) {
 }
 
 export function SkipLink({ language }: { language?: string }) {
-  return <a className="skip" href="#timer">{chromeStrings(language).skip}</a>;
+  return <a className="skip" href="#main">{chromeStrings(language).skip}</a>;
 }
 
 export const siteStrings = uiStringsFor;

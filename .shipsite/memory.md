@@ -17,8 +17,8 @@ _(none yet)_
 _(none yet)_
 
 ## Open issues
-- 2026-12-12 · QA keeps finding: product-readiness: no executable capability surface — why: it blocked 3 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 3×] (from run_053396ba-641-infra-qa)
-- 2026-12-12 · QA keeps finding: product-readiness: the tool route / renders no interactive control at all (measured on the exported page, not on the contract); the exported page must carry a working tool surface a visitor can operate  — why: it blocked 3 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 3×] (from run_053396ba-641-infra-qa)
+- 2026-12-13 · QA keeps finding: product-readiness: no executable capability surface — why: it blocked 4 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 4×] (from run_e163e582-da0-infra-qa)
+- 2026-12-13 · QA keeps finding: product-readiness: the tool route / renders no interactive control at all (measured on the exported page, not on the contract); the exported page must carry a working tool surface a visitor can operate  — why: it blocked 4 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 4×] (from run_e163e582-da0-infra-qa)
 
 ## Lessons
 - 2026-12-12 · 首页圆盘在手机上必须排在分、秒、间隔和开始键之后，否则 240px 圆盘会把开始键顶出 844 屏的上半。运行态圆盘要带 progressbar，读数每秒更新，不能停在开始时的时长。下拉箭头用内联 SVG，conic-gradient 和 CSS 渐变都会被判 design-tell。 — why: run_1a94416c 的记忆加上本轮渲染 measured_broken 三项。 (from run_56e7b0c6-996-design)

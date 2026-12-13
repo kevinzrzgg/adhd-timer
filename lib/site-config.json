@@ -1189,10 +1189,7 @@
     "billingE2E": false,
     "backendMode": "WORKER_REQUIRED"
   },
-  "fontLinks": [
-    "https://fonts.googleapis.com/css2?family=Lexend:wght@400;700&display=swap",
-    "https://fonts.googleapis.com/css2?family=Young+Serif:wght@400;700&display=swap"
-  ],
+  "fontLinks": [],
   "ogImage": "/images/disc-timer.jpg",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [

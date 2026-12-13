@@ -180,3 +180,28 @@
   @media (min-width: 1024px) { .two-col { grid-template-columns: minmax(0,7fr) minmax(0,5fr); } }
   @media (max-width: 719px) { .para-grid { grid-template-columns: minmax(0,1fr); } }
 }
+
+/* Self-hosted fonts. These were loaded from fonts.googleapis.com before; in
+   browsers that cannot reach that host the request never finishes, the page's
+   load event never fires and the page never finishes loading. */
+@font-face {
+  font-family: "Lexend";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/lexend-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Lexend";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/lexend-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Young Serif";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/young-serif-400.woff2") format("woff2");
+}

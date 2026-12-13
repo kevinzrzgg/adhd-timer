@@ -111,7 +111,7 @@ export function formatPrice(amount: number, currency: string, language: string):
 
 /** The chrome's words (header, footer, skip link, the page's own frame), by language. */
 const chromeEn = {
-  skip: "Skip to the timer",
+  skip: "Skip to content",
   menu: "Menu",
   close: "Close menu",
   replies: "Replies",
