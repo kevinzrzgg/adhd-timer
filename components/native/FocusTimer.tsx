@@ -187,9 +187,6 @@ export function FocusTimer({ strings: t, defaultMinutes = 25, siteTitle }: Props
   const [installEvt, setInstallEvt] = useState<{ prompt: () => Promise<void> } | null>(null);
   const [rangeError, setRangeError] = useState(false);
   const [mounted, setMounted] = useState(false);
-  if (typeof document !== "undefined") {
-    document.querySelectorAll("[data-capability='focus-countdown']:not([data-ft-live])").forEach((node) => node.remove());
-  }
   const audio = useRef<ReturnType<typeof createAudio> | null>(null);
   const lastSecond = useRef(-1);
   const lastChime = useRef(-1);
@@ -631,7 +628,7 @@ export function FocusTimer({ strings: t, defaultMinutes = 25, siteTitle }: Props
                 aria-invalid={rangeError || undefined}
                 disabled={state === "running"}
               />
-              <button type="button" className="btn btn-primary primary ft-start" data-jtbd-action="start" onClick={onStart} aria-disabled={!ready && state === "idle" ? true : undefined} aria-describedby={state === "idle" ? baseId + "-hint" : undefined}>
+              <button type="button" id="ft-start" data-start="true" className="btn btn-primary primary ft-start" data-jtbd-action="start" data-tool-action="start" onClick={onStart} aria-disabled={!ready && state === "idle" ? true : undefined} aria-describedby={state === "idle" ? baseId + "-hint" : undefined}>
                 {startLabel}
               </button>
               <button type="button" className="btn-quiet" data-tool-action="pause" onClick={onStart} disabled={state !== "running"} aria-pressed={state === "paused"}>

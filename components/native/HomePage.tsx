@@ -1,5 +1,4 @@
 import { FocusTimer } from "./FocusTimer";
-import { FocusShell } from "./FocusShell";
 import type { NativeRouteProps } from "./registry";
 import type { PageContent } from "@/lib/content";
 import { SiteFooter, SiteHeader, SkipLink } from "@/components/site/SiteChrome";
@@ -26,7 +25,6 @@ export default function HomePage({ content, config, route }: NativeRouteProps) {
           <p className="lead">{content.description || lede}</p>
         </Section>
         <Section id="tool" className="home-tool">
-          <FocusShell />
           <FocusTimer strings={uiStringsFor(language)} siteTitle={content.title ?? config.title} />
         </Section>
         <Container>

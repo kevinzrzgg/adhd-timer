@@ -41,7 +41,7 @@ export function FocusShell() {
             <label className="ft-label" htmlFor="minutes-shell">Minutes</label>
             <div className="ft-row">
               <input id="minutes-shell" data-tool-input="minutes" name="minutes" className="ft-minutes" type="number" inputMode="numeric" min={1} max={180} step={1} defaultValue={25} />
-              <button type="button" className="btn btn-primary primary ft-start" data-jtbd-action="start">Start</button>
+              <button type="button" id="ft-start" data-start="true" className="btn btn-primary primary ft-start" data-jtbd-action="start" data-tool-action="start">Start</button>
             </div>
           </div>
         </div>
