@@ -123,6 +123,231 @@
       "body": "The Pomodoro technique splits work into focus sessions separated by short breaks, as [its Wikipedia entry explains](https://en.wikipedia.org/wiki/Pomodoro_Technique). This timer plays both parts. Set 25 minutes for the focus session and, when it rings, set 5 for the break timer. After three or four rounds, take a longer one. Because the break is a fresh timer with its own shrinking disc, you see the rest running out too, which makes it easier to return than a silent pause."
     },
     {
+      "id": "why-kids-read-the-disc",
+      "title": "Why children can read the disc",
+      "body": "A child who cannot yet tell ten minutes from half an hour still reads a picture without effort. A visual timer turns waiting into a shape: a full disc that shrinks until nothing is left. That is why an adhd timer for kids works as a disc rather than digits — digits ask for maths the child has not learned yet, the disc asks for nothing. The timer on this page is the tool: presets of 5, 15, 25 and 45 minutes, a bell at the end, optional reminders every 1 or 5 minutes on the way, and one press to start a round right now.",
+      "items": [
+        {
+          "title": "No numbers needed",
+          "body": "The shrinking area carries the meaning. The mm:ss count beside it is there for the adults in the room."
+        },
+        {
+          "title": "Half gone means half left",
+          "body": "The disc drains at an even rate on every length, so the picture never has to be re-explained."
+        },
+        {
+          "title": "It runs where you already are",
+          "body": "A browser page on the kitchen tablet or your phone propped on the table; nothing to install and no account to make."
+        }
+      ]
+    },
+    {
+      "id": "homework-round",
+      "title": "Homework: one round of 25 minutes",
+      "body": "The classic adhd timer pomodoro round fits homework: 25 minutes on one subject, the bell, a short break, then the next round. On the timer at the top of this page, tap the 25-minute preset, set the chime to every 5 minutes, and press start together. A child who drifts gets a soft chime that pulls them back without anyone saying a word, and the disc says how much of the round is left so nobody has to answer \"how much longer?\". When the bell rings, the round is over even if the worksheet is not: stand up, move, and come back for the next one.",
+      "steps": [
+        {
+          "title": "Set it before the book opens",
+          "body": "Choose 25 minutes, turn the interval reminders to every 5 minutes, and let your child press start."
+        },
+        {
+          "title": "During the round, nobody negotiates",
+          "body": "The disc, not a parent, is what says how much is left. Answer questions by pointing at it."
+        },
+        {
+          "title": "At the bell, stop",
+          "body": "Run a 5-minute preset as the break timer, then start the next 25 when it rings."
+        }
+      ]
+    },
+    {
+      "id": "morning-countdown",
+      "title": "Getting out the door: a 5-minute countdown",
+      "body": "Mornings go wrong on transitions: shoes, bag, coat, out. Each one becomes finite when it has a countdown. Start a 5-minute preset, say out loud what the five minutes are for — \"shoes and bag\" — and let the disc do the nagging. A child who can see the last sliver shrinking hurries in a way no repeated \"we are late\" achieves, and the bell at zero is the finish line instead of your voice.",
+      "items": [
+        {
+          "title": "One countdown per job",
+          "body": "Shoes get their own 5 minutes, then the door gets another. Small rounds beat one long lecture."
+        },
+        {
+          "title": "Keep the sound on",
+          "body": "The end bell is the signal to move; if the device is muted, the page still flashes at zero."
+        }
+      ]
+    },
+    {
+      "id": "bedtime-winddown",
+      "title": "Bedtime wind-down: 15 minutes",
+      "body": "The end of the evening arrives as a surprise ruling unless the child can see it coming. Start a 15-minute preset when the wind-down begins — lights low, one story or one quiet thing — and let the shrinking disc announce the end. Because the end was visible from the start, it lands as what was agreed rather than as a parent changing the rules, and the last minutes stop being a negotiation.",
+      "items": [
+        {
+          "title": "Same picture, softer end",
+          "body": "The visual timer works at bedtime exactly as it does for homework; only what happens at the bell changes."
+        },
+        {
+          "title": "Turn the interval reminders off",
+          "body": "At night the chime is company nobody asked for; the end bell alone is enough."
+        }
+      ]
+    },
+    {
+      "id": "bell-and-intervals",
+      "title": "How to set the bell and the interval reminders",
+      "body": "The sound controls sit with the timer on this page. The end bell rings once when a round reaches zero, and \"Chime during a round\" adds a short reminder on the way — off, every 1 minute, or every 5 minutes. Every 1 minute suits a young child who loses the thread of a 5-minute round; every 5 minutes suits homework and the 25-minute pomodoro; off suits bedtime and anyone who finds the ticking itself enough. Set the volume once, keep the device's sound up, and the flash at zero remains the backup when a round ends on a muted device.",
+      "items": [
+        {
+          "title": "Every 1 minute",
+          "body": "For the shortest rounds and the youngest users: a steady heartbeat that keeps a small round alive."
+        },
+        {
+          "title": "Every 5 minutes",
+          "body": "For schoolwork: a check-in at each fifth of a 25-minute round that no one has to deliver."
+        },
+        {
+          "title": "Off",
+          "body": "For wind-down and quiet work, where only the end bell should speak."
+        }
+      ]
+    },
+    {
+      "id": "parent-questions",
+      "title": "The three things parents ask most",
+      "items": [
+        {
+          "title": "My child keeps restarting it. Is that a problem?",
+          "body": "No — restarting is a child learning that the tool obeys them. Stay at a 5-minute preset until starting a round and letting it finish sticks, then lengthen it."
+        },
+        {
+          "title": "Does it work on a device with no sound?",
+          "body": "The end is always visible: the page flashes at zero. The bell and the interval reminders need the device's sound turned up, so set the volume before the round starts."
+        },
+        {
+          "title": "Is an adhd timer app for kids better than this page?",
+          "body": "An app store download adds nothing a visual timer needs. This page runs on every device you own, keeps the saved presets on that device, and can sit on your home screen like an app."
+        }
+      ]
+    },
+    {
+      "id": "kids-cannot-read-ten-more-minutes",
+      "title": "Why a child cannot read \u201cten more minutes\u201d",
+      "body": "\"Ten more minutes\" is a phrase built on units a young child has not lived yet: without a felt sense of how long ten minutes is, it means nothing, so the promise feels like it can stretch forever. Time-blind children are not being difficult; the number simply does not carry time for them. An adhd timer for kids swaps the phrase for a picture: you start a round, a full disc appears, and \u201cten more minutes\u201d becomes the shape of that disc shrinking. The end stops being a surprise and starts being something the child watched arrive.",
+      "items": [
+        {
+          "title": "Say it with the disc, not the clock",
+          "body": "Replace \"ten more minutes\" with \"watch the disc\". The same rule, in a language the child reads at a glance."
+        },
+        {
+          "title": "The end was always in sight",
+          "body": "A visual timer shows the whole round from the first second, so nothing about the end is hidden or renegotiable."
+        }
+      ]
+    },
+    {
+      "id": "start-with-five",
+      "title": "Start with a 5-minute round",
+      "body": "Five minutes is short enough that a child will let it run and long enough to finish something real: a puzzle, a page, a tidy-up of one shelf. On the timer above, choose the 5-minute preset, press start, and let it ring without commentary. Once a 5-minute round finishes without a fight, try your own minutes — 10, then 15 — using the custom minutes field. Success first, length later: the point of an adhd timer for kids is that the child experiences a round ending, not that the longest possible round begins.",
+      "steps": [
+        {
+          "title": "Pick the 5-minute preset",
+          "body": "It is one tap on the timer; the disc resizes to match."
+        },
+        {
+          "title": "Name the one job",
+          "body": "\"Five minutes of blocks\" beats \"be good for a bit\"."
+        },
+        {
+          "title": "Let it ring",
+          "body": "At the bell, the round is done. Say so, and move on."
+        },
+        {
+          "title": "Lengthen only after wins",
+          "body": "When 5-minute rounds finish cleanly for a few days, set 10 with your own minutes."
+        }
+      ]
+    },
+    {
+      "id": "child-presses-start",
+      "title": "Let your child press start",
+      "body": "A timer a parent starts and watches is a surveillance device; a timer a child starts is theirs. Hand over the press: your child picks the preset, presses start, and the bell belongs to them too. The child who pressed start rarely argues with what it says, because the picture on the screen is the authority, not you. Your job shrinks to naming the one job for the round and being nearby — the visual timer carries the rest.",
+      "items": [
+        {
+          "title": "Choice inside a boundary",
+          "body": "You set the round's job; your child chooses when to begin. Both of you hold a part of it."
+        },
+        {
+          "title": "The bell is theirs",
+          "body": "When the child starts the round, the child stops it — even mid-task if the round was the agreement."
+        }
+      ]
+    },
+    {
+      "id": "one-thing-per-round",
+      "title": "One thing a round, and the bell ends it",
+      "body": "Give each round exactly one job and let the bell, not a parent's judgment, close it. One round is one worksheet problem set, one shelf, one pair of shoes. Switching at the bell — to a break, to the next job, to whoever's turn it is — becomes a routine the child has practised, not a confrontation. The timer's value for a child with ADHD is precisely this: it turns task switching, the hardest moment of the day, into a thing that happens the same way every time.",
+      "items": [
+        {
+          "title": "Name the job before the round",
+          "body": "\"This round: the reading log.\" If the job needs saying twice, the round is carrying two jobs."
+        },
+        {
+          "title": "The bell decides",
+          "body": "Finished or not, the round ends at the bell. The next round is where unfinished work goes."
+        }
+      ]
+    },
+    {
+      "id": "interval-reminders-hands-off",
+      "title": "Turn the interval reminders on, then stop watching",
+      "body": "The reason parents end up hovering is that nothing else announces the time. The timer on this page can. Set \"Chime during a round\" to every 1 minute for a young child's short rounds or every 5 minutes for schoolwork, start the round, and walk away. Each chime is a small anchor that pulls a drifting child back to the round without you in the room, and the end bell closes it. The disc does the announcing; you get your hands back.",
+      "items": [
+        {
+          "title": "Every 1 minute for small rounds",
+          "body": "A young child loses a 5-minute thread quickly; a chime a minute keeps re-attaching it."
+        },
+        {
+          "title": "Every 5 minutes for homework",
+          "body": "On a 15- or 25-minute round, the fifth-minute chimes pace the work quietly."
+        },
+        {
+          "title": "You are the backup, not the clock",
+          "body": "If a chime is missed, the end bell and the flash at zero still arrive on their own."
+        }
+      ]
+    },
+    {
+      "id": "parent-small-questions",
+      "title": "The small questions parents ask",
+      "items": [
+        {
+          "title": "Will the bell frighten a sensitive child?",
+          "body": "Set the timer's volume low before the first round; it rings once, not repeatedly. The flash alone also marks the end if you turn the bell off."
+        },
+        {
+          "title": "What if my child walks away mid-round?",
+          "body": "Keep the tab visible where the round is happening. The page flashes at zero, and it can also send a device notification when the round ends."
+        },
+        {
+          "title": "Can two children share one timer?",
+          "body": "One round runs at a time. Give each child their own turn slot, or run the page on their own device with its own saved presets."
+        },
+        {
+          "title": "Does it need Wi-Fi once it is open?",
+          "body": "Once the page has loaded, the round runs in the browser; nothing about the countdown needs a connection."
+        }
+      ]
+    },
+    {
+      "id": "try-five-minutes",
+      "title": "Try a 5-minute round now",
+      "body": "The timer is at the top of this page. Pick the 5-minute preset, decide the one job, and press start with your child — the disc shrinks, the bell rings, and the round is done. That is the whole method: a visual timer, one thing a round, and an end everyone saw coming.",
+      "items": [
+        {
+          "title": "First round, today",
+          "body": "Five minutes, one job, one bell. Start it before you finish reading this page."
+        }
+      ]
+    },
+    {
       "id": "why-seeing-time-helps",
       "title": "Why seeing the time helps",
       "body": "Many people with ADHD describe time blindness: the next hour does not feel different from the next five minutes, a difficulty [ADDitude covers in its guide](https://additudemag.com/time-blindness-adhd/). Clinicians sometimes call it time agnosia. A visual timer replaces that missing feeling with something you can check in one glance, which helps with planning how long a task takes. The same picture works as a classroom timer on a projector, where a whole room can see how long is left without reading digits aloud.",
