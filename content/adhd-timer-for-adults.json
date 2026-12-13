@@ -1,0 +1,84 @@
+{
+  "title": "ADHD Timer for Adults: Visual Timers That Keep You on Task",
+  "description": "Why time blindness makes a plain countdown fail for adults with ADHD, and how a visual timer keeps grown-ups on task — start a free focus session right away.",
+  "h1": "ADHD Timer for Adults: How a Visual Timer Keeps Grown-Ups on Task",
+  "heroText": "A guide for adults who lose track of time, written by the people behind [Adhd Timer](/). It explains why a plain countdown lets time blindness win, and how a disc you can see does the job instead — then hands you the tool so you can try it before you finish reading.",
+  "ctas": [
+    {
+      "label": "Start a focus session",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See Pro for saved presets",
+      "href": "/pricing/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-countdowns-fail",
+      "title": "Why a plain countdown is not enough",
+      "body": "A numeric countdown assumes you already have an inner sense of time to check against. Many adults with ADHD do not, and that is the problem the number cannot solve. Time blindness means \"twenty minutes left\" is a fact you read, not a feeling you track — so the number changes without anything in you noticing it change. Worse, a small figure in a corner of a screen or phone disappears the moment you switch tabs or put the phone face down. Out of sight, out of mind, and the countdown you set at the start of a task quietly expires while you are still working, or while you have drifted to something else entirely. What works instead is an external cue that sits where you are looking: a visible, always-on display of the time remaining. It takes over the job your inner clock was supposed to do. You do not have to remember the timer exists, estimate how much has passed, or interrupt yourself to check the number — the cue checks for you, continuously, just by being visible."
+    },
+    {
+      "id": "how-the-disc-works",
+      "title": "What a visual analog disc does differently",
+      "body": "A visual analog timer shows time as a shape, not a figure. The disc on this site fills the screen with a colored wedge that stands for the whole session. As minutes pass, the wedge eats into the disc: the boundary between colored and empty moves inward, and the empty area grows. That movement is the information. Without reading a single digit, you can see at a glance whether you are at the beginning, the middle, or the end of a session — the way you can see how full a glass is without measuring it. The display never leaves the screen, so the \"out of sight\" half of the problem is gone: glance back, and the remaining time is right there. Adults who struggle to interpret numbers under pressure often find the shape reads instantly, even in a distracted moment. And because the shape is large, it survives across the room — on a laptop lid-up on the desk, or a propped-up phone — as an ambient cue you catch out of the corner of your eye rather than a number you have to seek out."
+    },
+    {
+      "id": "start-a-session",
+      "title": "Start a focus session right now",
+      "body": "Everything above works on this page's [homepage tool](/), and you can run it as you read. There is no sign-up and nothing to download: the timer runs in your browser the moment you open it. Set any length in minutes, start it, and it runs full screen with the shrinking disc in front of you. When the session ends, you get a sound and a visual cue — so an ending reaches you even if you are deep in work. When it rings, one click starts a break timer, so the switch from focus to rest costs nothing. Try one now: pick a length that matches the task in front of you, start it, and keep reading. You will see the disc shrink while you do, which is the whole idea in miniature."
+    },
+    {
+      "id": "scenarios",
+      "title": "Real adult situations, mapped to timer rounds",
+      "body": "The timer earns its keep in specific moments of an adult's day, not as a general self-improvement habit. Below are the situations adults most often bring to a visual timer, each with the round that fits it. Treat the lengths as starting points to adjust against your own tasks — the tool takes any number of minutes."
+    },
+    {
+      "id": "routines",
+      "title": "Routines that lower the start and stop friction",
+      "body": "The hardest parts of a timed session are usually the edges: getting going, and stopping cleanly. A visible timer helps most when you pair it with small routines that do the deciding for you — the same principle behind body doubling, where another person's visible presence keeps you anchored to the task. The disc plays that role on your own screen: a stable, external thing holding the session's shape while you work. These pairings make it stick:"
+    },
+    {
+      "id": "limits",
+      "title": "What a timer can and cannot do",
+      "body": "Honestly: a visual timer is an organizational aid, nothing more. It can make the time remaining visible, prompt you when a session ends, and support routines for starting and stopping tasks. It cannot treat ADHD, and it makes no difference to diagnosis, medication decisions, or symptoms. If time blindness is disrupting your work, relationships or daily life, the right next step is a conversation with a qualified clinician, not a longer session on this site. Think of the timer the way you would a calendar or a kitchen timer: a useful external support for a real difficulty, and one tool among several. If a session ends and you feel defeated rather than accomplished, shorten the next one — the tool should fit your day, not grade it."
+    },
+    {
+      "id": "faq",
+      "title": "Questions adults ask",
+      "body": "The things grown-up users most often want to know before they make the timer a daily habit."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How long should a focus session be?",
+      "answer": "Start short and grow only when a length stops feeling like a struggle. A first round of 15 to 25 minutes suits most adults trying this for the first time; some tasks call for 45 or 50, and a chore might only need 10. The right length is the one you can start without dread and finish without collapsing — the timer takes any number of minutes, so you can tune it rather than live with a default."
+    },
+    {
+      "question": "Does it work better on my phone or my computer?",
+      "answer": "Both run the same timer in the browser. The computer suits deep work, where the full-screen disc lives beside your other windows; the phone suits chores, getting ready to leave, and anything away from a desk. Pick whichever screen is physically closest to the task — the point is that the disc is in your line of sight, so the device that will actually be facing you wins."
+    },
+    {
+      "question": "What happens when the timer reaches zero?",
+      "answer": "You get a sound and a visual cue, so the ending reaches you even if you have drifted into the work or away from it. Nothing else is required of you: from that same screen, one click starts a break timer. If the alarm might bother people nearby, headphones solve it — the visual cue still shows on screen."
+    },
+    {
+      "question": "What should I do when I'm in hyperfocus and the timer rings?",
+      "answer": "Decide before the session starts, not when the alarm sounds. If the task benefits from being finished in one push — a creative run, a repair mid-way — let the ring be a checkpoint rather than a stop: look up, note where you are, and consciously choose to continue rather than drifting on. If the task has a hard edge — a meeting, a call, leaving the house — treat the ring as binding. Writing your rule down next to the timer turns a moment of friction into a decision you already made."
+    },
+    {
+      "question": "Can I use it to switch between tasks, not just to focus?",
+      "answer": "Yes. The same disc that times deep work times a transition: give the switch itself a short round — a few minutes to close one task, note the next step, and open the other — instead of expecting the switch to happen in your head. Adults who lose long stretches to task-switching often find the transition timer does more than the focus timer, because it puts a visible boundary around the part of the work that usually has none."
+    },
+    {
+      "question": "Is the timer really free, and do I need an account?",
+      "answer": "The timer is free and works with no sign-up and no download — open it and start a session. A paid Pro plan exists for people who use it daily and want their saved lengths and focus history synced between devices, which is described on the [pricing page](/pricing/). Nothing on the timer itself is behind that plan."
+    },
+    {
+      "question": "Can this timer help with my ADHD symptoms?",
+      "answer": "No — it is a practical aid for time perception at the moment of starting and stopping tasks, not a treatment, and it makes no medical claims of any kind. For anything touching diagnosis or treatment, speak with a qualified clinician. What it does do is replace the inner clock with a visible one, which many adults find makes routines easier to keep."
+    }
+  ]
+}
