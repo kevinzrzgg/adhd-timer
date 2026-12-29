@@ -120,17 +120,26 @@ export function PageSections({ sections, startTitle }: { sections: PageContent["
   );
 }
 
-/** Questions: question in body-bold, answer in reading text, no boxes. */
-export function Faq({ items, id, title }: { items: { question: string; answer: string }[]; id: string; title: string }) {
+/** The question rows, without a section or heading of their own: for use under a page's own heading. */
+export function FaqItems({ items }: { items: { question: string; answer: string }[] }) {
   return (
-    <section id={id} aria-labelledby={`${id}-title`} className="stack faq-plain">
-      <h2 id={`${id}-title`}>{title}</h2>
+    <>
       {items.map((q) => (
         <Fragment key={q.question}>
           <h3 className="faq-q">{q.question}</h3>
           <div className="prose faq-a"><Md text={q.answer} /></div>
         </Fragment>
       ))}
+    </>
+  );
+}
+
+/** Questions: question in body-bold, answer in reading text, no boxes. */
+export function Faq({ items, id, title }: { items: { question: string; answer: string }[]; id: string; title: string }) {
+  return (
+    <section id={id} aria-labelledby={`${id}-title`} className="stack faq-plain">
+      <h2 id={`${id}-title`}>{title}</h2>
+      <FaqItems items={items} />
     </section>
   );
 }

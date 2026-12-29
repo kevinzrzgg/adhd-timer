@@ -1,7 +1,7 @@
 import type { NativeRouteProps } from "./registry";
 import { SiteFooter, SiteHeader, SkipLink } from "@/components/site/SiteChrome";
 import { chromeStrings } from "@/lib/ui-strings";
-import { Faq, PageSections, Paragraphs } from "@/components/site/Prose";
+import { FaqItems, PageSections, Paragraphs } from "@/components/site/Prose";
 import { Container, Section } from "@/components/Layout";
 import { OfferProof } from "./OfferProof";
 
@@ -56,6 +56,10 @@ export default function PricingPage({ content, config, route }: NativeRouteProps
   const language: string | undefined = (route as { language?: string } | undefined)?.language ?? "en";
   const chrome = chromeStrings(language);
   const [plansSection, comparison, ...rest] = content.sections;
+  // The approved billing-questions section carries the heading and lead; the questions render
+  // beneath it under one #faq anchor (a second id="faq" section is an a11y failure).
+  const faqSection = rest.find((s) => s.id === "faq");
+  const middle = faqSection ? rest.filter((s) => s.id !== "faq") : rest;
   return (
     <>
       <SkipLink language={language} />
@@ -102,8 +106,16 @@ export default function PricingPage({ content, config, route }: NativeRouteProps
             </table>
           </div>
         </Section>
-        <div className="home-sections"><PageSections sections={rest} /></div>
-        {content.faq?.length ? <Container><Faq id="faq" title={chrome.questions} items={content.faq} /></Container> : null}
+        <div className="home-sections"><PageSections sections={middle} /></div>
+        {content.faq?.length ? (
+          <Container>
+            <section id={faqSection?.id ?? "faq"} aria-labelledby={`${faqSection?.id ?? "faq"}-title`} className="stack faq-plain">
+              <h2 id={`${faqSection?.id ?? "faq"}-title`}>{faqSection?.title ?? chrome.questions}</h2>
+              {faqSection?.body ? <div className="prose"><Paragraphs text={faqSection.body} /></div> : null}
+              <FaqItems items={content.faq} />
+            </section>
+          </Container>
+        ) : null}
         <Section id="back" title={chrome.backTitle} band>
           <a href="/#timer" className="btn btn-primary">{content.ctas[0]?.label ?? chrome.backTitle}</a>
         </Section>

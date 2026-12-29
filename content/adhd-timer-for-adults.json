@@ -1,0 +1,107 @@
+{
+  "title": "ADHD Timer for Adults: Visual Timer to Stay on Task",
+  "description": "Why adults with ADHD lose track of time, how a visual timer fixes it, and how to run 25- or 5-minute focus blocks on the free Adhd Timer in your browser.",
+  "h1": "ADHD Timer for Adults: How to Use a Visual Timer to Stay on Task",
+  "heroText": "If you lose track of how long things take, a timer you can see beats a number you have to interpret. This page explains why that works for adults with ADHD, then walks you through your first focus block on the [free timer](/), step by step.",
+  "ctas": [
+    {
+      "label": "Open the timer",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "quick-answer",
+      "title": "The short answer",
+      "body": "Many adults with ADHD experience time blindness: difficulty sensing how long a task takes or how much time has passed while doing it. From the inside, twenty-five minutes and ten minutes feel the same, so blocks run long and breaks get forgotten. A visual timer replaces that missing internal sense with one you can see. Instead of a number you must interpret, you watch a disc that starts full and empties as time passes. The shrinking edge gives you a constant, low-effort read on how much of the block is left — no mental arithmetic, no checking the clock and losing your thread."
+    },
+    {
+      "id": "how-to",
+      "title": "Run your first block in four steps",
+      "body": "The timer runs in your browser on the [homepage](/). Nothing to install, no account to make — you can start a block right now with the four steps below.",
+      "items": [
+        {
+          "title": "Pick a length",
+          "body": "Tap the 25-minute preset for a standard focus block or the 5-minute preset for a break. You can also enter your own number of minutes; the disc resizes to match whatever length you set, so a 15-minute block looks proportionally smaller than a 45-minute one."
+        },
+        {
+          "title": "Press start",
+          "body": "The disc begins to shrink and an mm:ss countdown ticks down alongside it. From here your only job is the task in front of you."
+        },
+        {
+          "title": "Keep the tab visible",
+          "body": "Leave the tab open where you can glance at it — a second monitor corner, a docked window on your phone. The whole design rests on the disc being in your field of view."
+        },
+        {
+          "title": "Move when it rings",
+          "body": "At zero the timer sounds an alarm and the screen flashes. That moment is your cue to stop: switch tasks, start a break timer, or wrap up. The alarm ends the block so you do not have to notice it running out."
+        }
+      ]
+    },
+    {
+      "id": "routines",
+      "title": "A workday built from focus and break blocks",
+      "body": "The most common rhythm for adults is pomodoro-style: a fixed stretch of work followed by a short break. The pattern comes from Francesco Cirillo's Pomodoro Technique, and it suits ADHD well precisely because every transition is decided for you in advance — the alarm, not your willpower, ends each block. You can run the whole loop with what the timer does today:",
+      "items": [
+        {
+          "title": "One cycle",
+          "body": "Start a 25-minute focus preset and work on one task. When the alarm rings, tap the 5-minute preset and step away — water, stretch, look out a window. Do not start the next focus block until the break timer has run its course."
+        },
+        {
+          "title": "A few cycles, then a long break",
+          "body": "After three or four cycles, take a longer break: tap the 45-minute preset if that fits your day, or enter a longer number of minutes for a proper lunch or a walk. Without a planned long break, the short ones stop feeling like enough and the whole loop collapses by mid-afternoon."
+        },
+        {
+          "title": "Let the alarm make the switch",
+          "body": "Treat every alarm as a decision point, not an interruption. At zero, ask one question: does this task need another block, or does the next task start now? Task switching is the point of the alarm — it is how a day of open-ended work becomes a day of finished blocks."
+        }
+      ]
+    },
+    {
+      "id": "scenarios",
+      "title": "A worked morning, and how to fix the usual slips",
+      "body": "Here is what one block sequence looks like from pressing start to closing the laptop. Say it is 9:00 and you are a freelancer with three tasks: draft a proposal, send two invoices, and answer a pile of email.\n\nAt 9:00 you tap the 25-minute preset. The disc appears full, sized to twenty-five minutes, and you press start. You draft the proposal and glance up now and then — at 9:10 the disc is a bit over a third empty, at 9:20 barely a wedge is left, and the shrinking edge quietly warns you that time is running out without you doing any arithmetic. At 9:25 the alarm sounds and the screen flashes. You stop mid-sentence if you must, tap the 5-minute preset, and refill your water.\n\nThe second block starts at 9:30. Same preset, same start button, and now the invoices. The alarm rings at 9:55; five-minute break. The third block runs 10:00 to 10:25 on email. Then, because that is three cycles, you enter 45 minutes for a long break instead of tapping the 5-minute preset — breakfast, a shower, whatever resets you. Four blocks, one long break, and three tasks that were looping vaguely in your head all morning are done by 10:30.\n\nThe same shape works for study. A student revising for two exams can run 25-and-5 cycles and give each subject its own blocks, using the alarm as the hard boundary that stops one subject swallowing the whole evening. And the pattern scales down as well as up: if twenty-five minutes feels too long for a task you keep avoiding, type 15 instead. The disc resizes to match, and a smaller, emptier-sooner disc is often easier to start against than a full one.\n\nA few slips come up on every first week, and all of them have simple fixes. If the disc looks like a thin sliver, you typed a very large number of minutes — clear it and enter something nearer your real block. If the disc is sitting there full and the countdown has not started, you picked a length but did not press start; one tap fixes it. If the alarm rang and you kept working, that is not failure — it is information that the task needs its own next block, so start one deliberately rather than drifting. And if you come back to the tab to find the countdown stalled or the alarm missed, the usual cause is the tab not being visible or the phone browser putting it in the background; the next section covers what the timer can and cannot do about that."
+    },
+    {
+      "id": "limits-and-help",
+      "title": "What a visual timer can and cannot do",
+      "body": "Being straight about the limits will save you frustration. The disc only helps while you can see it, so keep the tab where it stays in view. Whether the alarm is audible depends on your browser and your device's sound settings — if your computer is muted, you will still get the flash on screen but no sound. Phone browsers are the least reliable case: a tab moved to the background may not alarm reliably, so on a phone keep the timer screen open and facing you rather than switching apps. What the timer cannot do matters too. It will not plan your day, remember your tasks, or hold you to them — it makes time visible and announces the end of a block, and the decisions at each alarm are still yours. It is a practical aid for time blindness, not a treatment, and it does not change anything about how ADHD is diagnosed or managed. Used within those limits, it does the one job well: you know how long is left, and you get told when the block is over. Russell Barkley, a psychologist who has studied ADHD across his career, has argued that people with ADHD benefit from externalising time — moving it out of the head and into the room. That is exactly what the shrinking disc does."
+    },
+    {
+      "id": "who-this-fits",
+      "title": "Who this fits",
+      "body": "A visual timer earns its place in three kinds of adult day. Professionals with back-to-back tasks use it to keep meetings and work blocks from bleeding into each other. Students time study blocks so revision is measured in finished intervals rather than hours staring at a desk. Freelancers who must end sessions on time use the alarm as the hard stop a client deadline implies. If you land here every day, the free timer does the same job on every visit; Pro exists for people who want saved presets and history carried across devices, which the [pricing page](/pricing/) describes in full."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How long should a focus block be for adults with ADHD?",
+      "answer": "Twenty-five minutes is the usual starting point because it is short enough to commit to and long enough to get something done. If a task resists starting, a 15-minute block often works better; if you settle deeply into work, try 45. Set whichever length fits and the disc adjusts to it — the right number is the one you will actually see through to the alarm."
+    },
+    {
+      "question": "Does a visual timer help with time blindness?",
+      "answer": "It gives you an external read on elapsed time in place of the internal sense that time blindness blunts. A shrinking disc shows progress continuously and at a glance, which is why many adults with ADHD find it easier to work with than a number counting down. It is an aid for the moment you are in, not a fix for time perception itself."
+    },
+    {
+      "question": "Is this a treatment for ADHD?",
+      "answer": "No. Adhd Timer is a browser tool that makes time visible and signals when a block ends. It makes no claims about diagnosis, treatment or symptoms, and nothing on this site is medical advice — speak to a clinician about ADHD care."
+    },
+    {
+      "question": "Do I need an account to use the timer?",
+      "answer": "No. Open the site and start timing. An account only matters if you want Pro's saved presets and history synced across devices, which the [pricing page](/pricing/) covers."
+    },
+    {
+      "question": "Should I use my phone or my computer?",
+      "answer": "Whichever keeps the disc in view while you work. A computer window on a second screen is the most reliable setup. On a phone, keep the timer screen open and facing you — backgrounded tabs may not alarm reliably, so on a phone it is best used for short blocks where you stay on the timer screen."
+    },
+    {
+      "question": "What if I miss the alarm or ignore it?",
+      "answer": "Nothing breaks — the timer simply sits at zero with the screen flashing until you act. The useful move is not to treat it as a lost block but to start the next one deliberately: another focus block on the same task, or the 5-minute break preset. The routine survives an ignored alarm; drifting without starting a new one is what ends it."
+    },
+    {
+      "question": "Can I use it for things outside work?",
+      "answer": "Yes. The timer only counts down a length you choose, so it works anywhere a hard stop helps: leaving the house by a set time, a fixed window for chores, a call you need to end on schedule. Enter the minutes you have and let the disc show them emptying."
+    }
+  ]
+}
