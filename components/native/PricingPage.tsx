@@ -103,7 +103,7 @@ export default function PricingPage({ content, config, route }: NativeRouteProps
           </div>
         </Section>
         <div className="home-sections"><PageSections sections={rest} /></div>
-        {content.faq?.length ? <Container><Faq id="faq" title={chrome.questions} items={content.faq} /></Container> : null}
+        {content.faq?.length ? <Container><Faq id="billing-faq" title={chrome.questions} items={content.faq} /></Container> : null}
         <Section id="back" title={chrome.backTitle} band>
           <a href="/#timer" className="btn btn-primary">{content.ctas[0]?.label ?? chrome.backTitle}</a>
         </Section>
