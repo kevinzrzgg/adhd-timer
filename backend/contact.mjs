@@ -17,16 +17,27 @@ export async function handleContact(request, env) {
     return json({ error: "invalid_fields" }, 400);
   }
   const ipHash = await hashIp(request, env);
-  const hourAgo = new Date(Date.now() - 3600 * 1000).toISOString();
-  const recent = await env.DB
-    .prepare("SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE ip_hash = ?1 AND created_at > ?2")
-    .bind(ipHash, hourAgo)
-    .first();
-  if ((recent?.n || 0) >= 5) return json({ error: "rate_limited" }, 429);
-  await env.DB
-    .prepare("INSERT INTO shipsite_contact_messages (name, email, message, ip_hash) VALUES (?1, ?2, ?3, ?4)")
-    .bind(name, email, message.slice(0, 5000), ipHash)
-    .run();
+  try {
+    // Migrations may not have run on a fresh D1 (e.g. the preview database);
+    // create the table on first use so the handler never falls to a 500.
+    await env.DB
+      .prepare(
+        "CREATE TABLE IF NOT EXISTS shipsite_contact_messages (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT, email TEXT NOT NULL, message TEXT NOT NULL, created_at TEXT NOT NULL DEFAULT (datetime('now')), ip_hash TEXT)",
+      )
+      .run();
+    const recent = await env.DB
+      .prepare("SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE ip_hash = ?1 AND created_at > datetime('now', '-1 hour')")
+      .bind(ipHash)
+      .first();
+    if ((recent?.n || 0) >= 5) return json({ error: "rate_limited" }, 429);
+    await env.DB
+      .prepare("INSERT INTO shipsite_contact_messages (name, email, message, ip_hash) VALUES (?1, ?2, ?3, ?4)")
+      .bind(name, email, message.slice(0, 5000), ipHash)
+      .run();
+  } catch (err) {
+    console.error("contact storage error:", err?.message || err);
+    return json({ error: "storage_unavailable" }, 503);
+  }
   return json({ ok: true });
 }
 
