@@ -56,6 +56,8 @@ export default function PricingPage({ content, config, route }: NativeRouteProps
   const language: string | undefined = (route as { language?: string } | undefined)?.language ?? "en";
   const chrome = chromeStrings(language);
   const [plansSection, comparison, ...rest] = content.sections;
+  const faqSection = rest.find((s) => s.id === "faq");
+  const restWithoutFaq = rest.filter((s) => s.id !== "faq");
   return (
     <>
       <SkipLink language={language} />
@@ -102,8 +104,14 @@ export default function PricingPage({ content, config, route }: NativeRouteProps
             </table>
           </div>
         </Section>
-        <div className="home-sections"><PageSections sections={rest} /></div>
-        {content.faq?.length ? <Container><Faq id="faq" title={chrome.questions} items={content.faq} /></Container> : null}
+        <div className="home-sections"><PageSections sections={restWithoutFaq} /></div>
+        {faqSection ? (
+          <Container>
+            <Faq id="faq" title={faqSection.title} lede={faqSection.body} items={content.faq ?? []} />
+          </Container>
+        ) : content.faq?.length ? (
+          <Container><Faq id="faq" title={chrome.questions} items={content.faq} /></Container>
+        ) : null}
         <Section id="back" title={chrome.backTitle} band>
           <a href="/#timer" className="btn btn-primary">{content.ctas[0]?.label ?? chrome.backTitle}</a>
         </Section>
