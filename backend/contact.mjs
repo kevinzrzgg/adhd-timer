@@ -18,15 +18,38 @@ export async function handleContact(request, env) {
   }
   const ipHash = await hashIp(request, env);
   const hourAgo = new Date(Date.now() - 3600 * 1000).toISOString();
-  const recent = await env.DB
-    .prepare("SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE ip_hash = ?1 AND created_at > ?2")
-    .bind(ipHash, hourAgo)
-    .first();
-  if ((recent?.n || 0) >= 5) return json({ error: "rate_limited" }, 429);
-  await env.DB
-    .prepare("INSERT INTO shipsite_contact_messages (name, email, message, ip_hash) VALUES (?1, ?2, ?3, ?4)")
-    .bind(name, email, message.slice(0, 5000), ipHash)
-    .run();
+  // A preview's D1 can be created empty without migrations/: make sure the table
+  // exists before the rate-limit read (same pattern as backend/events.mjs).
+  try {
+    await env.DB
+      .prepare(
+        "CREATE TABLE IF NOT EXISTS shipsite_contact_messages (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT, email TEXT NOT NULL, message TEXT NOT NULL, created_at TEXT NOT NULL DEFAULT (datetime('now')), ip_hash TEXT)",
+      )
+      .run();
+  } catch (error) {
+    console.error("contact-create-table", error?.message ?? String(error));
+    return json({ error: "storage_unavailable" }, 503);
+  }
+  let recentCount = 0;
+  try {
+    const recent = await env.DB
+      .prepare("SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE ip_hash = ?1 AND created_at > ?2")
+      .bind(ipHash, hourAgo)
+      .first();
+    recentCount = Number(recent?.n) || 0;
+  } catch (error) {
+    console.error("contact-rate-select", error?.message ?? String(error));
+  }
+  if (recentCount >= 5) return json({ error: "rate_limited" }, 429);
+  try {
+    await env.DB
+      .prepare("INSERT INTO shipsite_contact_messages (name, email, message, ip_hash) VALUES (?1, ?2, ?3, ?4)")
+      .bind(name, email, message.slice(0, 5000), ipHash)
+      .run();
+  } catch (error) {
+    console.error("contact-insert", error?.message ?? String(error));
+    return json({ error: "storage_unavailable" }, 503);
+  }
   return json({ ok: true });
 }
 
