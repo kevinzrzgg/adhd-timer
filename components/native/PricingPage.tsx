@@ -56,6 +56,10 @@ export default function PricingPage({ content, config, route }: NativeRouteProps
   const language: string | undefined = (route as { language?: string } | undefined)?.language ?? "en";
   const chrome = chromeStrings(language);
   const [plansSection, comparison, ...rest] = content.sections;
+  // The faq content section carries the billing questions: keep one #faq anchor,
+  // questions rendered under its own heading, not a second Faq with the same ID.
+  const faqSection = content.faq?.length ? rest.find((s) => s.id === "faq") : undefined;
+  const restSections = faqSection ? rest.filter((s) => s !== faqSection) : rest;
   return (
     <>
       <SkipLink language={language} />
@@ -102,8 +106,17 @@ export default function PricingPage({ content, config, route }: NativeRouteProps
             </table>
           </div>
         </Section>
-        <div className="home-sections"><PageSections sections={rest} /></div>
-        {content.faq?.length ? <Container><Faq id="faq" title={chrome.questions} items={content.faq} /></Container> : null}
+        <div className="home-sections"><PageSections sections={restSections} /></div>
+        {content.faq?.length ? (
+          <Container>
+            <Faq
+              id={faqSection?.id ?? "faq"}
+              title={faqSection?.title ?? chrome.questions}
+              body={faqSection?.body}
+              items={content.faq}
+            />
+          </Container>
+        ) : null}
         <Section id="back" title={chrome.backTitle} band>
           <a href="/#timer" className="btn btn-primary">{content.ctas[0]?.label ?? chrome.backTitle}</a>
         </Section>
