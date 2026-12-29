@@ -1237,7 +1237,11 @@
       "google_sign_in"
     ]
   },
+  "attribution": false,
   "analyticsTags": {
-    "ga4": "G-LJCS24PCTX"
-  }
+    "ga4": "G-LJCS24PCTX",
+    "clarity": "100nswuw9yc",
+    "gtm": "GTM-KRNPQ77K"
+  },
+  "googleSiteVerification": "gCZoNMdyz_qBT11sl64ptq5RiVT2wReKGsJ1CcSbej8"
 }
