@@ -7,7 +7,7 @@ import { OfferProof } from "./OfferProof";
 
 // Pricing: four plan cards (Free, Pro, Studio, Credit pack) with the owner's numbers.
 // Pro and Studio bill monthly or yearly — the yearly price sits in the card's note.
-// Pro leads with the $2 first month; the Credit pack is one payment, no renewal.
+// Pro leads with the $1 first month; the Credit pack is one payment, no renewal.
 const PLANS = [
   {
     id: "free",
@@ -21,9 +21,9 @@ const PLANS = [
   {
     id: "pro",
     name: "Pro",
-    price: "$2",
-    unit: "first month, then $5.99/mo",
-    note: "Monthly billing. Yearly instead: $59 a year, two months free. The intro month is for new customers; cancel anytime.",
+    price: "$1",
+    unit: "first month, then $2.99/mo",
+    note: "Monthly billing: $2.99 a month, $1 for your first month as a new customer. Yearly instead: $59 a year, two months free. Cancel anytime.",
     features: [
       "Your presets and history follow you across up to 5 devices",
       "Keep up to 50 presets instead of 5",
@@ -41,7 +41,7 @@ const PLANS = [
       "Everything in Pro",
       "Keep up to 200 presets",
       "Look back over 5 years of focus",
-      "Sync across unlimited devices",
+      "Sync on all your signed-in devices",
     ],
     primary: false,
   },
@@ -65,7 +65,7 @@ const COMPARE: { label: string; free: string; pro: string; studio: string }[] = 
   { label: "Account required", free: "No", pro: "Yes, sign-in", studio: "Yes, sign-in" },
   { label: "Saved presets", free: "5, on this device", pro: "50, synced", studio: "200, synced" },
   { label: "Focus history", free: "7 days, on this device", pro: "12 months, synced", studio: "5 years, synced" },
-  { label: "Devices", free: "1", pro: "5", studio: "Unlimited" },
+  { label: "Devices", free: "1", pro: "5", studio: "All your signed-in devices" },
   { label: "Billing", free: "—", pro: "Monthly or yearly", studio: "Monthly or yearly" },
 ];
 

@@ -48,7 +48,7 @@
       "path": "/pricing/",
       "contentKey": "pricing",
       "title": "Adhd Timer Pro Pricing: Saved Presets and History",
-      "description": "Adhd Timer is free with no sign-up. Pro keeps your presets and history on every device: $2 for your first month, then $5.99 a month, or $59 a year.",
+      "description": "Adhd Timer is free with no sign-up. Pro keeps your presets and history on every device: $1 for your first month, then $2.99 a month, or $59 a year.",
       "index": true,
       "canonical": "/pricing/",
       "navLabel": "Pricing",
@@ -1249,13 +1249,6 @@
     }
   ],
   "footerNote": "Adhd Timer is an independent site run by its owner and is not affiliated with any other timer app. It is a tool for making time visible, not medical advice.",
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in"
-    ]
-  },
   "analyticsTags": {
     "ga4": "G-LJCS24PCTX",
     "clarity": "100nswuw9yc",
@@ -1265,5 +1258,12 @@
       "domain": "adhdtimer.org"
     }
   },
-  "googleSiteVerification": "gCZoNMdyz_qBT11sl64ptq5RiVT2wReKGsJ1CcSbej8"
+  "googleSiteVerification": "gCZoNMdyz_qBT11sl64ptq5RiVT2wReKGsJ1CcSbej8",
+  "freeFirstLaunch": {
+    "reason": "accounts_missing",
+    "deferred": [
+      "google_sign_in"
+    ],
+    "reviewPricing": true
+  }
 }
