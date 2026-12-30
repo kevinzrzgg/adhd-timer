@@ -238,12 +238,27 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/adhd-timer-for-adults/",
+      "contentKey": "adhd-timer-for-adults",
+      "role": "guide",
+      "title": "ADHD Timer for Adults: Stay on Task at Work",
+      "description": "Why adults with ADHD lose track of time at work, and how to use a visual countdown timer in 25-minute blocks to start, stay on task and take real breaks.",
+      "index": true,
+      "navLabel": "For adults",
+      "lastModified": "2026-12-30",
+      "canonical": "/adhd-timer-for-adults/"
     }
   ],
   "nav": [
     {
       "label": "Timer",
       "href": "/"
+    },
+    {
+      "label": "For adults",
+      "href": "/adhd-timer-for-adults/"
     },
     {
       "label": "Pricing",
@@ -1189,6 +1204,10 @@
           "href": "/"
         },
         {
+          "label": "For adults",
+          "href": "/adhd-timer-for-adults/"
+        },
+        {
           "label": "Pricing",
           "href": "/pricing/"
         }
@@ -1238,6 +1257,13 @@
     ]
   },
   "analyticsTags": {
-    "ga4": "G-LJCS24PCTX"
-  }
+    "ga4": "G-LJCS24PCTX",
+    "clarity": "100nswuw9yc",
+    "gtm": "GTM-KRNPQ77K",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "adhdtimer.org"
+    }
+  },
+  "googleSiteVerification": "gCZoNMdyz_qBT11sl64ptq5RiVT2wReKGsJ1CcSbej8"
 }

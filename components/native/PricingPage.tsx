@@ -5,8 +5,9 @@ import { Faq, PageSections, Paragraphs } from "@/components/site/Prose";
 import { Container, Section } from "@/components/Layout";
 import { OfferProof } from "./OfferProof";
 
-// Pricing: three plan cards (Free, Pro monthly, Pro yearly) with the contract's numbers,
-// the comparison table, then the billing FAQ. Pro's card leads with the $1 first month.
+// Pricing: four plan cards (Free, Pro, Studio, Credit pack) with the owner's numbers.
+// Pro and Studio bill monthly or yearly — the yearly price sits in the card's note.
+// Pro leads with the $2 first month; the Credit pack is one payment, no renewal.
 const PLANS = [
   {
     id: "free",
@@ -20,9 +21,9 @@ const PLANS = [
   {
     id: "pro",
     name: "Pro",
-    price: "$1",
-    unit: "first month, then $2.99/mo",
-    note: "For new customers only. Cancel anytime.",
+    price: "$2",
+    unit: "first month, then $5.99/mo",
+    note: "Monthly billing. Yearly instead: $59 a year, two months free. The intro month is for new customers; cancel anytime.",
     features: [
       "Your presets and history follow you across up to 5 devices",
       "Keep up to 50 presets instead of 5",
@@ -31,25 +32,41 @@ const PLANS = [
     primary: true,
   },
   {
-    id: "pro-annual",
-    name: "Pro",
-    price: "$24",
-    unit: "a year",
-    note: "Two months free compared with paying monthly.",
+    id: "studio",
+    name: "Studio",
+    price: "$9.99",
+    unit: "per month",
+    note: "Monthly billing. Yearly instead: $99 a year, two months free.",
     features: [
-      "Everything in Pro monthly",
-      "$24 billed once a year ($2 a month)",
+      "Everything in Pro",
+      "Keep up to 200 presets",
+      "Look back over 5 years of focus",
+      "Sync across unlimited devices",
+    ],
+    primary: false,
+  },
+  {
+    id: "credit-pack",
+    name: "Credit pack",
+    price: "$9",
+    unit: "once",
+    note: "One payment, never renews.",
+    features: [
+      "3 months of Pro on a single payment",
+      "No subscription to cancel",
+      "Drops back to Free when the 3 months end",
     ],
     primary: false,
   },
 ] as const;
 
-const COMPARE: { label: string; free: string; pro: string }[] = [
-  { label: "Timers, cycles, sounds, styles", free: "All of them", pro: "All of them" },
-  { label: "Account required", free: "No", pro: "Yes, sign-in" },
-  { label: "Saved presets", free: "5, on this device", pro: "50, synced" },
-  { label: "Focus history", free: "7 days, on this device", pro: "12 months, synced" },
-  { label: "Devices", free: "1", pro: "5" },
+const COMPARE: { label: string; free: string; pro: string; studio: string }[] = [
+  { label: "Timers, cycles, sounds, styles", free: "All of them", pro: "All of them", studio: "All of them" },
+  { label: "Account required", free: "No", pro: "Yes, sign-in", studio: "Yes, sign-in" },
+  { label: "Saved presets", free: "5, on this device", pro: "50, synced", studio: "200, synced" },
+  { label: "Focus history", free: "7 days, on this device", pro: "12 months, synced", studio: "5 years, synced" },
+  { label: "Devices", free: "1", pro: "5", studio: "Unlimited" },
+  { label: "Billing", free: "—", pro: "Monthly or yearly", studio: "Monthly or yearly" },
 ];
 
 export default function PricingPage({ content, config, route }: NativeRouteProps) {
@@ -93,10 +110,10 @@ export default function PricingPage({ content, config, route }: NativeRouteProps
           <p className="prose-lede">{comparison.body}</p>
           <div className="tbl-wrap">
             <table className="tbl compare-tbl">
-              <thead><tr><th scope="col">What you get</th><th scope="col">Free</th><th scope="col">Pro</th></tr></thead>
+              <thead><tr><th scope="col">What you get</th><th scope="col">Free</th><th scope="col">Pro</th><th scope="col">Studio</th></tr></thead>
               <tbody>
                 {COMPARE.map((row) => (
-                  <tr key={row.label}><th scope="row">{row.label}</th><td>{row.free}</td><td>{row.pro}</td></tr>
+                  <tr key={row.label}><th scope="row">{row.label}</th><td>{row.free}</td><td>{row.pro}</td><td>{row.studio}</td></tr>
                 ))}
               </tbody>
             </table>

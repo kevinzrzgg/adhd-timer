@@ -1,0 +1,157 @@
+{
+  "title": "ADHD Timer for Adults: Stay on Task at Work",
+  "description": "Why adults with ADHD lose track of time at work, and how to use a visual countdown timer in 25-minute blocks to start, stay on task and take real breaks.",
+  "h1": "ADHD Timer for Adults: Stay on Task at Work",
+  "heroText": "An ADHD timer for adults is a visual countdown: a disc that empties as your work block runs, so you can see how much time is left instead of guessing. Time blindness makes an ordinary workday hard to pace — interesting tasks run past their planned stops, and meetings and messages pull you off task before you notice. A shrinking disc gives you an external cue for each part of that problem: when to start, how long is left, and when to stop. The [timer on the homepage](/) is free, needs no account and runs right in your browser — tap a preset, press start, and keep the tab where you can see it. This guide walks through one 25-minute block, a real break after it, and the habits that make the cycle stick at work.",
+  "ctas": [
+    {
+      "label": "Start a 25-minute block",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See the full work–break cycle",
+      "href": "/#pomodoro-technique"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-time-slips",
+      "title": "Why time slips at work",
+      "body": "Nothing about a workday reminds you that time is passing. Three everyday situations do most of the damage — none of them is a personal failing, and all of them respond to an external cue.",
+      "items": [
+        {
+          "title": "Time blindness",
+          "body": "Time feels absent until it has already gone. A meeting that was \"in an hour\" arrives with no warning, and an afternoon of work collapses into a single jump between morning and 5 p.m. When the sense of elapsed time is missing, the clock on the wall only helps if you remember to consult it."
+        },
+        {
+          "title": "Hyperfocus",
+          "body": "When a task is engaging, stopping on schedule is the hard part, not starting. You plan to break at noon, look up, and it is mid-afternoon — lunch skipped, next meeting already underway. The plan was fine; nothing in the room ever announced that the plan's end had arrived."
+        },
+        {
+          "title": "Task switching",
+          "body": "A workday is not one task. Meetings, messages and stretches of deep work chop it into pieces, and every switch resets your sense of where the time went. Twenty minutes of email, a slack thread, a call — each one felt short, and together they took the morning."
+        }
+      ]
+    },
+    {
+      "id": "how-visual-countdown-helps",
+      "title": "How a visual countdown keeps you on task",
+      "body": "A visual timer replaces the missing inner sense of time with something on the screen. You do not have to estimate, remember or check — the cue is there whenever you glance up.",
+      "items": [
+        {
+          "title": "The disc shows proportion, not digits",
+          "body": "The disc loses area at an even rate, so a half-empty disc means half the block is gone. Mid-task, that is all you need: one glance, no interpretation. A mm:ss countdown sits underneath for the moments when you do want the exact number."
+        },
+        {
+          "title": "Zero makes its own stop cue",
+          "body": "When the block ends, the timer rings and flashes at 00:00. That sound and flash are the stop you planned — arriving whether or not you remembered to look. This is what closes the hyperfocus gap: the end of the block announces itself instead of waiting to be noticed."
+        },
+        {
+          "title": "Why not just your phone's timer",
+          "body": "A phone timer is hidden — inside a pocket, a lock screen, a clock app. Checking it mid-task means picking up the phone, finding the app and reading digits, which is exactly the kind of detour that ends in fifteen minutes of something else. A visible disc stays in view and asks nothing of you between glances."
+        }
+      ]
+    },
+    {
+      "id": "run-a-block",
+      "title": "Run a 25-minute work block",
+      "body": "One block is the whole skill. Once you have run one, breaks and longer cycles are the same four steps with different lengths. [Open the timer](/) and follow along — nothing to install, no account to make.",
+      "items": [
+        {
+          "title": "Step 1: Open the timer and pick a length",
+          "body": "[Open the homepage](/) — the timer is the first thing on the page. Tap the 25-minute preset, or enter custom minutes if your block needs another length. The presets cover 5, 15, 25 and 45 minutes."
+        },
+        {
+          "title": "Step 2: Press start",
+          "body": "The disc fills to your chosen length and begins to empty, with the mm:ss countdown ticking underneath. The block has started; no further setup."
+        },
+        {
+          "title": "Step 3: Keep the tab where you can see it",
+          "body": "The cue only works while the disc is in view. On a computer, keep the tab open and the window visible — pinned beside your work is ideal. On a phone, add the timer to your home screen so it opens in one tap."
+        },
+        {
+          "title": "Step 4: Stop when it rings",
+          "body": "At 00:00 the timer rings and flashes. That is the end of the block: stop the task. What you do next — a break — is the next section."
+        },
+        {
+          "title": "A worked block, from input to checked output",
+          "body": "You pick the 25-minute preset and press start at 10:40. The disc is full and reads 25:00. Around 10:52 the disc is half empty and reads about 12:30 — half the block has gone, confirmed by a glance rather than by a guess. At 11:05 the disc is empty, the countdown reads 00:00, and the ring and flash end the block. Start to stop, the only thing you did was press start once and obey the ring."
+        }
+      ]
+    },
+    {
+      "id": "breaks",
+      "title": "Breaks without staring at the clock",
+      "body": "A break you never take is just more work with worse focus. The same timer that ends the block can run the break, so each interval ends on a cue instead of on the wall clock.",
+      "items": [
+        {
+          "title": "Start the break the same way",
+          "body": "When the alarm sounds, tap the 5-minute preset on the [homepage timer](/) and press start. The disc empties through your break, and its own ring tells you when the break is over — so the break actually ends, too."
+        },
+        {
+          "title": "Chain the next block",
+          "body": "When the break timer rings, start the next 25-minute block the same way. The timer cues the end of every interval; you cue the start of the next one by pressing start. Nothing repeats automatically — which means each block is a decision you made, not a machine running on. The [work–break cycle page](/#pomodoro-technique) shows the longer rhythm of alternating blocks and breaks across a day."
+        }
+      ]
+    },
+    {
+      "id": "tips",
+      "title": "Tips for adults at work",
+      "body": "The timer does the cueing; these habits make the cues land.",
+      "items": [
+        {
+          "title": "One task per block",
+          "body": "Decide the task before you press start, and let the block hold only that. A block without a decided task becomes twenty-five minutes of choosing what to do."
+        },
+        {
+          "title": "Keep it visible",
+          "body": "The disc works only while you can see it: keep the tab pinned or the window beside your work, and on a phone add the timer to your home screen so a block is one tap away."
+        },
+        {
+          "title": "Keep cycles short when starting feels hard",
+          "body": "A shorter preset lowers the barrier to pressing start — beginning a small block is easier than beginning a long one, and a finished block makes the next one easier."
+        },
+        {
+          "title": "Let the ring decide the stop",
+          "body": "Under hyperfocus, \"just finish this bit\" is how a 25-minute block becomes three hours. Treat the ring and flash at zero as the stop, the same way you would treat a colleague tapping your shoulder."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Limits and honest help",
+      "body": "A visual timer is a work aid, not a treatment. It does not treat, diagnose or improve ADHD, and nothing on this page is medical advice — if you want assessment or treatment, that is a conversation for a clinician. What the timer does is narrower and real: it replaces one unreliable thing, your inner sense of elapsed time, with an external cue you can see and hear. That helps with starting, pacing and stopping at work, which is where the difficulty shows up day to day. Two practical limits are worth naming. First, the cue only exists while the page is open: keep the tab open for the whole block, because if you close it, the disc and the alarm are gone with it. Second, the timer ends an interval but does not make you stop — the ring is the cue, and the habit of obeying it is yours to build, one block at a time. When you want to try it, the [homepage timer](/) is one tap away."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What block length works best?",
+      "answer": "Match the length to the task. 25 minutes suits a single focused task; a task you keep postponing is easier to start at 15; a long stretch of writing or analysis can take 45. Those are the built-in presets, and custom minutes covers any other length."
+    },
+    {
+      "question": "Does the timer work in the background?",
+      "answer": "It is designed as a visible cue, not a hidden one. Keep the tab open and in view for the whole block — that is where the disc and the alarm live. If you close the tab, the cue is gone."
+    },
+    {
+      "question": "Do I need an account or an app?",
+      "answer": "No. The timer is free, needs no sign-up and runs in your browser — open the page and press start. There is nothing to download or install."
+    },
+    {
+      "question": "Can I use it on my phone?",
+      "answer": "Yes, it runs in the mobile browser. Add it to your home screen so it opens in one tap, and keep the page open in view during a block so the disc and the alarm stay with you."
+    },
+    {
+      "question": "What if a meeting interrupts my block?",
+      "answer": "Stop the task, go to the meeting, and start a fresh block when you return. A shorter preset can help you get back into a task you left midway."
+    },
+    {
+      "question": "Does it repeat work and break blocks automatically?",
+      "answer": "No. The timer cues the end of each interval; you start the next one by pressing start, which keeps every block a deliberate choice. The work–break cycle page shows how to chain them by hand."
+    },
+    {
+      "question": "Does the timer cost anything?",
+      "answer": "The timer is free and works without an account. A paid plan exists for saved presets and syncing across devices, which [the pricing page](/pricing/) covers."
+    }
+  ]
+}
