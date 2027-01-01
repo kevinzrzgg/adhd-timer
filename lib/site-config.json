@@ -251,6 +251,28 @@
       "canonical": "/adhd-timer-for-adults/"
     },
     {
+      "path": "/pomodoro-timer/",
+      "contentKey": "pomodoro-timer",
+      "role": "tool_variant",
+      "title": "ADHD Pomodoro Timer with Breaks – Adhd Timer",
+      "description": "Run a Pomodoro cycle on Adhd Timer: 25 minutes of focus, a 5-minute break, and a longer break after four rounds. Free, no sign-up, in your browser.",
+      "index": true,
+      "navLabel": "Pomodoro Timer",
+      "lastModified": "2026-12-30",
+      "canonical": "/pomodoro-timer/"
+    },
+    {
+      "path": "/adhd-timer-for-kids/",
+      "contentKey": "adhd-timer-for-kids",
+      "role": "tool_variant",
+      "title": "ADHD Timer for Kids: A Colour That Empties – Adhd Timer",
+      "description": "A kids ADHD timer that shows time as a coloured shape emptying, with no digits unless you ask. Soft alarm, free, no sign-up.",
+      "index": true,
+      "navLabel": "Timer for Kids",
+      "lastModified": "2026-12-30",
+      "canonical": "/adhd-timer-for-kids/"
+    },
+    {
       "path": "/adhd-timer-pro/",
       "contentKey": "adhd-timer-pro",
       "role": "guide",
@@ -278,6 +300,14 @@
     {
       "label": "Pricing",
       "href": "/pricing/"
+    },
+    {
+      "label": "Pomodoro",
+      "href": "/pomodoro-timer/"
+    },
+    {
+      "label": "For kids",
+      "href": "/adhd-timer-for-kids/"
     }
   ],
   "navGroups": [],
@@ -1229,6 +1259,14 @@
         {
           "label": "Pricing",
           "href": "/pricing/"
+        },
+        {
+          "label": "Pomodoro",
+          "href": "/pomodoro-timer/"
+        },
+        {
+          "label": "For kids",
+          "href": "/adhd-timer-for-kids/"
         }
       ]
     },
@@ -1268,6 +1306,12 @@
     }
   ],
   "footerNote": "Adhd Timer is an independent site run by its owner and is not affiliated with any other timer app. It is a tool for making time visible, not medical advice.",
+  "freeFirstLaunch": {
+    "reason": "accounts_missing",
+    "deferred": [],
+    "signInKept": true,
+    "reviewPricing": true
+  },
   "analyticsTags": {
     "ga4": "G-LJCS24PCTX",
     "clarity": "100nswuw9yc",
@@ -1277,12 +1321,5 @@
       "domain": "adhdtimer.org"
     }
   },
-  "googleSiteVerification": "gCZoNMdyz_qBT11sl64ptq5RiVT2wReKGsJ1CcSbej8",
-  "freeFirstLaunch": {
-    "reason": "accounts_missing",
-    "deferred": [
-      "google_sign_in"
-    ],
-    "reviewPricing": true
-  }
+  "googleSiteVerification": "gCZoNMdyz_qBT11sl64ptq5RiVT2wReKGsJ1CcSbej8"
 }

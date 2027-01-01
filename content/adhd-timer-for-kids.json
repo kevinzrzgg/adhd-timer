@@ -1,0 +1,44 @@
+{
+  "title": "ADHD Timer for Kids: A Visual Timer for Home and Class",
+  "description": "A kids countdown shown as a coloured shape that empties. No digits unless you ask for them, and a soft alarm when the time ends.",
+  "h1": "ADHD timer for kids",
+  "heroText": "Pick a length and start. A coloured shape stands in for the clock and empties as the time runs out. Numbers stay hidden unless you turn them on. When the shape is empty, a soft alarm plays.",
+  "ctas": [
+    { "label": "Start the shape", "href": "#timer", "primary": true }
+  ],
+  "sections": [
+    {
+      "id": "the-shape",
+      "title": "A shape instead of a clock",
+      "body": "The timer on this page is a large coloured disc. Full means the time has just started. Empty means the time is up. The disc shrinks its fill as the seconds pass, so a child can see that time is moving without reading a clock. That is the whole display. There is no minute hand to interpret and, unless you open More options and turn numbers on, there are no digits on the shape at all. The word on the shape is only Ready, Go or Done, which is a state, not a time. Parents and teachers can still know the length they chose, because the buttons under the shape name it: 5, 10, 15 or 20 minutes, with 10 selected when the page opens. A custom length from 1 to 180 minutes sits under More options for a lesson, a tidy-up or a short turn that does not match those four. The shape is the countdown. Watching it empty is the point, at home or in class, without asking a child to do arithmetic on the remaining time."
+    },
+    {
+      "id": "the-alarm",
+      "title": "A soft alarm when it ends",
+      "body": "When the fill reaches empty, the page plays a short, quiet tone. It is a soft sine chime, not a buzzer and not a looping siren. The shape switches to Done so the end is visible as well as audible, which matters in a room where the volume is low or a child is wearing headphones that are not connected to this tab. You can start the same length again with one button, or reset if you want the shape full before you start. Pause holds the fill where it is. Nothing is stored, and the page does not ask for a name, a class list or an account. The alarm plays in the browser tab, so the tab has to stay open until the shape empties. If you need digits for yourself while the child watches the shape, turn on Show numbers under More options. That switch is off when the page opens, which is the default this page promises: a large shape, no digits, and a soft alarm at the end."
+    },
+    {
+      "id": "how-to-use-it",
+      "title": "How to run one turn",
+      "body": "Choose the length before you press Start. Five minutes fits a transition. Ten minutes fits a short task. Fifteen or twenty minutes fits a longer sit. Tell the child what full and empty mean once: full is the start, empty is the stop. Then leave the shape where they can see it. You do not need to narrate the remaining time. When Done appears and the soft alarm plays, the turn is over. If the room needs a longer block, open More options, type the minutes, and start. The same shape empties over whatever length you set."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Are numbers shown?",
+      "answer": "No. Digits are off when the page opens. Open More options and turn on Show numbers if you want the clock as well as the shape."
+    },
+    {
+      "question": "What happens when time runs out?",
+      "answer": "The shape empties, the word changes to Done, and a soft alarm plays once."
+    },
+    {
+      "question": "What lengths can I pick?",
+      "answer": "5, 10, 15 or 20 minutes from the buttons, or any whole number from 1 to 180 under More options. The page opens on 10 minutes."
+    },
+    {
+      "question": "Does a child need an account?",
+      "answer": "No. The timer runs in the browser. It does not collect a name or a class list."
+    }
+  ]
+}

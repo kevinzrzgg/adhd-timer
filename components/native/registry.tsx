@@ -10,6 +10,8 @@ import ContactPage from "./ContactPage";
 import LegalPage from "./LegalPage";
 import PricingPage from "./PricingPage";
 import GuidePage from "./GuidePage";
+import PomodoroPage from "./PomodoroPage";
+import KidsPage from "./KidsPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -26,6 +28,8 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/about/": AboutPage,
   "/adhd-timer-for-adults/": GuidePage,
   "/adhd-timer-pro/": GuidePage,
+  "/pomodoro-timer/": PomodoroPage,
+  "/adhd-timer-for-kids/": KidsPage,
   "/contact/": ContactPage,
   "/cookies/": LegalPage,
   "/pricing/": PricingPage,

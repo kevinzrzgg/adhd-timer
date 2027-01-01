@@ -1,0 +1,39 @@
+{
+  "title": "ADHD Pomodoro Timer with Breaks – Adhd Timer",
+  "description": "Run focus and break rounds in turn. Default 25, 5 and 15 minutes, a long break after four rounds, and one tap to start the next round.",
+  "h1": "ADHD Pomodoro timer with breaks",
+  "heroText": "Set a focus length and two break lengths, then let the rounds take turns. The default cycle is 25 minutes of focus, 5 minutes of short break, and a 15 minute long break after four focus rounds. The page shows which round you are on and offers one tap to start the next round. Turn on automatic start if you want the next round to begin on its own.",
+  "ctas": [
+    { "label": "Start a focus round", "href": "#timer", "primary": true }
+  ],
+  "sections": [
+    {
+      "id": "how-the-cycle-works",
+      "title": "How the cycle works",
+      "body": "A Pomodoro cycle is a queue of timed rounds, not a single countdown. You start on focus. When that round ends, the timer moves to a short break. After the break, focus begins again and the round count steps forward. The fourth focus round is the one that changes the pattern: instead of another short break, the next round is a long break, then the count returns to round 1. Nothing in that sequence is hidden. The heading above the disc names the phase and the round, so you can see whether you are in focus, a short break or the long break without opening a menu. When a round ends, the page plays a soft chime and waits. One button starts the round that is already lined up. If you would rather not tap, More options includes a switch that starts the next round automatically. Pausing holds the current round. Reset returns you to round 1 of focus at the length you chose. The long break is not optional in the sequence: it always follows the fourth focus round, which is the point of running four rounds instead of one."
+    },
+    {
+      "id": "how-to-set-lengths",
+      "title": "How to set the lengths",
+      "body": "Focus length is the row of buttons under the clock: 25, 15, 45 or 5 minutes. 25 is selected when the page opens, which is the usual focus block. Tap another button before you start if a shorter or longer block fits the task. Short break and long break live under More options so the first screen stays on the action. They open at 5 and 15 minutes. Change either number if you need a longer pause or a shorter one. Each length has to be at least 1 minute. The lengths you set stay in place for the whole cycle, so a short break you lengthened is the short break you get after every focus round until you change it. You can change a length while the timer is idle. Once a round is running, the disc is counting that round, and the next length applies when that phase comes around again. If you are not sure where to start, leave the defaults: 25 for focus, 5 for the short break, 15 for the long break after four rounds."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What are the default round lengths?",
+      "answer": "Focus is 25 minutes, the short break is 5 minutes, and the long break is 15 minutes. You can change each one before you start."
+    },
+    {
+      "question": "When does the long break happen?",
+      "answer": "After the fourth focus round. The next three focus rounds are followed by the short break. The fourth is followed by the long break, then the count returns to round 1."
+    },
+    {
+      "question": "Do I have to tap to start the next round?",
+      "answer": "By default, yes. When a round ends, one button starts the round that is next. Open More options and turn on automatic start if you want that round to begin on its own."
+    },
+    {
+      "question": "Does this page need an account?",
+      "answer": "No. The cycle runs in your browser. Sign in is only for a saved account, not for starting a round."
+    }
+  ]
+}
