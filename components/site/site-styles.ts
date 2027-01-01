@@ -113,7 +113,6 @@ html{scroll-behavior:smooth}
 .ss-header-row{gap:12px;min-height:60px}
 .ss-header-nav{display:none}
 .ss-header-actions{margin-left:auto;gap:10px}
-.ss-header-actions [data-shipsite-account]{display:none!important}
 .ss-header-menu{display:block;position:relative;margin-left:auto}
 .ss-header-drawer{box-sizing:border-box;max-width:calc(100vw - 40px);position:absolute;right:0;top:calc(100% + 6px);width:min(320px,calc(100vw - 40px));background:var(--surface-2);z-index:40;box-shadow:0 12px 32px rgba(0,0,0,.4);border-radius:0 0 var(--radius) var(--radius)}
 .ss-section:first-child{padding-top:32px}
