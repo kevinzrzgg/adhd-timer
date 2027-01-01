@@ -7,7 +7,7 @@ import { OfferProof } from "./OfferProof";
 
 // Pricing: four plan cards (Free, Pro, Studio, Credit pack) with the owner's numbers.
 // Pro and Studio bill monthly or yearly — the yearly price sits in the card's note.
-// Pro leads with the $1 first month; the Credit pack is one payment, no renewal.
+// Pro leads with the $2 first month; the Credit pack is one payment, no renewal.
 const PLANS = [
   {
     id: "free",
@@ -21,9 +21,9 @@ const PLANS = [
   {
     id: "pro",
     name: "Pro",
-    price: "$1",
-    unit: "first month, then $2.99/mo",
-    note: "Monthly billing: $2.99 a month, $1 for your first month as a new customer. Yearly instead: $59 a year, two months free. Cancel anytime.",
+    price: "$2",
+    unit: "first month, then $5.99/mo",
+    note: "Monthly billing: $5.99 a month, $2 for your first month as a new customer. Yearly instead: $59 a year, two months free. Cancel anytime.",
     features: [
       "Your presets and history follow you across up to 5 devices",
       "Keep up to 50 presets instead of 5",
