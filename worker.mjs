@@ -22,11 +22,24 @@
 const cspManifestCache = new WeakMap();
 
 import { handleAuth } from "./backend/auth.mjs";
-import { handlePay } from "./backend/pay.mjs";
+import { handlePay, fulfillStripeEvent } from "./backend/pay.mjs";
 import { handleSync } from "./backend/sync.mjs";
 import { handleEvents } from "./backend/events.mjs";
 import { handleProof } from "./backend/proof.mjs";
 import { handleContact } from "./backend/contact.mjs";
+// Platform-owned unified Google sign-in broker kit (lib/shipsite-auth.mjs is
+// rewritten from the template bundle on every build; never edit it). It is
+// called first for every /api/ request: when the SHIPSITE_SIGN_IN_BROKER /
+// SHIPSITE_SIGN_IN_BROKER_KEY secrets are bound (production) it serves
+// /api/auth/google/start, /api/auth/google/callback, /api/auth/me,
+// /api/auth/logout and /api/auth/config through the platform's bridge; when
+// unbound it answers only the /api/_shipsite/unified-status probe and returns
+// null, so the site's own backend/auth.mjs keeps serving /api/auth/*.
+import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
+// Platform relay kit (rewritten by the build; never edit): POST /api/pay/relay
+// receives relay-verified Stripe events and hands each one to the site's
+// shared fulfillment, the same fulfillStripeEvent the webhook uses.
+import { handleShipsiteRelay } from "./lib/shipsite-relay.mjs";
 
 // The site's analytics report through its own Content-Security-Policy. A
 // feature that reaches another host (sign-in, payments, a model download)
@@ -164,13 +177,38 @@ export function cacheControlFor(pathname, status) {
   return (status === 200 || status === 304) && (pathname.startsWith("/_next/static/") || pathname.startsWith("/__shipsite/static/")) ? "public, max-age=31536000, immutable" : null;
 }
 
+// Preview storage must not be indexed (preview_noindex). The bridge modules
+// answer before the API dispatch that sets this header on its own answers,
+// so their responses carry it here; production responses pass untouched.
+function withPreviewNoindex(env, response) {
+  if (env.SHIPSITE_ENVIRONMENT === "production") return response;
+  const headers = new Headers(response.headers);
+  headers.set("X-Robots-Tag", "noindex, nofollow");
+  return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
+}
+
 export default {
   async fetch(request, env) {
     const { pathname } = new URL(request.url);
+    // The platform bridge modules answer before everything else (the static
+    // fallback, the catch-all 404 and the site API dispatch included). Both
+    // return null for paths they do not own, so the site handlers below keep
+    // serving them: with the broker secrets unbound handleShipsiteAuth
+    // answers only the unified-status probe and returns null, leaving
+    // /api/auth/* with the site's own handlers, and handleShipsiteRelay owns
+    // POST /api/pay/relay, whose verified Stripe events are fulfilled by
+    // fulfillStripeEvent, shared with the webhook.
+    const authResponse = await handleShipsiteAuth(request, env, { projectId: env.SHIPSITE_PROJECT_ID });
+    if (authResponse) return withPreviewNoindex(env, authResponse);
+    const relayResponse = await handleShipsiteRelay(request, env, { projectId: env.SHIPSITE_PROJECT_ID, fulfill: (event, e) => fulfillStripeEvent(event, e) });
+    if (relayResponse) return withPreviewNoindex(env, relayResponse);
     if (pathname === "/api/" || pathname.startsWith("/api/")) {
       if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: { "Access-Control-Allow-Origin": request.headers.get("Origin") || "*", "Access-Control-Allow-Methods": "GET,PUT,POST,OPTIONS", "Access-Control-Allow-Headers": "Content-Type", "Access-Control-Max-Age": "86400" } });
       let apiResponse;
       try {
+        // /api/auth/me and /api/auth/logout stay here as the fallbacks when
+        // the platform auth module is unbound; when it is bound it answered
+        // above and never reaches this table.
         if (pathname.startsWith("/api/auth/")) apiResponse = await handleAuth(request, env);
         else if (pathname.startsWith("/api/pay/")) apiResponse = await handlePay(request, env);
         else if (pathname.startsWith("/api/sync/")) apiResponse = await handleSync(request, env);

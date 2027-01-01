@@ -2,7 +2,7 @@
   "title": "Adhd Timer – Free Visual ADHD Timer Online, No Sign-Up",
   "description": "Adhd Timer is a free visual timer for ADHD: set your minutes, watch the colour shrink as time runs out, and get a sound and flash when it ends. No sign-up.",
   "brandName": "Adhd Timer",
-  "domain": "adhd-timer.shipsite-preview.dev",
+  "domain": "adhdtimer.org",
   "language": "en",
   "locales": [],
   "routes": [
@@ -1249,6 +1249,13 @@
     }
   ],
   "footerNote": "Adhd Timer is an independent site run by its owner and is not affiliated with any other timer app. It is a tool for making time visible, not medical advice.",
+  "freeFirstLaunch": {
+    "reason": "accounts_missing",
+    "deferred": [
+      "google_sign_in"
+    ],
+    "reviewPricing": true
+  },
   "analyticsTags": {
     "ga4": "G-LJCS24PCTX",
     "clarity": "100nswuw9yc",
@@ -1258,12 +1265,5 @@
       "domain": "adhdtimer.org"
     }
   },
-  "googleSiteVerification": "gCZoNMdyz_qBT11sl64ptq5RiVT2wReKGsJ1CcSbej8",
-  "freeFirstLaunch": {
-    "reason": "accounts_missing",
-    "deferred": [
-      "google_sign_in"
-    ],
-    "reviewPricing": true
-  }
+  "googleSiteVerification": "gCZoNMdyz_qBT11sl64ptq5RiVT2wReKGsJ1CcSbej8"
 }

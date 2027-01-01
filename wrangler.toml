@@ -21,6 +21,9 @@ binding = "CF_VERSION_METADATA"
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-d46073ec-068-adhd-timer.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+# The literal public project id this Worker belongs to: checkout metadata,
+# relay verification and /api/pay/status all read it.
+SHIPSITE_PROJECT_ID = "prj_d46073ec-068"
 
 [env.preview]
 name = "adhd-timer-preview"
