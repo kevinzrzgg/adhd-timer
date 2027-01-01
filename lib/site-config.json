@@ -48,7 +48,7 @@
       "path": "/pricing/",
       "contentKey": "pricing",
       "title": "Adhd Timer Pro Pricing: Saved Presets and History",
-      "description": "Adhd Timer is free with no sign-up. Pro keeps your presets and history on every device: $1 for your first month, then $2.99 a month, or $24 a year.",
+      "description": "Adhd Timer is free with no sign-up. Pro keeps your presets and history on every device: $1 for your first month, then $2.99 a month, or $59 a year.",
       "index": true,
       "canonical": "/pricing/",
       "navLabel": "Pricing",
@@ -238,12 +238,27 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/adhd-timer-for-adults/",
+      "contentKey": "adhd-timer-for-adults",
+      "role": "guide",
+      "title": "ADHD Timer for Adults: Stay on Task at Work",
+      "description": "Why adults with ADHD lose track of time at work, and how to use a visual countdown timer in 25-minute blocks to start, stay on task and take real breaks.",
+      "index": true,
+      "navLabel": "For adults",
+      "lastModified": "2026-12-30",
+      "canonical": "/adhd-timer-for-adults/"
     }
   ],
   "nav": [
     {
       "label": "Timer",
       "href": "/"
+    },
+    {
+      "label": "For adults",
+      "href": "/adhd-timer-for-adults/"
     },
     {
       "label": "Pricing",
@@ -1189,6 +1204,10 @@
           "href": "/"
         },
         {
+          "label": "For adults",
+          "href": "/adhd-timer-for-adults/"
+        },
+        {
           "label": "Pricing",
           "href": "/pricing/"
         }
@@ -1230,14 +1249,21 @@
     }
   ],
   "footerNote": "Adhd Timer is an independent site run by its owner and is not affiliated with any other timer app. It is a tool for making time visible, not medical advice.",
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in"
-    ]
-  },
   "analyticsTags": {
-    "ga4": "G-LJCS24PCTX"
+    "ga4": "G-LJCS24PCTX",
+    "clarity": "100nswuw9yc",
+    "gtm": "GTM-KRNPQ77K",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "adhdtimer.org"
+    }
+  },
+  "googleSiteVerification": "gCZoNMdyz_qBT11sl64ptq5RiVT2wReKGsJ1CcSbej8",
+  "freeFirstLaunch": {
+    "reason": "accounts_missing",
+    "deferred": [
+      "google_sign_in"
+    ],
+    "reviewPricing": true
   }
 }

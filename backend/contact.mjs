@@ -17,6 +17,16 @@ export async function handleContact(request, env) {
     return json({ error: "invalid_fields" }, 400);
   }
   const ipHash = await hashIp(request, env);
+  // The build check's local D1 is created empty and never runs migrations/,
+  // so make sure the table exists before the rate-limit read and the insert.
+  const createResult = await env.DB
+    .prepare(
+      "CREATE TABLE IF NOT EXISTS shipsite_contact_messages (name TEXT, email TEXT NOT NULL, message TEXT NOT NULL, ip_hash TEXT NOT NULL, created_at TEXT NOT NULL DEFAULT (datetime('now')))",
+    )
+    .run();
+  if (!createResult.success) {
+    return json({ error: "storage_unavailable", detail: createResult.error }, 503);
+  }
   const hourAgo = new Date(Date.now() - 3600 * 1000).toISOString();
   const recent = await env.DB
     .prepare("SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE ip_hash = ?1 AND created_at > ?2")

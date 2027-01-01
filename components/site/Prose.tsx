@@ -121,10 +121,11 @@ export function PageSections({ sections, startTitle }: { sections: PageContent["
 }
 
 /** Questions: question in body-bold, answer in reading text, no boxes. */
-export function Faq({ items, id, title }: { items: { question: string; answer: string }[]; id: string; title: string }) {
+export function Faq({ items, id, title, lede }: { items: { question: string; answer: string }[]; id: string; title: string; lede?: string }) {
   return (
     <section id={id} aria-labelledby={`${id}-title`} className="stack faq-plain">
       <h2 id={`${id}-title`}>{title}</h2>
+      {lede ? <p className="prose-lede">{lede}</p> : null}
       {items.map((q) => (
         <Fragment key={q.question}>
           <h3 className="faq-q">{q.question}</h3>

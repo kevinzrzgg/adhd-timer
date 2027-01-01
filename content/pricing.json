@@ -1,6 +1,6 @@
 {
   "title": "Adhd Timer Pro Pricing: Saved Presets and History",
-  "description": "Adhd Timer is free with no sign-up. Pro keeps your presets and history on every device: $1 for your first month, then $2.99 a month, or $24 a year.",
+  "description": "Adhd Timer is free with no sign-up. Pro keeps your presets and history on every device: $1 for your first month, then $2.99 a month, or $59 a year.",
   "h1": "Adhd Timer Pro pricing",
   "heroText": "The [timer itself](/) is free and stays free. Pro is for people who use it every day and want their saved lengths and focus history on both their phone and their computer. It is sold by [an independent site](/about/), not by an app store.",
   "ctas": [
@@ -14,13 +14,7 @@
     {
       "id": "plans",
       "title": "Plans",
-      "body": "Three ways to use Adhd Timer. Secure checkout through Stripe; cancel anytime.",
-      "items": [
-        {
-          "title": "Pro",
-          "body": "$1 for your first month, for new customers only. Then $2.99 a month. Cancel anytime. Your saved lengths and focus history follow you between phone and computer."
-        }
-      ]
+      "body": "Four ways to use Adhd Timer: Free, Pro and Studio by monthly or yearly subscription, or the one-off Credit pack. Paid plans are coming soon; each subscription plan can be cancelled at any time."
     },
     {
       "id": "comparison",
@@ -36,7 +30,7 @@
   "faq": [
     {
       "question": "What am I charged today?",
-      "answer": "New monthly customers pay $1 today. The plan then renews at $2.99 a month until you cancel. The yearly plan charges $24 once and renews a year later. Any tax is shown on the checkout page before you pay."
+      "answer": "Paid plans are marked Coming soon, so nothing is charged today. When checkout opens, the amount on the plan card you choose is the amount your first bill charges, shown again on checkout before you pay."
     },
     {
       "question": "How do I cancel?",
@@ -48,7 +42,7 @@
     },
     {
       "question": "Which payment methods do you take?",
-      "answer": "Card, Apple Pay, Google Pay and Link, all handled by Stripe. This site never sees your card number. Payment details are kept by the payment provider, as the [privacy policy](/privacy/) explains."
+      "answer": "Checkout is not open yet. When it opens, it will take card payments handled by our payment provider; this site never sees your card number, and payment details stay with the provider, as the [privacy policy](/privacy/) explains."
     },
     {
       "question": "What happens if I stop paying?",
@@ -84,7 +78,7 @@
             "name": "What am I charged today?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "New monthly customers pay $1 today. The plan then renews at $2.99 a month until you cancel. The yearly plan charges $24 once and renews a year later."
+              "text": "Paid plans are marked Coming soon, so nothing is charged today. When checkout opens, the amount on the plan card you choose is the amount your first bill charges, shown again on checkout before you pay."
             }
           },
           {
@@ -108,7 +102,7 @@
             "name": "Which payment methods do you take?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Card, Apple Pay, Google Pay and Link, all handled by Stripe."
+              "text": "Checkout is not open yet. When it opens, it will take card payments handled by our payment provider; this site never sees your card number."
             }
           },
           {
