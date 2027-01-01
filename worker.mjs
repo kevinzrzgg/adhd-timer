@@ -27,6 +27,15 @@ import { handleSync } from "./backend/sync.mjs";
 import { handleEvents } from "./backend/events.mjs";
 import { handleProof } from "./backend/proof.mjs";
 import { handleContact } from "./backend/contact.mjs";
+// Platform-owned unified Google sign-in broker kit (lib/shipsite-auth.mjs is
+// rewritten from the template bundle on every build; never edit it). It is
+// called first for every /api/ request: when the SHIPSITE_SIGN_IN_BROKER /
+// SHIPSITE_SIGN_IN_BROKER_KEY secrets are bound (production) it serves
+// /api/auth/google/start, /api/auth/google/callback, /api/auth/me,
+// /api/auth/logout and /api/auth/config through the platform's bridge; when
+// unbound it answers only the /api/_shipsite/unified-status probe and returns
+// null, so the site's own backend/auth.mjs keeps serving /api/auth/*.
+import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
 
 // The site's analytics report through its own Content-Security-Policy. A
 // feature that reaches another host (sign-in, payments, a model download)
@@ -171,7 +180,9 @@ export default {
       if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: { "Access-Control-Allow-Origin": request.headers.get("Origin") || "*", "Access-Control-Allow-Methods": "GET,PUT,POST,OPTIONS", "Access-Control-Allow-Headers": "Content-Type", "Access-Control-Max-Age": "86400" } });
       let apiResponse;
       try {
-        if (pathname.startsWith("/api/auth/")) apiResponse = await handleAuth(request, env);
+        const shipsiteAuth = await handleShipsiteAuth(request, env);
+        if (shipsiteAuth) apiResponse = shipsiteAuth;
+        else if (pathname.startsWith("/api/auth/")) apiResponse = await handleAuth(request, env);
         else if (pathname.startsWith("/api/pay/")) apiResponse = await handlePay(request, env);
         else if (pathname.startsWith("/api/sync/")) apiResponse = await handleSync(request, env);
         else if (pathname === "/api/_site/events") apiResponse = await handleEvents(request, env);

@@ -220,11 +220,25 @@ export function findRoute(path: string): Route | undefined {
   return siteConfig.routes.find((route) => normalizeRoutePath(route.path) === target);
 }
 
+function isPreviewOrWorkersHost(host: string): boolean {
+  const lower = host.toLowerCase();
+  return (
+    lower === "workers.dev" || lower.endsWith(".workers.dev") ||
+    lower === "shipsite-preview.dev" || lower.endsWith(".shipsite-preview.dev")
+  );
+}
+
 export function siteOrigin(): string {
   const configured = process.env.NEXT_PUBLIC_SITE_URL?.trim();
   if (configured) {
     try {
-      return new URL(configured).origin;
+      const url = new URL(configured);
+      // Canonical, og:url, robots host and sitemap URLs always carry the
+      // contract domain: a workers.dev or shipsite-preview.dev build override
+      // is ignored, whatever environment set it.
+      if (!isPreviewOrWorkersHost(url.hostname)) {
+        return url.origin;
+      }
     } catch {
       // Fall through to the contract domain when the build-time override is invalid.
     }

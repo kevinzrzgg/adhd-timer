@@ -18,7 +18,7 @@
     {
       "id": "why-time-slips",
       "title": "Why time slips at work",
-      "body": "Nothing about a workday reminds you that time is passing. Three everyday situations do most of the damage — none of them is a personal failing, and all of them respond to an external cue.",
+      "body": "Nothing about a workday reminds you that time is passing. Three everyday situations do most of the damage — none of them is a personal failing, and all of them respond to an external cue. An ADHD timer for adults is that cue — a disc you set once and glance at, instead of a clock you have to remember to consult.",
       "items": [
         {
           "title": "Time blindness",
@@ -64,7 +64,7 @@
         },
         {
           "title": "Step 2: Press start",
-          "body": "The disc fills to your chosen length and begins to empty, with the mm:ss countdown ticking underneath. The block has started; no further setup."
+          "body": "The disc fills to your chosen length and begins to empty, with the mm:ss countdown ticking underneath. The block has started; no further setup. That one press is the entire ritual an ADHD timer for adults asks of you."
         },
         {
           "title": "Step 3: Keep the tab where you can see it",
@@ -87,7 +87,7 @@
       "items": [
         {
           "title": "Start the break the same way",
-          "body": "When the alarm sounds, tap the 5-minute preset on the [homepage timer](/) and press start. The disc empties through your break, and its own ring tells you when the break is over — so the break actually ends, too."
+          "body": "When the alarm sounds, tap the 5-minute preset on the [homepage timer](/) and press start. The disc empties through your break, and its own ring tells you when the break is over — so the break actually ends, too. The same ring that ends the work block ends the break, which is how an ADHD timer for adults keeps both halves of the cycle off your memory."
         },
         {
           "title": "Chain the next block",
@@ -98,7 +98,7 @@
     {
       "id": "tips",
       "title": "Tips for adults at work",
-      "body": "The timer does the cueing; these habits make the cues land.",
+      "body": "The timer does the cueing; these habits make the cues land. None of them asks for more than the ADHD timer for adults already puts on screen.",
       "items": [
         {
           "title": "One task per block",
@@ -119,6 +119,190 @@
       ]
     },
     {
+      "id": "where-it-comes-from",
+      "title": "Where the work-block idea comes from",
+      "body": "The idea of timing a single stretch of work is not new, and it was not invented for ADHD. In the late 1980s Francesco Cirillo, then a university student, began challenging himself to focus for short, timed intervals with a tomato-shaped kitchen timer — the shape that gave the [Pomodoro Technique](https://www.pomodorotechnique.com/) its name. His method pairs a timed work interval with a deliberate break and treats the ring as the boundary between them, which is the structure this site's timer follows too: a preset, a visible countdown, a ring at zero, then a break you also time. What a visual disc adds to the original is the proportion cue. Cirillo's kitchen timer told you the time only when you walked over and looked; a disc that empties in view shows how much of the block remains from across the room, mid-sentence, without breaking attention. That proportion is the difference between a clock you must check and an ADHD timer for adults you only glance at. The technique has outlived its tomato because the loop it teaches is small enough to run even on a day when starting feels impossible: decide the task, time the block, stop at the ring, take the break."
+    },
+    {
+      "id": "pick-a-length",
+      "title": "Which preset fits which task",
+      "body": "The four built-in presets cover the lengths a working day actually asks for. Match the block to the task's shape rather than to a rule: long enough to finish something real, short enough that starting costs little. Treat the table as a first pass, not a law — the right length is the one you will actually finish, and a week of real blocks teaches more about it than any guideline.",
+      "table": {
+        "caption": "The presets and the tasks they fit",
+        "columns": ["Preset", "Fits", "Reach for it when"],
+        "rows": [
+          { "cells": ["5 minutes", "Clearing the deck", "Inbox triage, finding the file, opening the workspace — anything that gets the first move made"] },
+          { "cells": ["15 minutes", "A task you keep postponing", "Starting feels heavy, and a short block lowers the cost of pressing start"] },
+          { "cells": ["25 minutes", "One focused task", "Writing, code, a report section — long enough to get deep, short enough to stop"] },
+          { "cells": ["45 minutes", "Long single-task stretches", "Analysis or drafting with real momentum, where a shorter ring would arrive mid-thought"] },
+          { "cells": ["Custom minutes", "Everything else", "Calls to cap, meetings to time, or any length the presets do not cover"] }
+        ]
+      }
+    },
+    {
+      "id": "at-work",
+      "title": "Time cues as a workplace arrangement",
+      "body": "If disclosure at work is an option for you, a visual timer also fits the shape of a formal workplace arrangement. The [Job Accommodation Network](https://askjan.org/), a service that documents workplace accommodations, collects ideas for ADHD that centre on exactly this move: restructuring how a task is cued and bounded, with written instructions, reminders and time-management aids rather than changes to the work itself. A visible countdown is a time-management aid in that sense — it asks nothing of an employer beyond tolerance for a small window on your screen, and it touches neither deadlines, quality standards nor anyone else's work. Whether you frame it as a personal habit or an arrangement with your manager, the mechanics are identical: the cue goes where your eyes already are, and the ring, not your memory, ends the block."
+    },
+    {
+      "id": "what-clinicians-say",
+      "title": "What clinical sources say about time in ADHD",
+      "body": "The picture this page paints — an inner sense of elapsed time that cannot be relied on — matches how ADHD is described clinically. The [National Institute of Mental Health](https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder) describes ADHD as a neurodevelopmental disorder whose core symptoms include difficulty sustaining attention and impulsive behaviour, and a workday built on sustained attention and constant switching is exactly where those symptoms bite. Organisations such as [CHADD](https://chadd.org/), a national resource on ADHD, publish workplace guidance built on the same practical move this page makes: replace the unreliable internal cue with an external one, whether that is a visible timer, a written schedule or a colleague checking in. Neither source endorses this site or its timer, and neither replaces assessment or treatment; they are linked here because the guidance they publish is consistent with what the disc does. If your difficulty with time at work is severe, worsening or affecting your job, a clinician — not a timer — is the right first step. For a plain-language starting point, the institute's topic page and CHADD's resource library describe the condition and its day-to-day effects without jargon, and both keep their guidance current as research moves."
+    },
+    {
+      "id": "reading-the-disc",
+      "title": "Reading the disc at a glance",
+      "body": "A countdown you have to stop and read defeats its own purpose, so the disc is built to be understood from across a desk without focusing on it — which is what makes an ADHD timer for adults usable mid-task.",
+      "items": [
+        {
+          "title": "The rim is the whole block",
+          "body": "The outer ring stands for the full length you chose, and it never changes while the block runs. It is the fixed boundary your eye anchors against, the way a kitchen timer's dial marks the whole hour."
+        },
+        {
+          "title": "The shaded wedge is what is left",
+          "body": "As minutes pass, the filled part shrinks toward the centre. A glance separates a block with most of its wedge still showing from one that is nearly spent — no digit-reading, no arithmetic."
+        },
+        {
+          "title": "The digits are the backup",
+          "body": "Beneath the disc, the minute and second readout ticks down for the moments that want precision: the last stretch of a call you are capping, or the final minute before the ring."
+        }
+      ]
+    },
+    {
+      "id": "keeping-it-in-view",
+      "title": "Keeping the disc where you will see it",
+      "body": "The cue only works while the page is open and inside your line of sight, so where the tab lives matters as much as which preset you pick.",
+      "items": [
+        {
+          "title": "Pin the tab",
+          "body": "Every major browser can pin a tab to a small square that sits at the edge of the tab bar, survives new windows and comes back after a restart. A pinned timer is much harder to lose among a day's other tabs."
+        },
+        {
+          "title": "Give it a window edge",
+          "body": "On two monitors, park the timer window at the edge of your vision rather than behind your documents. On a single screen, a narrow window beside your work beats a full-width tab you have to switch to. An ADHD timer for adults only pulls you out of hyperfocus if the disc stays at that edge of your vision."
+        },
+        {
+          "title": "Keep one block's tab, not ten",
+          "body": "A pile of half-finished timer tabs breeds the very clutter the timer exists to cut through. One open block, run to its ring and restarted, keeps the screen honest."
+        }
+      ]
+    },
+    {
+      "id": "beyond-the-workday",
+      "title": "Blocks beyond the workday",
+      "body": "The same structure transfers to whatever an adult's evening, weekend or study session demands, because the shape of the problem never changes: a task you avoid, a start you cannot find, and a clock that either vanishes or shouts. Pick a preset, name the task, press start, stop at the ring. The examples below are ones adults describe most often. An ADHD timer for adults handles each of them the way it handles a work block: one preset, one named task, one ring.",
+      "items": [
+        {
+          "title": "Reading and study",
+          "body": "Set a 25-minute block for a chapter, a research paper or exam revision, and a 5-minute block between chapters. For dense material, one page read inside a timed block beats five pages promised afterwards, and the visible ring keeps rereading the same paragraph from turning into an hour."
+        },
+        {
+          "title": "Admin and paperwork",
+          "body": "Invoices, expense forms, tax paperwork, insurance letters — the pile grows because no single item feels worth starting. Give the pile one 15-minute block and stop when the ring empties, even mid-form. The pile shrinks in slices instead of waiting for a free afternoon that never comes."
+        },
+        {
+          "title": "Practice and hobbies",
+          "body": "Guitar scales, language drills, sketching, swimming lengths: repetition rewards a boundary more than enthusiasm does. A 15 or 25-minute block turns practice into a bounded ritual you can finish on a tired day, and a 5-minute warm-up preset is often all it takes to get the instrument open."
+        },
+        {
+          "title": "Home and errands",
+          "body": "Decluttering one drawer, answering an email backlog, prepping tomorrow's bag: set the shortest preset that covers the job and race the ring instead of the mess. For a batch of errands, time the whole run once with a 45-minute block so the day does not quietly absorb the whole afternoon."
+        }
+      ]
+    },
+    {
+      "id": "study-and-reading-blocks",
+      "title": "Reading and study blocks",
+      "body": "A timer is just as useful for study as it is for paid work. Long readings, problem sets and essay drafting are exactly the open-ended tasks where attention drifts, and a visible countdown gives each one a container. Treat a block like a reservation: pick the material first, set the length second, and start the disc before you open the book.",
+      "items": [
+        {
+          "title": "Read in spans",
+          "body": "Skim a chapter's headings first so the block has a map, then read until the disc runs out. Comprehension holds up better across three 25-minute spans than one exhausted 75-minute push; say back what you read, out loud or in a margin note, when each span ends."
+        },
+        {
+          "title": "Draft before you polish",
+          "body": "Give an essay, report or thesis section its own block for drafting and a separate one for citations, formatting and proofreading. Mixing the two jobs inside one block is where the deadline quietly disappears."
+        },
+        {
+          "title": "Problem sets and lecture notes",
+          "body": "Set 45 minutes for a problem set or for rebuilding lecture notes, and park anything you would have to look up on a scratch list instead of opening a browser tab. Review the parked list during the break, not inside the block."
+        },
+        {
+          "title": "Flashcards and revision",
+          "body": "Short blocks suit flashcards and language practice: 15 minutes daily beats an occasional long session, and the finished timers recorded on this device show whether the habit actually held this week."
+        }
+      ]
+    },
+    {
+      "id": "log-what-worked",
+      "title": "Keep a small log of what worked",
+      "body": "Adults with ADHD often misjudge how long tasks take, and planning falls apart when every estimate is optimistic by half. A week of finished timers is enough data to fix that, and it costs one line in a notebook or notes app per block. Over a fortnight, that log turns an ADHD timer for adults from a stop cue into an estimate you can actually trust.",
+      "steps": [
+        {
+          "title": "Write the guess first",
+          "body": "Before you start, write what you think the task will take next to the length you set. The gap between the two is the interesting number, not the time itself."
+        },
+        {
+          "title": "Record the overrun",
+          "body": "When a task needs more than one block, note how many it took. After a week you will see which kinds of work — email, writing, paperwork, phone calls — reliably run over, and you can plan them at their real length."
+        },
+        {
+          "title": "Adjust one variable",
+          "body": "Change either the length or the task, never both at once. If a 45-minute block for writing keeps collapsing into a break at minute 20, drop to two 20-minute blocks rather than blaming the technique."
+        },
+        {
+          "title": "Keep the log where the timer is",
+          "body": "A log in the same tab or window as the timer gets filled; a log in another app gets forgotten. Even a plain text file next to the timer beats a polished tracker you never open."
+        }
+      ]
+    },
+    {
+      "id": "workday-example",
+      "title": "A morning built from blocks",
+      "body": "Blocks chain into a morning without needing a perfect schedule. One possible shape of a morning with an ADHD timer for adults, using only the presets above:",
+      "items": [
+        {
+          "title": "9:00 — one writing block",
+          "body": "A 25-minute block on the section you chose the evening before. No email first: the hardest work gets the morning's first ring, and the deck-clearing comes after."
+        },
+        {
+          "title": "9:25 — a timed break",
+          "body": "Stand up, refill the water, look out of a window. The 5-minute preset runs the break, and its own ring stops the break before it becomes a detour."
+        },
+        {
+          "title": "9:30 — a clearing block",
+          "body": "Inbox and messages under the 15-minute preset, so the morning's correspondence gets a boundary instead of absorbing the day."
+        },
+        {
+          "title": "9:45 — a long deep block",
+          "body": "Momentum work continuing the morning's first block, with the 45-minute disc. When it rings, the morning holds four finished intervals and a real lunch ahead."
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "title": "When a block does not land",
+      "body": "A cue that never reaches you cannot do its job. Four small checks fix most missed rings and abandoned blocks, and each takes less than a minute to run once. Every check keeps the ADHD timer for adults doing its one job: the ring reaching your ears at zero.",
+      "steps": [
+        {
+          "title": "Check the sound",
+          "body": "The ring lives in the tab. If the browser tab is muted, or your computer's output goes to a device across the room, the end of the block flashes but never sounds. Unmute the tab and pick an output you can hear from your chair."
+        },
+        {
+          "title": "Check the tab is still open",
+          "body": "If a block ends with no ring at all, the page was probably closed mid-block — the timer runs while the tab is open, and the cue goes wherever the tab goes. Reopen it and start a fresh block."
+        },
+        {
+          "title": "Check notifications and focus modes",
+          "body": "A work laptop set to silence alerts may silence the alarm too. Test it once outside a real block: press start on a short preset and confirm you hear it arrive."
+        },
+        {
+          "title": "Check the block's size, not yourself",
+          "body": "If you keep abandoning blocks midway, the length is doing the harm. Drop to a shorter preset, finish one whole block, and build from there."
+        }
+      ]
+    },
+    {
       "id": "limits",
       "title": "Limits and honest help",
       "body": "A visual timer is a work aid, not a treatment. It does not treat, diagnose or improve ADHD, and nothing on this page is medical advice — if you want assessment or treatment, that is a conversation for a clinician. What the timer does is narrower and real: it replaces one unreliable thing, your inner sense of elapsed time, with an external cue you can see and hear. That helps with starting, pacing and stopping at work, which is where the difficulty shows up day to day. Two practical limits are worth naming. First, the cue only exists while the page is open: keep the tab open for the whole block, because if you close it, the disc and the alarm are gone with it. Second, the timer ends an interval but does not make you stop — the ring is the cue, and the habit of obeying it is yours to build, one block at a time. When you want to try it, the [homepage timer](/) is one tap away."
@@ -135,7 +319,7 @@
     },
     {
       "question": "Do I need an account or an app?",
-      "answer": "No. The timer is free, needs no sign-up and runs in your browser — open the page and press start. There is nothing to download or install."
+      "answer": "No. An ADHD timer for adults needs no account or app — this one is free, runs in your browser, and asks nothing but opening the page and pressing start."
     },
     {
       "question": "Can I use it on my phone?",
@@ -151,7 +335,7 @@
     },
     {
       "question": "Does the timer cost anything?",
-      "answer": "The timer is free and works without an account. A paid plan exists for saved presets and syncing across devices, which [the pricing page](/pricing/) covers."
+      "answer": "This ADHD timer for adults is free and works without an account. A paid plan exists for saved presets and syncing across devices, which [the pricing page](/pricing/) covers."
     }
   ]
 }
