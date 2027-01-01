@@ -14,6 +14,7 @@ _(none yet)_
 _(none yet)_
 
 ## Product decisions
+- 2027-01-01 · Free-first launch lifted 2027-01-01: the platform bridge pair SHIPSITE_SIGN_IN_BROKER/KEY is bound on the production Worker (adhd-timer), GOOGLE_CLIENT_ID saved by the owner, adhdtimer.org live — sign-in is enabled via t — why: Owner asked three versions running to enable sign-in (B1/B2); the platform's bridge binding is the connection event that turns sign-in on. (from run_3492827a-fe3)
 - 2026-12-30 · Waffo 手续费为每笔 3.9% + 0.50 美元，定价盈亏按此计算，不用 Stripe 费率。 — why: 业主 2026-12-30 明确告知实际支付通道费率，用于判断 Pro 首月是否亏本。 (from dijiang:turn_832aee6cc76a46379900)
 
 ## Open issues
