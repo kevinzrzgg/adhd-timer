@@ -25,6 +25,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/": HomePage,
   "/about/": AboutPage,
   "/adhd-timer-for-adults/": GuidePage,
+  "/adhd-timer-pro/": GuidePage,
   "/contact/": ContactPage,
   "/cookies/": LegalPage,
   "/pricing/": PricingPage,

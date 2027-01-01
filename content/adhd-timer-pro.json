@@ -1,0 +1,166 @@
+{
+  "title": "Adhd Timer Pro – Presets and Focus History on Every Device",
+  "description": "Adhd Timer Pro keeps your presets and focus history in sync on every device. See what Pro means, why sync helps with ADHD, and try the free timer first.",
+  "h1": "Adhd Timer Pro: Your Presets and Focus History on Every Device",
+  "heroText": "ADHD Timer Pro is the same visual countdown you already use, with your presets and focus history saved to an account and following you across devices. The timer itself stays free either way: the version on the [homepage](/) runs in your browser with no sign-up, keeps your presets and recent history on that one device, and does the whole core job — set a length, watch the disc empty, get reminded at zero. Pro is the layer on top: your saved lengths and sounds, a longer history, and sync between the devices you already use. This page explains what that actually buys, why sync matters when routines and time blindness are involved, and how to tell with one ordinary day whether it is worth it for you. If you have never run the timer, start there — no account needed.",
+  "ctas": [
+    {
+      "label": "Open the free timer",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Compare plans and prices",
+      "href": "/pricing/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-pro-means",
+      "title": "What Pro actually is",
+      "body": "ADHD Timer Pro is not a separate product or a new tool to learn. It is the same visual countdown you already know — the disc that empties, the presets along the top, the ring and flash at 00:00 — with one thing added: an account. The account gives your saved lengths, your chosen alert sound and your focus history a home that is not a single browser. Sign in on any device and the same setup is there, because the settings and the record now live in the cloud instead of inside one browser's storage. Everything about how a block actually runs — set a length, watch it pass, get reminded — is unchanged from the free timer.",
+      "items": [
+        {
+          "title": "Same timer, one added layer",
+          "body": "ADHD Timer Pro's job is storage and sync, not new features. The countdown, the preset row and the alert behave exactly as they do without an account. What changes is where your presets and history live: with your account, reachable from any device you sign in on, instead of locked to the browser that saved them."
+        },
+        {
+          "title": "What syncs",
+          "body": "The account carries the things you build up over days of use: the preset lengths you saved, the alert sound you settled on, and your focus history. It does not change how timing works or add steps to starting a block — one tap on a preset still starts the countdown, on every device, exactly as before."
+        },
+        {
+          "title": "Local versus cloud, in one sentence each",
+          "body": "Free: your presets and your history live in your browser on one device, private to it, no account involved. Pro: the same data lives with your account in the cloud, so signing in on a second device brings the whole setup with it."
+        }
+      ]
+    },
+    {
+      "id": "free-covers-one-device",
+      "title": "The free timer already covers one device",
+      "body": "Before weighing Pro, be clear about what you already have, because the free tier is not a demo. It is the full tool for one device: you can save presets, run blocks all day, and look back over your recent history, and none of it ever asks for an email address. ADHD Timer Pro is the layer on top of this, not a replacement for it — no upgrade makes the single-device timer work better, because the timing itself is already complete. The limit is precise: what the browser stores stays in the browser. It is not tied to your identity, because there is no identity; it is tied to that browser on that device.",
+      "items": [
+        {
+          "title": "What the browser actually keeps",
+          "body": "Everything the free tier saves — your presets and your history — sits in the browser's own storage. That makes it fast and private, but also local in the strict sense: clear the site's data in that browser and it is gone, and it never existed anywhere else to recover it from."
+        },
+        {
+          "title": "No sign-up, nothing to cancel",
+          "body": "The free timer never asks for an account, so there is no trial clock ticking and no plan you are quietly outgrowing. It works the same on the day you find it and a year later."
+        },
+        {
+          "title": "Where the free tier ends",
+          "body": "The boundary is the device, not a feature. A preset saved at your desk is invisible on your phone, and the history your laptop holds is not on your tablet. That is the one thing ADHD Timer Pro adds — not more timer, the same timer following you."
+        }
+      ]
+    },
+    {
+      "id": "why-sync-matters",
+      "title": "Why sync matters with ADHD",
+      "body": "Routines are how adults with ADHD get through a day without relying on an inner sense of time, and a routine only works if it survives being carried between contexts. Your morning happens at your desk, your afternoon happens on your phone, your evening happens on a laptop on the couch. When your saved lengths and your history live on only one of those devices, the routine breaks at every boundary: the block you always run after lunch is not on the device you actually have in your hand, so you re-type the length from memory, or guess, or skip it. The break is small, but small friction is exactly what derails ADHD routines — the restart cost is where the day falls apart, not the timing itself. ADHD Timer Pro's premise is simply that your setup should survive those crossings the way the routine needs it to.",
+      "items": [
+        {
+          "title": "Re-entry costs are where blocks die",
+          "body": "Starting a block should be one tap. When the preset is missing, starting becomes a small project: remember the length, type it in, check it. Each of those is a decision point, and decision points are where an intended block quietly never happens."
+        },
+        {
+          "title": "History that stays home can't help",
+          "body": "Part of what keeps a routine honest is being able to check it: did I already run a block today, or did the morning just feel like work? If that record lives on your desk computer, it is no use at three in the afternoon in the kitchen."
+        },
+        {
+          "title": "Sync turns the setup into a habit object",
+          "body": "Once the same presets greet you on every device, the routine stops depending on which screen is in front of you — which is the point of ADHD Timer Pro: the tool adapts to your day instead of the day having to adapt to the tool."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "One preset, two devices: a worked example",
+      "body": "Abstract claims about sync are hard to evaluate, so here is the difference between the free tier and ADHD Timer Pro with real input and output on both. The setup is deliberately ordinary: one custom length, saved once, expected to be there later on a different device.",
+      "items": [
+        {
+          "title": "The input",
+          "body": "On your laptop, you set a custom 25-minute block, pick the alert sound you like, and save it as a preset named Writing. You run two blocks with it during the morning. The input so far: one saved preset, two finished blocks."
+        },
+        {
+          "title": "Output on the free tier",
+          "body": "On the laptop, everything works: Writing sits in the preset row, starts with one tap, and both blocks appear in the history. On your phone that afternoon, the preset row shows only whatever that phone saved before — Writing is not there, and neither is the morning. Verification: open the timer on the second device and look. The absence is the output."
+        },
+        {
+          "title": "Output with Pro",
+          "body": "Same input, but signed in to the same account on both devices: Writing appears in the preset row on the phone, and the two morning blocks are in the same history. Verification: start Writing on the phone, let it run, and confirm the finished block lands in one shared record rather than a second, separate one."
+        },
+        {
+          "title": "Limits and troubleshooting",
+          "body": "Sync follows the account, so both devices must be signed in to it — a preset that fails to appear usually means a signed-out device or a second account. On the free tier there is nothing to troubleshoot across devices, because nothing crosses them: local presets and history are tied to that browser, which is precisely the boundary ADHD Timer Pro exists to remove. And sync moves what the account stores — presets, sounds, history — not settings that belong to a particular browser."
+        }
+      ]
+    },
+    {
+      "id": "history-patterns",
+      "title": "What a longer history shows",
+      "body": "A short record answers the question 'what did I do recently?'. A longer one answers a different and more useful question: what are my patterns? One week tells you that you ran blocks; months of the same record show which blocks you actually finish, when in the day you reliably stall, and what your breaks really look like compared with what you intended. Those patterns are invisible from the inside — time blindness hides them precisely because each day feels normal while it is happening. That is what a longer ADHD Timer Pro history buys: the record stops being a diary of blocks and becomes evidence about how your attention actually spends itself. For the routine that evidence feeds — the 25-minute work block and the real break after it — the [ADHD timer for adults guide](/adhd-timer-for-adults/) walks through the whole cycle step by step.",
+      "items": [
+        {
+          "title": "Which blocks you finish",
+          "body": "Over a long enough record, the finished-versus-abandoned split stops being a vibe. If 45-minute blocks routinely die at the half mark while 25-minute ones complete, that is a length problem, and the history is where you finally see it."
+        },
+        {
+          "title": "When you stall",
+          "body": "Stalls have a shape. A long history shows whether your dead zone is mid-morning, after lunch or the last hour of the day — which turns a vague 'I keep losing the afternoon' into something you can schedule around."
+        },
+        {
+          "title": "How your breaks actually work",
+          "body": "Planned five-minute breaks have a way of running twenty. The record shows the real number, and once you can see it you can decide whether to tighten the break or accept it and plan around it. ADHD Timer Pro's longer history is what makes this visible instead of guessed."
+        }
+      ]
+    },
+    {
+      "id": "try-it-first",
+      "title": "Try the free timer for a day first",
+      "body": "The right way to decide about Pro is to use the thing it extends. The free timer on the [homepage](/) needs no account and takes about ten seconds to reach: open it, run a block, done. Use it for a day before considering ADHD Timer Pro at all. A single ordinary day gives you the signals that matter — whether your day crosses devices, whether you reach for a preset that is not there, whether the history you keep is one you actually consult. Those signals are worth more than any feature list, because they come from your own routine rather than a description of one.",
+      "items": [
+        {
+          "title": "A one-day test with real signals",
+          "body": "Save two presets in the morning, run three or four blocks across the day, and deliberately use both a computer and your phone. That is the whole protocol — no settings to configure, no account to make, just your ordinary day with the timer in it."
+        },
+        {
+          "title": "What to watch for",
+          "body": "The signal is the moment you pick up the second device and reach for a preset that is not there. If that moment never happens, your day may genuinely live on one device, and the free tier is the right answer permanently."
+        },
+        {
+          "title": "If the day crossed devices",
+          "body": "Then you have felt the exact gap Pro closes, and the decision becomes easy to check against the pricing: you would be paying for sync you have already missed, not for a feature you are imagining. That is the case ADHD Timer Pro is built for — daily use, on both a phone and a computer."
+        }
+      ]
+    },
+    {
+      "id": "compare-plans",
+      "title": "Compare plans before you decide",
+      "body": "When the day's signals point toward sync, compare concrete things rather than the pitch: the [pricing page](/pricing/) carries the plans, the current prices and exactly what each tier syncs, so the comparison is a matter of reading your own needs against a list. Check what an ADHD Timer Pro plan actually changes against what your day already showed you, rather than against a feature story.",
+      "items": [
+        {
+          "title": "Three things to check",
+          "body": "The price of each plan, what each tier syncs, and how far back each tier keeps history. Those answer every practical question the upgrade raises, in the one place where the numbers are kept current."
+        },
+        {
+          "title": "The timer itself stays free on every plan",
+          "body": "Upgrading changes where your data lives, not what the countdown does. No plan moves the core job — set a length, watch it pass, get reminded — behind a paywall, so the free timer you tested for a day is the same timer you would keep."
+        },
+        {
+          "title": "Keep the exit cheap",
+          "body": "Pro is a subscription billed per account, so treat it as an ongoing test: if a quieter week shows the sync was not saving you restarts, cancel, and the free tier is exactly where you left it, unchanged. That safety net is what makes trying ADHD Timer Pro low-stakes."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need to install an ADHD Timer Pro app?",
+      "answer": "No. Pro is the same web app that already runs in your browser — there is nothing to download or install on the free tier or on Pro. If you want it to behave more like an app on your phone, you can add the page to your home screen from the browser itself."
+    },
+    {
+      "question": "How far back does Pro keep my history?",
+      "answer": "Farther than the free tier, which keeps a week on one device. The exact retention for each plan is spelled out on the pricing page, and that page is where the number is kept current."
+    }
+  ]
+}

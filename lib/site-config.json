@@ -249,6 +249,17 @@
       "navLabel": "For adults",
       "lastModified": "2026-12-30",
       "canonical": "/adhd-timer-for-adults/"
+    },
+    {
+      "path": "/adhd-timer-pro/",
+      "contentKey": "adhd-timer-pro",
+      "role": "guide",
+      "title": "Adhd Timer Pro – Presets and Focus History on Every Device",
+      "description": "Adhd Timer Pro keeps your presets and focus history in sync on every device. See what Pro means, why sync helps with ADHD, and try the free timer first.",
+      "index": true,
+      "navLabel": "Pro",
+      "lastModified": "2027-01-01",
+      "canonical": "/adhd-timer-pro/"
     }
   ],
   "nav": [
@@ -259,6 +270,10 @@
     {
       "label": "For adults",
       "href": "/adhd-timer-for-adults/"
+    },
+    {
+      "label": "Pro",
+      "href": "/adhd-timer-pro/"
     },
     {
       "label": "Pricing",
@@ -1206,6 +1221,10 @@
         {
           "label": "For adults",
           "href": "/adhd-timer-for-adults/"
+        },
+        {
+          "label": "Pro",
+          "href": "/adhd-timer-pro/"
         },
         {
           "label": "Pricing",
