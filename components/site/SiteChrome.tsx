@@ -5,6 +5,7 @@ import type { Route } from "@/lib/content";
 import type { ReactNode } from "react";
 import { usePathname } from "next/navigation";
 import { Container, Footer, Header } from "@/components/Layout";
+import { AccountArea } from "@/components/AccountArea";
 import { chromeStrings, uiStringsFor } from "@/lib/ui-strings";
 
 export type ChromeProps = { config: SiteConfig; route?: Route; language?: string; currentPath?: string };
@@ -44,6 +45,7 @@ export function SiteHeader({ config, route, language, currentPath }: ChromeProps
       }
       links={<NavLinks links={all} current={currentPath ?? pathname} />}
       group={undefined}
+      actions={<AccountArea />}
       menuLabel={t.menu}
     />
   );
