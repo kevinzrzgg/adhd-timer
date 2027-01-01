@@ -101,17 +101,120 @@ async function callback(request, env) {
   return json({ ok: true, email: info.email }, 200, headers);
 }
 
+function readCookieToken(request, name) {
+  const cookie = request.headers.get("Cookie") || "";
+  const m = cookie.match(new RegExp(`(?:^|;\\s*)${name}=([^;]+)`));
+  return m ? decodeURIComponent(m[1].trim()) : null;
+}
+
+async function sha256Hex(text) {
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+function clearCookie(name) {
+  return `${name}=; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=0`;
+}
+
+// Unified broker sessions live in shipsite_sessions, written by
+// lib/shipsite-auth.mjs (token_hash is the SHA-256 hex of the
+// shipsite_session cookie token, expires_at an ISO timestamp). Existing
+// rows written by the module stay valid here. Legacy direct Google sign-ins
+// keep their adht_sid -> sessions/users rows beside them.
+async function brokerSession(request, env) {
+  const token = readCookieToken(request, "shipsite_session");
+  if (!token) return null;
+  try {
+    const hash = await sha256Hex(token);
+    const row = await env.DB
+      .prepare("SELECT user_sub, user_email, expires_at FROM shipsite_sessions WHERE token_hash = ?1")
+      .bind(hash)
+      .first();
+    if (!row) return null;
+    if (Date.parse(row.expires_at) > Date.now()) return row;
+    await env.DB.prepare("DELETE FROM shipsite_sessions WHERE token_hash = ?1").bind(hash).run();
+  } catch {
+    return null;
+  }
+  return null;
+}
+
+// The signed-in user for gated routes (checkout, plan): a broker session
+// (shipsite_sessions, written by lib/shipsite-auth.mjs) first, then the
+// legacy direct-Google session. Both return the same { userId, email, ... }.
+export async function currentUser(request, env) {
+  if (!env.DB) return null;
+  const broker = await brokerSession(request, env);
+  if (broker) {
+    return { userId: broker.user_sub, email: broker.user_email, name: null, picture: null };
+  }
+  return userFromRequest(request, env);
+}
+
+function planFor(env, userId) {
+  return env.DB
+    .prepare("SELECT tier FROM plans WHERE user_id = ?1 AND status IN ('active','trialing')")
+    .bind(userId)
+    .first();
+}
+
 async function me(request, env) {
+  if (!env.DB) return json({ signedIn: false }, 401);
+  const broker = await brokerSession(request, env);
+  if (broker) {
+    const profile = await env.DB
+      .prepare("SELECT name, picture FROM users WHERE id = ?1")
+      .bind(broker.user_sub)
+      .first()
+      .catch(() => null);
+    const plan = await planFor(env, broker.user_sub);
+    return json({
+      signedIn: true,
+      user: { email: broker.user_email, name: profile?.name ?? null, picture: profile?.picture ?? null },
+      plan: plan ? plan.tier : "free",
+      subscription: Boolean(plan),
+    });
+  }
   const user = await userFromRequest(request, env);
-  if (!user) return json({ signed_in: false, email: null, tier: "free" });
-  const plan = await env.DB.prepare("SELECT tier FROM plans WHERE user_id = ?1 AND status IN ('active','trialing')").bind(user.userId).first();
-  return json({ signed_in: true, email: user.email, name: user.name, picture: user.picture, tier: plan ? plan.tier : "free" });
+  if (!user) return json({ signedIn: false }, 401);
+  const plan = await planFor(env, user.userId);
+  return json({
+    signedIn: true,
+    user: { email: user.email, name: user.name, picture: user.picture },
+    plan: plan ? plan.tier : "free",
+    subscription: Boolean(plan),
+  });
+}
+
+// Browser navigation (a link or a redirect) leaves with a 303 to /; a fetch
+// gets JSON. Both clear the broker cookie pair and the legacy session cookie.
+function logoutHeaders() {
+  return [clearCookie("shipsite_session"), clearCookie("shipsite_session_hint"), clearCookie(COOKIE)];
 }
 
 async function logout(request, env) {
-  const sid = readSessionId(request);
-  if (sid && env.DB) await env.DB.prepare("DELETE FROM sessions WHERE id = ?1").bind(sid).run();
-  return json({ ok: true }, 200, { "Set-Cookie": sessionCookie(sid || "", true) });
+  if (env.DB) {
+    const token = readCookieToken(request, "shipsite_session");
+    if (token) {
+      try {
+        const hash = await sha256Hex(token);
+        await env.DB.prepare("DELETE FROM shipsite_sessions WHERE token_hash = ?1").bind(hash).run();
+      } catch {}
+    }
+    const sid = readSessionId(request);
+    if (sid) {
+      try {
+        await env.DB.prepare("DELETE FROM sessions WHERE id = ?1").bind(sid).run();
+      } catch {}
+    }
+  }
+  const accept = request.headers.get("Accept") || "";
+  const browserNavigation = request.method === "GET" || request.headers.get("Sec-Fetch-Mode") === "navigate" || accept.includes("text/html");
+  if (browserNavigation) return new Response(null, { status: 303, headers: { Location: "/", "Set-Cookie": logoutHeaders() } });
+  return new Response(JSON.stringify({ ok: true }), {
+    status: 200,
+    headers: { "Content-Type": "application/json; charset=utf-8", "Set-Cookie": logoutHeaders() },
+  });
 }
 
 export async function handleAuth(request, env) {
