@@ -3,11 +3,25 @@ import { absoluteSiteUrl, localePublicPath, normalizeRoutePath, siteConfig } fro
 
 export const dynamic = "force-static";
 
+// Pages whose route config carries no lastModified still need a lastmod so
+// crawlers can see when their words last changed. The value is the page's own
+// content date (written when its words change), never the build time.
+const fallbackLastModified: Record<string, string> = {
+  "/adhd-timer-for-adults": "2027-01-02",
+};
+
+function fallbackLastModifiedFor(path: string): string | undefined {
+  const key = normalizeRoutePath(path).replace(/\/+$/, "") || "/";
+  return fallbackLastModified[key];
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const primary: MetadataRoute.Sitemap = siteConfig.routes.filter((route) => route.index !== false).map((route) => ({
     url: absoluteSiteUrl(route.path === "/" ? "/" : route.path),
     // The page's own last content change (written when its words are), never the build time.
-    ...(route.lastModified ? { lastModified: route.lastModified } : {}),
+    ...(route.lastModified || fallbackLastModifiedFor(route.path)
+      ? { lastModified: route.lastModified ?? fallbackLastModifiedFor(route.path) }
+      : {}),
     changeFrequency: route.path === "/" ? "weekly" : "monthly",
     priority: route.path === "/" ? 1 : 0.7,
   }));
@@ -16,7 +30,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const locales: MetadataRoute.Sitemap = (siteConfig.locales ?? []).flatMap((locale) =>
     locale.routes.filter((route) => route.index !== false).map((route) => ({
       url: absoluteSiteUrl(localePublicPath(locale.code, route.path)),
-      ...(route.lastModified ? { lastModified: route.lastModified } : {}),
+      ...(route.lastModified || fallbackLastModifiedFor(route.path)
+        ? { lastModified: route.lastModified ?? fallbackLastModifiedFor(route.path) }
+        : {}),
       changeFrequency: normalizeRoutePath(route.path) === "/" ? "weekly" as const : "monthly" as const,
       priority: normalizeRoutePath(route.path) === "/" ? 0.8 : 0.6,
     })));
